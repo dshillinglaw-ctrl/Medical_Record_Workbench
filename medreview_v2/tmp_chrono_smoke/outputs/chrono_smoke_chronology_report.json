@@ -1,0 +1,70 @@
+{
+  "case_id": "chrono_smoke",
+  "accident_date": "2025-09-16",
+  "provider_kind": "mock",
+  "model_name": "mock-imaging-provider",
+  "pdf_path": "C:\\Users\\dan\\OneDrive\\Desktop\\Map-ReduceProject\\medreview_v2\\tmp_chrono_smoke\\sample_record.pdf",
+  "generated_at": "2026-03-10T19:31:16.216301+00:00",
+  "scanned_chunks": [
+    [
+      1,
+      2
+    ]
+  ],
+  "encounters": [
+    {
+      "encounter_date": "2023-07-12",
+      "provider": "Mock Orthopedics",
+      "specialty": "Orthopedics",
+      "encounter_type": "Initial evaluation",
+      "body_parts": [
+        "cervical spine"
+      ],
+      "symptoms": [
+        "neck pain"
+      ],
+      "diagnoses": [
+        "cervical strain"
+      ],
+      "treatments": [
+        "ordered MRI",
+        "started physical therapy"
+      ],
+      "medications": [
+        "Medrol Dosepak"
+      ],
+      "work_status": "No lifting over 10 pounds",
+      "accident_timing": "POST_ACCIDENT",
+      "causation_assessment": "LIKELY_RELATED",
+      "significance": "First specialty evaluation after the collision with escalation to imaging and therapy.",
+      "evidence_quote": "Ordered MRI and started physical therapy",
+      "source_pages": [
+        3
+      ]
+    }
+  ],
+  "summary": {
+    "encounter_count": 1,
+    "provider_count": 1,
+    "pre_accident_count": 0,
+    "post_accident_count": 1,
+    "date_unclear_count": 0,
+    "first_post_accident_date": "2023-07-12",
+    "last_post_accident_date": "2023-07-12",
+    "body_parts": [
+      "cervical spine"
+    ],
+    "escalation_flags": [
+      "Conservative therapy documented."
+    ],
+    "gap_alerts": []
+  },
+  "notes": [
+    "OCR was requested, but Tesseract was not found on this machine. Proceeding with embedded PDF text only.",
+    "Loaded 2 page(s) from C:\\Users\\dan\\OneDrive\\Desktop\\Map-ReduceProject\\medreview_v2\\tmp_chrono_smoke\\sample_record.pdf.",
+    "Detected text on 2 page(s).",
+    "Prepared 1 chronology chunk(s): 1-2",
+    "Chunk 1-2 returned 1 encounter candidate(s).",
+    "Merged 1 raw encounter candidate(s) into 1 unique chronology item(s)."
+  ]
+}

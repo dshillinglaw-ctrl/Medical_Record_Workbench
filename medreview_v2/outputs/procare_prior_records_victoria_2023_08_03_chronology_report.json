@@ -1,0 +1,1059 @@
+{
+  "case_id": "procare_prior_records_victoria_2023_08_03",
+  "accident_date": "2023-08-03",
+  "provider_kind": "ollama",
+  "model_name": "qwen3.5:27b",
+  "pdf_path": "C:\\Users\\dan\\OneDrive\\Desktop\\Map-ReduceProject\\medreview_v2\\gui_runs\\20260310_172956_346904_procare_prior_records_victoria_2023_08_03\\procare_prior_records_victoria.pdf",
+  "generated_at": "2026-03-10T23:13:57.998062+00:00",
+  "scanned_chunks": [
+    [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    [
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22
+    ],
+    [
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29
+    ],
+    [
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36
+    ],
+    [
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43
+    ],
+    [
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50
+    ],
+    [
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57
+    ],
+    [
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64
+    ],
+    [
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71
+    ],
+    [
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78
+    ],
+    [
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85
+    ],
+    [
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91,
+      92
+    ],
+    [
+      92,
+      93,
+      94,
+      95,
+      96,
+      97,
+      98,
+      99
+    ],
+    [
+      99,
+      100,
+      101,
+      102,
+      103,
+      104,
+      105,
+      106
+    ],
+    [
+      106,
+      107,
+      108,
+      109,
+      110,
+      111,
+      112,
+      113
+    ],
+    [
+      113,
+      114,
+      115,
+      116,
+      117,
+      118,
+      119,
+      120
+    ],
+    [
+      120,
+      121,
+      122,
+      123,
+      124
+    ]
+  ],
+  "encounters": [
+    {
+      "encounter_date": "2018-10-16",
+      "provider": "ProCare Medical Group / Cindy Kopitz",
+      "specialty": "PCP",
+      "encounter_type": "Evaluation",
+      "body_parts": [
+        "genitourinary",
+        "vagina"
+      ],
+      "symptoms": [
+        "vaginal discharge with odor",
+        "vaginal itching"
+      ],
+      "diagnoses": [
+        "Bacterial vaginosis",
+        "Vaginitis"
+      ],
+      "treatments": [
+        "MetroGel insert nightly for five nights",
+        "Diflucan 150 mg tablet one, tablet x1",
+        "STD screening (wet mount)",
+        "Clindamycin 300 mg capsules"
+      ],
+      "medications": [
+        "MetroGel",
+        "Diflucan",
+        "Clindamycin"
+      ],
+      "work_status": "",
+      "accident_timing": "PRE_ACCIDENT",
+      "causation_assessment": "LIKELY_PREEXISTING",
+      "significance": "This pre-accident visit documents gynecological complaints and treatment unrelated to the 2023 accident, establishing baseline health status.",
+      "evidence_quote": "Visit Date: 10/16/:rols... Assessment: 1. Bacterial vaginosis... I will treat patient empirically with MetroGel insert",
+      "source_pages": [
+        8,
+        9,
+        10,
+        11
+      ]
+    },
+    {
+      "encounter_date": "2018-11-15",
+      "provider": "ProCare Medical Group / Iyalw Terrett",
+      "specialty": "PCP",
+      "encounter_type": "Evaluation",
+      "body_parts": [
+        "urinary tract",
+        "genitourinary"
+      ],
+      "symptoms": [
+        "UTI symptoms (implied by diagnosis)",
+        "Yeast infection"
+      ],
+      "diagnoses": [
+        "UTI",
+        "Yeast infection",
+        "STD screening"
+      ],
+      "treatments": [
+        "Cipro 500 mg tablet one, tablet x1",
+        "Pyridium 200 mg tablet one, tablet x1",
+        "Diflucan 150 mg tablet one, tablet x1",
+        "STD swab sent out"
+      ],
+      "medications": [
+        "Cipro",
+        "Pyridium",
+        "Diflucan"
+      ],
+      "work_status": "",
+      "accident_timing": "PRE_ACCIDENT",
+      "causation_assessment": "LIKELY_PREEXISTING",
+      "significance": "Pre-accident visit for infection management unrelated to the 2023 accident injuries.",
+      "evidence_quote": "Visit Date : 1111 Ui()1 S... ASSESSMENT: 1. UTI. 2. Yeast infection.",
+      "source_pages": [
+        12,
+        13
+      ]
+    },
+    {
+      "encounter_date": "2019-03-19",
+      "provider": "ProCare Medical Group / Mela Wint",
+      "specialty": "PCP",
+      "encounter_type": "Evaluation/TB Screening",
+      "body_parts": [
+        "general",
+        "skin"
+      ],
+      "symptoms": [],
+      "diagnoses": [
+        "TB screening"
+      ],
+      "treatments": [
+        "TB skin test planted today",
+        "Follow up in 48-72 hours for read"
+      ],
+      "medications": [],
+      "work_status": "",
+      "accident_timing": "PRE_ACCIDENT",
+      "causation_assessment": "LIKELY_PREEXISTING",
+      "significance": "Pre-accident preventive health visit unrelated to the 2023 accident.",
+      "evidence_quote": "Visit; Dilte : O::t1!'.ill()19... TB skin lest was planted today.",
+      "source_pages": [
+        14,
+        15
+      ]
+    },
+    {
+      "encounter_date": "2019-12-06",
+      "provider": "ProCare Medical Group / RUSS",
+      "specialty": "PCP",
+      "encounter_type": "Office Visit",
+      "body_parts": [],
+      "symptoms": [],
+      "diagnoses": [],
+      "treatments": [
+        "CPT 99213 (Established Patient Office Visit)"
+      ],
+      "medications": [],
+      "work_status": "",
+      "accident_timing": "PRE_ACCIDENT",
+      "causation_assessment": "LIKELY_PREEXISTING",
+      "significance": "Documents a primary care visit occurring nearly four years prior to the accident, establishing baseline medical history.",
+      "evidence_quote": "99213.AQ i, 11125/20191 112/06/20191",
+      "source_pages": [
+        115
+      ]
+    },
+    {
+      "encounter_date": "2020-02-21",
+      "provider": "ProCare Medical Group / MARA SCHUH",
+      "specialty": "Lab",
+      "encounter_type": "Laboratory Test",
+      "body_parts": [],
+      "symptoms": [],
+      "diagnoses": [],
+      "treatments": [
+        "CPT 81025 (Thyroid Stimulating Hormone)"
+      ],
+      "medications": [],
+      "work_status": "",
+      "accident_timing": "PRE_ACCIDENT",
+      "causation_assessment": "LIKELY_PREEXISTING",
+      "significance": "Records a laboratory test ordered by Dr. Schuh more than three years before the accident date.",
+      "evidence_quote": "81025 .,[ 02121/2020 t 03/0712C120",
+      "source_pages": [
+        116
+      ]
+    },
+    {
+      "encounter_date": "2020-02-25",
+      "provider": "ProCare Medical Group / MARA SCHUH",
+      "specialty": "PCP",
+      "encounter_type": "Follow-up Visit",
+      "body_parts": [],
+      "symptoms": [],
+      "diagnoses": [],
+      "treatments": [
+        "Office Visit (Billing Record)"
+      ],
+      "medications": [],
+      "work_status": "",
+      "accident_timing": "PRE_ACCIDENT",
+      "causation_assessment": "LIKELY_PREEXISTING",
+      "significance": "Indicates a second visit with Dr. Schuh four days after the lab test, continuing pre-accident care.",
+      "evidence_quote": "02/25/2()20 l Jc \u2022\u2022 ' MARA.I SCHUHl",
+      "source_pages": [
+        116
+      ]
+    },
+    {
+      "encounter_date": "2021-03-15",
+      "provider": "ProCare Medical Group (Cindy Koplitiz, FNP)",
+      "specialty": "PCP",
+      "encounter_type": "Evaluation",
+      "body_parts": [
+        "ears",
+        "vagina"
+      ],
+      "symptoms": [
+        "difficulty hearing",
+        "possible bacterial vaginosis"
+      ],
+      "diagnoses": [
+        "Bacterial vaginosis",
+        "Impacted cerumen bilateral"
+      ],
+      "treatments": [
+        "Ear irrigation",
+        "Metronidazole Vaginal Gel",
+        "Diflucan"
+      ],
+      "medications": [
+        "Metronidazole Vaginal 0.75%",
+        "Diflucan 150 mg tablet"
+      ],
+      "work_status": "",
+      "accident_timing": "PRE_ACCIDENT",
+      "causation_assessment": "LIKELY_PREEXISTING",
+      "significance": "Documents pre-existing ear and gynecological complaints treated prior to the 2023 accident.",
+      "evidence_quote": "This is a 25-year-old female who presents the clinic today in regards to difficulty hearing, and possible bacterial vaginosis.",
+      "source_pages": [
+        57,
+        58
+      ]
+    },
+    {
+      "encounter_date": "2021-04-12",
+      "provider": "ProCare Medical Group / CINDY KOPUTZ",
+      "specialty": "Radiology",
+      "encounter_type": "Imaging",
+      "body_parts": [],
+      "symptoms": [],
+      "diagnoses": [],
+      "treatments": [
+        "CPT 76700 (Ultrasound, Abdominal)"
+      ],
+      "medications": [],
+      "work_status": "",
+      "accident_timing": "PRE_ACCIDENT",
+      "causation_assessment": "LIKELY_PREEXISTING",
+      "significance": "Documents an abdominal ultrasound performed over two years prior to the accident, unrelated to current claim injuries.",
+      "evidence_quote": "76700 0!l/12/2ll21 05/2812Cl21",
+      "source_pages": [
+        118
+      ]
+    },
+    {
+      "encounter_date": "2021-05-12",
+      "provider": "ProCare Medical Group (Cindy Koplitiz, FNP)",
+      "specialty": "PCP",
+      "encounter_type": "Evaluation",
+      "body_parts": [
+        "abdomen",
+        "urinary tract",
+        "gynecological"
+      ],
+      "symptoms": [
+        "birth control needs",
+        "vaginal complaints",
+        "possible UTI",
+        "abdominal discomfort",
+        "nausea",
+        "vomiting",
+        "urgency and frequency with urination",
+        "constipation"
+      ],
+      "diagnoses": [
+        "Dysuria",
+        "Nausea with vomiting",
+        "Chronic constipation",
+        "Pregnancy test negative"
+      ],
+      "treatments": [
+        "Macrobid",
+        "Diflucan",
+        "Raglan",
+        "LimeSS",
+        "Ultrasound Abdomen ordered"
+      ],
+      "medications": [
+        "Macrobid 100 mg capsule",
+        "Diflucan 150 mg tablet",
+        "Raglan 10 mg tablet",
+        "LimeSS 145 mcg capsule"
+      ],
+      "work_status": "",
+      "accident_timing": "PRE_ACCIDENT",
+      "causation_assessment": "LIKELY_PREEXISTING",
+      "significance": "Documents abdominal pain, nausea, and urinary symptoms prior to the accident, establishing baseline GI/GU health.",
+      "evidence_quote": "This is a 25-year-old female who presents the clinic today in regards to abdominal discomfort and nausea.",
+      "source_pages": [
+        59,
+        60,
+        61,
+        62
+      ]
+    },
+    {
+      "encounter_date": "2021-05-12",
+      "provider": "ProCare Medical Group / Cindy Kopitz, FNP",
+      "specialty": "Primary Care",
+      "encounter_type": "Evaluation / Lab Review",
+      "body_parts": [
+        "urinary tract"
+      ],
+      "symptoms": [],
+      "diagnoses": [],
+      "treatments": [
+        "Referral for PAP at ProCare 36th St Clinic on 05/19/2021",
+        "Urinalysis performed"
+      ],
+      "medications": [],
+      "work_status": "",
+      "accident_timing": "PRE_ACCIDENT",
+      "causation_assessment": "LIKELY_PREEXISTING",
+      "significance": "Documents urinary abnormalities (Leukocytes Large, Blood Large) prior to the accident date. Establishes baseline health status regarding urinary system.",
+      "evidence_quote": "Encounter signed-off by Cindy Kopitz, FNP, 05/12/2021... Urinalysis... Leukocytes: Large... Blood: Large",
+      "source_pages": [
+        69
+      ]
+    },
+    {
+      "encounter_date": "2021-05-19",
+      "provider": "ProCare Medical Group / Alex Foley, CNM",
+      "specialty": "Gynecology",
+      "encounter_type": "Evaluation",
+      "body_parts": [
+        "pelvic",
+        "gyn"
+      ],
+      "symptoms": [
+        "routine gyn exam"
+      ],
+      "diagnoses": [
+        "Contraception (Nexplanon)"
+      ],
+      "treatments": [
+        "Medication review",
+        "Vitals check"
+      ],
+      "medications": [
+        "Amoxicillin 875 mg tablet",
+        "Cephalexin 250 mg capsule",
+        "Clindamycin HCL 300 mg capsule",
+        "Olopatadine 10 mg-10 mg tablet",
+        "Diflucan 150 mg tablet",
+        "Lyrica 145 mcg capsule",
+        "Macrobid 100 mg capsule",
+        "Metronidazole 500 mg tablet",
+        "Ofloxacin 0.3% ear drops",
+        "P-ill Gummy 400 mcg",
+        "Raglan 10 mg tablet",
+        "Tubersol 5 tub unit/0.1 ml",
+        "Vaginal gel"
+      ],
+      "work_status": "",
+      "accident_timing": "PRE_ACCIDENT",
+      "causation_assessment": "LIKELY_PREEXISTING",
+      "significance": "Routine gynecological exam occurring two years prior to the accident. Documents chronic medication use including Lyrica and Macrobid, indicating pre-existing conditions.",
+      "evidence_quote": "Chief Complaint: routine gyn exam... Provider ALEX FOLEY, CNM 05/19/2021",
+      "source_pages": [
+        70,
+        71
+      ]
+    },
+    {
+      "encounter_date": "2021-05-19",
+      "provider": "ProCare Medical Group",
+      "specialty": "Gynecology",
+      "encounter_type": "Gynecologic examination / Pap smear screening",
+      "body_parts": [
+        "abdomen",
+        "cervix",
+        "uterus",
+        "vagina",
+        "vulva"
+      ],
+      "symptoms": [
+        "right upper quadrant abdominal pain"
+      ],
+      "diagnoses": [
+        "Z01.419: Encounter for gynecological examination (general) (routine) without abnormal findings",
+        "Z12.4: Encounter for screening for malignant neoplasm of cervix",
+        "Z30.40: Encounter for surveillance of implantable subdermal contraceptive"
+      ],
+      "treatments": [
+        "Pap smear",
+        "Contraceptive implant check",
+        "Massage sent to family practice regarding gallbladder ultrasound results"
+      ],
+      "medications": [],
+      "work_status": "",
+      "accident_timing": "PRE_ACCIDENT",
+      "causation_assessment": "LIKELY_PREEXISTING",
+      "significance": "This encounter documents a routine gynecological exam and screening prior to the 2023 accident, establishing baseline health status and unrelated abdominal pain history.",
+      "evidence_quote": "",
+      "source_pages": [
+        71,
+        72,
+        73
+      ]
+    },
+    {
+      "encounter_date": "2021-09-17",
+      "provider": "ProCare Medical Group",
+      "specialty": "Primary Care / Family Practice",
+      "encounter_type": "Evaluation for UTI/Vaginitis",
+      "body_parts": [
+        "urinary tract",
+        "vagina",
+        "abdomen"
+      ],
+      "symptoms": [
+        "dysuria",
+        "urinary frequency",
+        "urgency",
+        "vaginal itching",
+        "pain"
+      ],
+      "diagnoses": [
+        "R50.9: Painful micturition, unspecified",
+        "N76.0: Acute vaginitis"
+      ],
+      "treatments": [
+        "Urinalysis",
+        "Urine Culture",
+        "Vaginitis Panel (NU SWAB VAGINITIS PLUS)",
+        "Prescriptions for antibiotics and antifungal"
+      ],
+      "medications": [
+        "Macrobid 100 mg Capsule",
+        "Diflucan 150 mg tablet"
+      ],
+      "work_status": "",
+      "accident_timing": "PRE_ACCIDENT",
+      "causation_assessment": "LIKELY_PREEXISTING",
+      "significance": "This encounter documents treatment for a urinary tract infection and vaginitis prior to the 2023 accident, unrelated to the incident.",
+      "evidence_quote": "",
+      "source_pages": [
+        74,
+        75,
+        76,
+        77,
+        78
+      ]
+    },
+    {
+      "encounter_date": "2021-10-06",
+      "provider": "ProCare Medical Group",
+      "specialty": "Primary Care",
+      "encounter_type": "Evaluation",
+      "body_parts": [
+        "thoracic spine",
+        "lumbar spine"
+      ],
+      "symptoms": [
+        "bilateral back pain",
+        "mid and low back pain",
+        "difficulty with prolonged sitting or standing"
+      ],
+      "diagnoses": [
+        "M54.6: Pain in thoracic spine",
+        "M54.50: LOW back pain, unspecified"
+      ],
+      "treatments": [
+        "ordered x-rays (Thoracic Spine, 2 View)",
+        "ordered x-rays (Lumbosacral Spine, 2 Qiu View)",
+        "use medication as needed",
+        "patient declined PT"
+      ],
+      "medications": [
+        "diclofenac sodium 75 mg tablet"
+      ],
+      "work_status": "",
+      "accident_timing": "PRE_ACCIDENT",
+      "causation_assessment": "LIKELY_PREEXISTING",
+      "significance": "Documents pre-existing back pain and a history of falling down stairs two months prior to this visit, establishing a baseline before the 2023 accident.",
+      "evidence_quote": "Reports she fell down stairs at home about 2 months ago... M54.6: Pain in thoracic spine",
+      "source_pages": [
+        78,
+        79,
+        80,
+        81
+      ]
+    },
+    {
+      "encounter_date": "2022-05-12",
+      "provider": "ProCare Medical Group",
+      "specialty": "Primary Care",
+      "encounter_type": "Evaluation / Well Visit",
+      "body_parts": [
+        "thoracic spine",
+        "lumbar spine",
+        "abdomen",
+        "vagina"
+      ],
+      "symptoms": [
+        "back pain",
+        "chronic constipation",
+        "acute vaginitis"
+      ],
+      "diagnoses": [
+        "M54.6: Pain in thoracic spine",
+        "K58.09: Other constipation",
+        "N76.1: Acute vaginitis",
+        "Z00.00: Encounter for general adult medical examination"
+      ],
+      "treatments": [
+        "ordered MRI (Thoracic Spine, W/O Contrast)",
+        "ordered MRI (Lumbar Spine, W/O Contrast)",
+        "referral for MRI at Wisconsin Clinic on 05/14/2022",
+        "medication management"
+      ],
+      "medications": [
+        "diclofenac sodium 75 mg tablet",
+        "fluconazole 150 mg tablet",
+        "clindamycin HCL 300 mg capsule",
+        "Linzess 145 mcg capsule"
+      ],
+      "work_status": "",
+      "accident_timing": "PRE_ACCIDENT",
+      "causation_assessment": "LIKELY_PREEXISTING",
+      "significance": "Shows escalation of back pain treatment to MRI imaging prior to the 2023 accident, indicating chronic or worsening spinal issues unrelated to the later event.",
+      "evidence_quote": "Pt indicated that she needs a new referral for MRI for her back... Will order an MRI due to ongoing back pain",
+      "source_pages": [
+        82,
+        83,
+        84,
+        85
+      ]
+    },
+    {
+      "encounter_date": "2022-05-14",
+      "provider": "ProCare Medical Group",
+      "specialty": "",
+      "encounter_type": "Medical Visit / Imaging",
+      "body_parts": [],
+      "symptoms": [],
+      "diagnoses": [],
+      "treatments": [],
+      "medications": [],
+      "work_status": "",
+      "accident_timing": "PRE_ACCIDENT",
+      "causation_assessment": "UNCLEAR",
+      "significance": "This billing record documents medical services rendered at ProCare Medical Group prior to the accident date, establishing a baseline of care.",
+      "evidence_quote": "05/14/2022 ... 72146 ... 72141",
+      "source_pages": [
+        121,
+        122
+      ]
+    },
+    {
+      "encounter_date": "2022-08-18",
+      "provider": "ProCare Medical Group",
+      "specialty": "",
+      "encounter_type": "Office Visit",
+      "body_parts": [],
+      "symptoms": [],
+      "diagnoses": [],
+      "treatments": [],
+      "medications": [],
+      "work_status": "",
+      "accident_timing": "PRE_ACCIDENT",
+      "causation_assessment": "UNCLEAR",
+      "significance": "This billing record documents an office visit at ProCare Medical Group prior to the accident date, further establishing prior treatment history.",
+      "evidence_quote": "08/18/2022 ... CHARGE 89214",
+      "source_pages": [
+        123
+      ]
+    },
+    {
+      "encounter_date": "2022-08-22",
+      "provider": "ProCare Medical Group",
+      "specialty": "PCP",
+      "encounter_type": "Follow-up evaluation",
+      "body_parts": [
+        "genitourinary"
+      ],
+      "symptoms": [
+        "urine frequency",
+        "burning on urination"
+      ],
+      "diagnoses": [
+        "Acute urinary tract infection (N39.0)",
+        "Unspecified sexually transmitted disease (A84)"
+      ],
+      "treatments": [
+        "Urinalysis, dipstick",
+        "Nuswab vaginitis plus",
+        "Medication dispensed"
+      ],
+      "medications": [
+        "Medication dispensed for UTI"
+      ],
+      "work_status": "",
+      "accident_timing": "PRE_ACCIDENT",
+      "causation_assessment": "LIKELY_PREEXISTING",
+      "significance": "This encounter documents a pre-accident urinary tract infection treated in August 2022, establishing baseline health status prior to the 2023 accident.",
+      "evidence_quote": "28-year-old female presents for follow-up she is complaining of urine frequency and burning on urination",
+      "source_pages": [
+        92,
+        93,
+        94
+      ]
+    },
+    {
+      "encounter_date": "2022-12-03",
+      "provider": "ProCare Medical Group",
+      "specialty": "PCP",
+      "encounter_type": "Walk-in evaluation",
+      "body_parts": [
+        "vagina",
+        "abdomen",
+        "genitourinary"
+      ],
+      "symptoms": [
+        "smelly discharge",
+        "burning with pee",
+        "itchy",
+        "burning after sex",
+        "abdominal pain",
+        "bleeding (not period)"
+      ],
+      "diagnoses": [
+        "Vaginal discharge (N89.8)",
+        "Depression screening (Z13.31)"
+      ],
+      "treatments": [
+        "Prescription: Diflucan 150 mg tablet",
+        "Prescription: MetroNIDAZOLE 500 mg tablet"
+      ],
+      "medications": [
+        "Diflucan 150 mg tablet",
+        "MetroNIDAZOLE 500 mg tablet",
+        "Diclofenac sodium 75 mg tablet",
+        "Ergocalciferol (Vitamin D2) 1,250 mcg capsule",
+        "Nitrofurantoin monohydrate/macrocystals 100 mg capsule"
+      ],
+      "work_status": "",
+      "accident_timing": "PRE_ACCIDENT",
+      "causation_assessment": "LIKELY_PREEXISTING",
+      "significance": "Documents pre-accident vaginal infection and abdominal pain treated in December 2022. Also notes chronic medication use including diclofenac for pain management prior to the accident.",
+      "evidence_quote": "She presents today as a walk-in for concerns for vaginal concerns.",
+      "source_pages": [
+        95,
+        96,
+        97,
+        98
+      ]
+    },
+    {
+      "encounter_date": "2022-12-15",
+      "provider": "ProCare Medical Group",
+      "specialty": "PCP",
+      "encounter_type": "Follow-up / Medication Review",
+      "body_parts": [],
+      "symptoms": [
+        "None recorded"
+      ],
+      "diagnoses": [],
+      "treatments": [
+        "Medication list review"
+      ],
+      "medications": [
+        "Diclofenac sodium 75 mg tablet",
+        "Diflucan 150 mg tablet",
+        "Ergocalciferol (Vitamin D2) 1,250 mcg capsule",
+        "MetroNIDAZOLE 500 mg tablet",
+        "Nitrofurantoin monohydrate/macrocystals 100 mg capsule"
+      ],
+      "work_status": "",
+      "accident_timing": "PRE_ACCIDENT",
+      "causation_assessment": "LIKELY_PREEXISTING",
+      "significance": "Follow-up visit in December 2022 confirming ongoing medication regimen and health status prior to the accident.",
+      "evidence_quote": "Chief Complaint: None recorded.",
+      "source_pages": [
+        99
+      ]
+    },
+    {
+      "encounter_date": "2022-12-15",
+      "provider": "ProCare Medical Group / LISA ETTIENNE, DNP",
+      "specialty": "Primary Care",
+      "encounter_type": "Follow-up / Results Review",
+      "body_parts": [
+        "vagina",
+        "vulva",
+        "vertebral column"
+      ],
+      "symptoms": [
+        "None recorded at visit",
+        "denies any symptoms at this visit"
+      ],
+      "diagnoses": [
+        "Acute candidiasis of vulva and vagina",
+        "Hemangioma of vertebral column",
+        "Vitamin D deficiency"
+      ],
+      "treatments": [
+        "Prescription for Diflucan 150 mg",
+        "Return to Office as needed"
+      ],
+      "medications": [
+        "Diflucan 150 mg tablet",
+        "diclofenac sodium 75 mg tablet",
+        "ergocalciferol (vitamin D2)",
+        "metroNIDAZOLE 500 mg tablet",
+        "nltrofuranloln monohydrate/macrocryal!lls 100 mg capsule",
+        "Pyridium 100 mg",
+        "tlZANldine 4 mg tablet"
+      ],
+      "work_status": "",
+      "accident_timing": "PRE_ACCIDENT",
+      "causation_assessment": "LIKELY_PREEXISTING",
+      "significance": "This encounter documents the patient's medical status prior to the August 2023 accident, including pre-existing spinal hemangioma and vitamin D deficiency. It also records an acute vaginal infection treated at this time.",
+      "evidence_quote": "Victoria Is a 26 year old with medicals oonoems of hemangloma of the vertebral column and vitamin I) deficiency... Assessment/Plan 1. Candidiasis ofvagine-",
+      "source_pages": [
+        99,
+        100,
+        101
+      ]
+    },
+    {
+      "encounter_date": "2024-12-12",
+      "provider": "ProCare Medical Group / Ascension",
+      "specialty": "Radiology",
+      "encounter_type": "Imaging",
+      "body_parts": [
+        "Abdomen",
+        "Vessels"
+      ],
+      "symptoms": [
+        "Nausea",
+        "Vomiting"
+      ],
+      "diagnoses": [
+        "No evidence of DVT",
+        "Normal pancreas"
+      ],
+      "treatments": [],
+      "medications": [],
+      "work_status": "",
+      "accident_timing": "POST_ACCIDENT",
+      "causation_assessment": "UNCLEAR",
+      "significance": "Abdominal ultrasound performed 16 months post-accident for acute GI symptoms (nausea/vomiting). Findings were negative for DVT and fluid collection, suggesting a non-traumatic etiology unrelated to the August 2023 accident.",
+      "evidence_quote": "US, DUPLEX, ABDOMEN, COMPLETE... CLINICAL HISTORY: Nausea, Vomiting... FINDINGS: ... No evidence of DVT",
+      "source_pages": [
+        109
+      ]
+    },
+    {
+      "encounter_date": "2024-12-12",
+      "provider": "ProCare Medical Group / Ascension",
+      "specialty": "Radiology",
+      "encounter_type": "Imaging",
+      "body_parts": [
+        "Thoracic Spine"
+      ],
+      "symptoms": [
+        "Low back pain"
+      ],
+      "diagnoses": [],
+      "treatments": [],
+      "medications": [],
+      "work_status": "",
+      "accident_timing": "POST_ACCIDENT",
+      "causation_assessment": "UNCLEAR",
+      "significance": "Thoracic spine MRI performed 16 months post-accident. Clinical history lists low back pain, but report does not explicitly link findings to the accident. Specific findings are obscured by OCR errors.",
+      "evidence_quote": "MRI, THORACIC SPINE, W/O CONTRAST... CLINICAL HISTORY: Low back pain",
+      "source_pages": [
+        110,
+        111
+      ]
+    },
+    {
+      "encounter_date": "2024-12-12",
+      "provider": "ProCare Medical Group / Ascension",
+      "specialty": "Radiology",
+      "encounter_type": "Imaging",
+      "body_parts": [
+        "Lumbar Spine"
+      ],
+      "symptoms": [
+        "Low back pain"
+      ],
+      "diagnoses": [],
+      "treatments": [],
+      "medications": [],
+      "work_status": "",
+      "accident_timing": "POST_ACCIDENT",
+      "causation_assessment": "UNCLEAR",
+      "significance": "Lumbar spine MRI performed 16 months post-accident for low back pain. Report does not explicitly link findings to the accident. Specific findings are obscured by OCR errors.",
+      "evidence_quote": "MRI, LUMBAR SPINE, W/O CONTRAST... CLINICAL HISTORY: Low back pain",
+      "source_pages": [
+        112
+      ]
+    },
+    {
+      "encounter_date": "",
+      "provider": "ProCare Medical Group (Cindy Koplitz)",
+      "specialty": "PCP",
+      "encounter_type": "Evaluation",
+      "body_parts": [
+        "genitourinary"
+      ],
+      "symptoms": [
+        "vaginal discharge with odor",
+        "mild vaginal itching"
+      ],
+      "diagnoses": [
+        "Bacterial vaginosis",
+        "Vaginitis"
+      ],
+      "treatments": [
+        "MetroGel insert nightly for five nights",
+        "Diflucan 150 mg tablet one x1",
+        "STD screening (wet mount)"
+      ],
+      "medications": [
+        "MetroGel",
+        "Diflucan"
+      ],
+      "work_status": "",
+      "accident_timing": "DATE_UNCLEAR",
+      "causation_assessment": "UNCLEAR",
+      "significance": "Documents a gynecological evaluation and treatment for vaginosis. The visit date is illegible, preventing determination of timing relative to the accident.",
+      "evidence_quote": "1. Bacterial vaginosis. We will treat the patient empirically with MetroGel insert nightly for five nights.",
+      "source_pages": [
+        7,
+        8
+      ]
+    }
+  ],
+  "summary": {
+    "encounter_count": 25,
+    "provider_count": 13,
+    "pre_accident_count": 21,
+    "post_accident_count": 3,
+    "date_unclear_count": 1,
+    "first_post_accident_date": "2024-12-12",
+    "last_post_accident_date": "2024-12-12",
+    "body_parts": [
+      "genitourinary",
+      "vagina",
+      "urinary tract",
+      "general",
+      "skin",
+      "ears",
+      "abdomen",
+      "gynecological",
+      "pelvic",
+      "gyn",
+      "cervix",
+      "uterus",
+      "vulva",
+      "thoracic spine",
+      "lumbar spine",
+      "vertebral column",
+      "Vessels"
+    ],
+    "escalation_flags": [
+      "Conservative therapy documented."
+    ],
+    "gap_alerts": []
+  },
+  "notes": [
+    "OCR mode is auto. Tesseract detected at C:\\Program Files\\Tesseract-OCR\\tesseract.exe.",
+    "Loaded 124 page(s) from C:\\Users\\dan\\OneDrive\\Desktop\\Map-ReduceProject\\medreview_v2\\gui_runs\\20260310_172956_346904_procare_prior_records_victoria_2023_08_03\\procare_prior_records_victoria.pdf.",
+    "Detected text on 124 page(s).",
+    "Prepared 18 chronology chunk(s): 1-8, 8-15, 15-22, 22-29, 29-36, 36-43, 43-50, 50-57, 57-64, 64-71, 71-78, 78-85, 85-92, 92-99, 99-106, 106-113, 113-120, 120-124",
+    "Chunk 1-8 returned 1 encounter candidate(s).",
+    "Chunk 8-15 returned 3 encounter candidate(s).",
+    "Chunk 15-22 returned 0 encounter candidate(s).",
+    "Chunk 22-29 returned 0 encounter candidate(s).",
+    "Chunk 29-36 returned 0 encounter candidate(s).",
+    "Chunk 36-43 failed: timed out",
+    "Chunk 43-50 returned 0 encounter candidate(s).",
+    "Chunk 50-57 returned 0 encounter candidate(s).",
+    "Chunk 57-64 returned 2 encounter candidate(s).",
+    "Chunk 64-71 returned 2 encounter candidate(s).",
+    "Chunk 71-78 returned 2 encounter candidate(s).",
+    "Chunk 78-85 returned 2 encounter candidate(s).",
+    "Chunk 85-92 returned 0 encounter candidate(s).",
+    "Chunk 92-99 returned 3 encounter candidate(s).",
+    "Chunk 99-106 returned 1 encounter candidate(s).",
+    "Chunk 106-113 returned 3 encounter candidate(s).",
+    "Chunk 113-120 returned 4 encounter candidate(s).",
+    "Chunk 120-124 returned 2 encounter candidate(s).",
+    "Merged 25 raw encounter candidate(s) into 25 unique chronology item(s)."
+  ]
+}

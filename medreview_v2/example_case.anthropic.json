@@ -1,0 +1,40 @@
+﻿{
+  "case": {
+    "case_id": "smith_2023_07_05",
+    "client_name": "Client Name",
+    "accident_date": "2023-07-05",
+    "jurisdiction": "WI"
+  },
+  "inputs": {
+    "pdf_path": "../medical_record.pdf",
+    "ocr_mode": "off"
+  },
+  "provider": {
+    "kind": "anthropic",
+    "base_url": "https://api.anthropic.com",
+    "model": "claude-sonnet-4-0",
+    "api_key_env": "ANTHROPIC_API_KEY",
+    "timeout_seconds": 120,
+    "options": {
+      "temperature": 0.1,
+      "max_tokens": 3000
+    }
+  },
+  "outputs": {
+    "directory": "./outputs"
+  },
+  "imaging": {
+    "chunk_size": 6,
+    "page_padding": 1,
+    "keywords": [
+      "MRI",
+      "CT",
+      "X-RAY",
+      "XRAY",
+      "RADIOLOGY",
+      "IMPRESSION",
+      "EMG",
+      "ULTRASOUND"
+    ]
+  }
+}

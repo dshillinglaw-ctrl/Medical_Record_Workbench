@@ -1,0 +1,39 @@
+﻿{
+  "case": {
+    "case_id": "mri_sample_2025_09_16",
+    "client_name": "MRI Sample",
+    "accident_date": "2025-09-16",
+    "jurisdiction": "WI"
+  },
+  "inputs": {
+    "pdf_path": "C:/MRI_Sample.pdf",
+    "ocr_mode": "off"
+  },
+  "provider": {
+    "kind": "ollama",
+    "base_url": "http://100.88.52.108:11434",
+    "model": "qwen3.5:27b",
+    "timeout_seconds": 600,
+    "options": {
+      "temperature": 0.1,
+      "num_ctx": 14000
+    }
+  },
+  "outputs": {
+    "directory": "./outputs"
+  },
+  "imaging": {
+    "chunk_size": 6,
+    "page_padding": 1,
+    "keywords": [
+      "MRI",
+      "CT",
+      "X-RAY",
+      "XRAY",
+      "RADIOLOGY",
+      "IMPRESSION",
+      "EMG",
+      "ULTRASOUND"
+    ]
+  }
+}

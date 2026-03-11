@@ -1,0 +1,39 @@
+﻿{
+    "case":  {
+                 "case_id":  "live_demo_imaging",
+                 "client_name":  "Demo Client",
+                 "accident_date":  "2024-02-01",
+                 "jurisdiction":  "WI"
+             },
+    "inputs":  {
+                   "pdf_path":  ".\\sample_imaging_report.pdf",
+                   "ocr_mode":  "off"
+               },
+    "provider":  {
+                     "kind":  "ollama",
+                     "base_url":  "http://100.88.52.108:11434",
+                     "model":  "qwen3:14b",
+                     "timeout_seconds":  600,
+                     "options":  {
+                                     "temperature":  0.1,
+                                     "num_ctx":  12000
+                                 }
+                 },
+    "outputs":  {
+                    "directory":  "./tmp_live/outputs"
+                },
+    "imaging":  {
+                    "chunk_size":  4,
+                    "page_padding":  0,
+                    "keywords":  [
+                                     "MRI",
+                                     "CT",
+                                     "X-RAY",
+                                     "XRAY",
+                                     "RADIOLOGY",
+                                     "IMPRESSION",
+                                     "EMG",
+                                     "ULTRASOUND"
+                                 ]
+                }
+}

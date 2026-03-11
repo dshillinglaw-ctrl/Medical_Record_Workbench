@@ -1,0 +1,4020 @@
+{
+  "case_id": "procare_prior_records_victoria_plus_6_more_2023_08_03",
+  "accident_date": "2023-08-03",
+  "provider_kind": "ollama",
+  "model_name": "qwen3.5:27b",
+  "pdf_path": "C:\\Users\\dan\\OneDrive\\Desktop\\Map-ReduceProject\\medreview_v2\\gui_runs\\20260311_100026_316272_procare_prior_records_victoria_plus_6_more_2023_08_03\\procare_prior_records_victoria_plus_6_more_2023_08_03_combined.pdf",
+  "generated_at": "2026-03-11T16:05:58.482902+00:00",
+  "scanned_chunks": [
+    [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    [
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22
+    ],
+    [
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29
+    ],
+    [
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36
+    ],
+    [
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43
+    ],
+    [
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50
+    ],
+    [
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57
+    ],
+    [
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64
+    ],
+    [
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71
+    ],
+    [
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78
+    ],
+    [
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85
+    ],
+    [
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91,
+      92
+    ],
+    [
+      92,
+      93,
+      94,
+      95,
+      96,
+      97,
+      98,
+      99
+    ],
+    [
+      99,
+      100,
+      101,
+      102,
+      103,
+      104,
+      105,
+      106
+    ],
+    [
+      106,
+      107,
+      108,
+      109,
+      110,
+      111,
+      112,
+      113
+    ],
+    [
+      113,
+      114,
+      115,
+      116,
+      117,
+      118,
+      119,
+      120
+    ],
+    [
+      120,
+      121,
+      122,
+      123,
+      124,
+      125,
+      126,
+      127
+    ],
+    [
+      127,
+      128,
+      129,
+      130,
+      131,
+      132,
+      133,
+      134
+    ],
+    [
+      134,
+      135,
+      136,
+      137,
+      138,
+      139,
+      140,
+      141
+    ],
+    [
+      141,
+      142,
+      143,
+      144,
+      145,
+      146,
+      147,
+      148
+    ],
+    [
+      148,
+      149,
+      150,
+      151,
+      152,
+      153,
+      154,
+      155
+    ],
+    [
+      155,
+      156,
+      157,
+      158,
+      159,
+      160,
+      161,
+      162
+    ],
+    [
+      162,
+      163,
+      164,
+      165,
+      166,
+      167,
+      168,
+      169
+    ],
+    [
+      169,
+      170,
+      171,
+      172,
+      173,
+      174,
+      175,
+      176
+    ],
+    [
+      176,
+      177,
+      178,
+      179,
+      180,
+      181,
+      182,
+      183
+    ],
+    [
+      183,
+      184,
+      185,
+      186,
+      187,
+      188,
+      189,
+      190
+    ],
+    [
+      190,
+      191,
+      192,
+      193,
+      194,
+      195,
+      196,
+      197
+    ],
+    [
+      197,
+      198,
+      199,
+      200,
+      201,
+      202,
+      203,
+      204
+    ],
+    [
+      204,
+      205,
+      206,
+      207,
+      208,
+      209,
+      210,
+      211
+    ],
+    [
+      211,
+      212,
+      213,
+      214,
+      215,
+      216,
+      217,
+      218
+    ],
+    [
+      218,
+      219,
+      220,
+      221,
+      222,
+      223,
+      224,
+      225
+    ],
+    [
+      225,
+      226,
+      227,
+      228,
+      229,
+      230,
+      231,
+      232
+    ],
+    [
+      232,
+      233,
+      234,
+      235,
+      236,
+      237
+    ]
+  ],
+  "encounters": [
+    {
+      "encounter_date": "2019-11-21",
+      "provider": "ProCare Medical Group",
+      "specialty": "PCP",
+      "encounter_type": "Adult health examination",
+      "body_parts": [
+        "urinary tract",
+        "vagina",
+        "deltoid"
+      ],
+      "symptoms": [
+        "urinary symptoms",
+        "vaginitis symptoms"
+      ],
+      "diagnoses": [
+        "Acute urinary tract infection",
+        "Venereal disease screening",
+        "Acute vaginitis",
+        "Adult health examination"
+      ],
+      "treatments": [
+        "continued Keflex",
+        "urine culture ordered",
+        "STI screen",
+        "Diflucan prescribed",
+        "Flu shot administered"
+      ],
+      "medications": [
+        "Keflex",
+        "Diflucan 150 mg tablet",
+        "Flucelvax Quad"
+      ],
+      "work_status": "None",
+      "accident_timing": "PRE_ACCIDENT",
+      "causation_assessment": "LIKELY_PREEXISTING",
+      "significance": "Pre-accident medical history documenting GYN and UTI issues unrelated to the 2023 accident.",
+      "evidence_quote": "Administered 11/21/2019... Encounter signed-off by Jenta Alexander, FNP, 11/22/2019.",
+      "source_pages": [
+        36
+      ]
+    },
+    {
+      "encounter_date": "2019-11-25",
+      "provider": "ProCare Medical Group",
+      "specialty": "PCP",
+      "encounter_type": "Lab follow-up",
+      "body_parts": [
+        "vagina"
+      ],
+      "symptoms": [
+        "none reported at this time"
+      ],
+      "diagnoses": [
+        "Candidiasis of vagina"
+      ],
+      "treatments": [
+        "medication review",
+        "referral for abnormal results follow-up"
+      ],
+      "medications": [
+        "clotrimazole 1%",
+        "Diflucan 150 mg tablet",
+        "Metrogel Vaginal",
+        "Miconazole 7%"
+      ],
+      "work_status": "None",
+      "accident_timing": "PRE_ACCIDENT",
+      "causation_assessment": "LIKELY_PREEXISTING",
+      "significance": "Follow-up visit for prior GYN issues and lab results, unrelated to the 2023 accident.",
+      "evidence_quote": "App. Date/Time 11/25/2019 02:30PM... Encounter signed-off by Iyaku Terrell Russ, FNP, 11/27/2019.",
+      "source_pages": [
+        37,
+        38,
+        39
+      ]
+    },
+    {
+      "encounter_date": "2019-12-06",
+      "provider": "ProCare Medical Group",
+      "specialty": "Medical Group",
+      "encounter_type": "Office Visit",
+      "body_parts": [],
+      "symptoms": [],
+      "diagnoses": [],
+      "treatments": [
+        "CPT 99213"
+      ],
+      "medications": [],
+      "work_status": "",
+      "accident_timing": "PRE_ACCIDENT",
+      "causation_assessment": "UNCLEAR",
+      "significance": "Billing record confirms a medical visit occurred at this facility prior to the accident date.",
+      "evidence_quote": "12/06/2019 ... 99213",
+      "source_pages": [
+        115
+      ]
+    },
+    {
+      "encounter_date": "2019-12-21",
+      "provider": "ProCare Medical Group",
+      "specialty": "Medical Group",
+      "encounter_type": "Office Visit",
+      "body_parts": [],
+      "symptoms": [],
+      "diagnoses": [],
+      "treatments": [
+        "CPT 99213"
+      ],
+      "medications": [],
+      "work_status": "",
+      "accident_timing": "PRE_ACCIDENT",
+      "causation_assessment": "UNCLEAR",
+      "significance": "Billing record confirms a second medical visit occurred at this facility prior to the accident date.",
+      "evidence_quote": "12/21/2019 ... 99213",
+      "source_pages": [
+        115
+      ]
+    },
+    {
+      "encounter_date": "2020-01-28",
+      "provider": "ProCare Medical Group",
+      "specialty": "PCP",
+      "encounter_type": "STD screening and TB skin test",
+      "body_parts": [
+        "vagina",
+        "skin"
+      ],
+      "symptoms": [
+        "vaginal discharge with slight odor"
+      ],
+      "diagnoses": [
+        "Bacterial vaginosis",
+        "Tuberculosis screening"
+      ],
+      "treatments": [
+        "Clindamycin prescribed",
+        "Diflucan prescribed",
+        "TB skin test administered"
+      ],
+      "medications": [
+        "Aplisol 5 tub. unit/0.1 ml",
+        "Clindamycin HCl 300 mg capsule",
+        "clotrimazole 1%",
+        "Diflucan 150 mg tablet",
+        "Metrogel Vaginal",
+        "Miconazole 7%"
+      ],
+      "work_status": "None",
+      "accident_timing": "PRE_ACCIDENT",
+      "causation_assessment": "LIKELY_PREEXISTING",
+      "significance": "Pre-accident visit for GYN infection and TB screening, unrelated to the 2023 accident.",
+      "evidence_quote": "App. Date/Time 01/28/2020 08:30AM... Encounter signed-off by Cindy KoplitZ, FNP, 01/28/2020.",
+      "source_pages": [
+        40,
+        41,
+        42,
+        43
+      ]
+    },
+    {
+      "encounter_date": "2020-02-21",
+      "provider": "ProCare Medical Group",
+      "specialty": "Medical Group",
+      "encounter_type": "Office Visit",
+      "body_parts": [],
+      "symptoms": [],
+      "diagnoses": [],
+      "treatments": [
+        "CPT 81025"
+      ],
+      "medications": [],
+      "work_status": "",
+      "accident_timing": "PRE_ACCIDENT",
+      "causation_assessment": "UNCLEAR",
+      "significance": "Billing record confirms a medical visit occurred at this facility prior to the accident date.",
+      "evidence_quote": "02/21/2020 ... MARA SCHUH",
+      "source_pages": [
+        116
+      ]
+    },
+    {
+      "encounter_date": "2020-03-07",
+      "provider": "ProCare Medical Group",
+      "specialty": "Medical Group",
+      "encounter_type": "Office Visit",
+      "body_parts": [],
+      "symptoms": [],
+      "diagnoses": [],
+      "treatments": [
+        "CPT 81025"
+      ],
+      "medications": [],
+      "work_status": "",
+      "accident_timing": "PRE_ACCIDENT",
+      "causation_assessment": "UNCLEAR",
+      "significance": "Billing record confirms a medical visit occurred at this facility prior to the accident date.",
+      "evidence_quote": "03/07/2020 ... CINDY KOPUTZ",
+      "source_pages": [
+        116
+      ]
+    },
+    {
+      "encounter_date": "2021-03-15",
+      "provider": "ProCare Medical Group",
+      "specialty": "Primary Care",
+      "encounter_type": "Evaluation",
+      "body_parts": [
+        "ears",
+        "vagina"
+      ],
+      "symptoms": [
+        "difficulty hearing",
+        "possible bacterial vaginosis symptoms"
+      ],
+      "diagnoses": [
+        "Bacterial vaginosis",
+        "Impacted cerumen bilateral"
+      ],
+      "treatments": [
+        "Ear irrigation",
+        "Medication prescription"
+      ],
+      "medications": [
+        "Metronidazole Vaginal 0.75%",
+        "Diflucan 150 mg"
+      ],
+      "work_status": "",
+      "accident_timing": "PRE_ACCIDENT",
+      "causation_assessment": "LIKELY_PREEXISTING",
+      "significance": "Pre-accident primary care visit documenting ear and gynecological complaints. Establishes baseline health status prior to the August 2023 accident.",
+      "evidence_quote": "Encounter signed-off by Cindy Koplitiz, FNP, 03/15/2021",
+      "source_pages": [
+        57,
+        58
+      ]
+    },
+    {
+      "encounter_date": "2021-05-12",
+      "provider": "ProCare Medical Group",
+      "specialty": "Primary Care",
+      "encounter_type": "Evaluation",
+      "body_parts": [
+        "abdomen",
+        "urinary tract",
+        "GI tract"
+      ],
+      "symptoms": [
+        "abdominal discomfort",
+        "nausea",
+        "urgency and frequency with urination",
+        "constipation"
+      ],
+      "diagnoses": [
+        "Dysuria",
+        "Nausea with vomiting",
+        "Chronic constipation"
+      ],
+      "treatments": [
+        "Urinalysis",
+        "Urine culture",
+        "Abdominal ultrasound ordered",
+        "Medication prescription"
+      ],
+      "medications": [
+        "Macrobid 100 mg",
+        "Diflucan 150 mg",
+        "Raglan 10 mg",
+        "Limesse 145 mcg"
+      ],
+      "work_status": "",
+      "accident_timing": "PRE_ACCIDENT",
+      "causation_assessment": "LIKELY_PREEXISTING",
+      "significance": "Pre-accident primary care visit documenting abdominal, urinary, and GI complaints. No musculoskeletal injuries related to a crash are noted in this record.",
+      "evidence_quote": "App. Date/Time 05/12/2021 08:15AM",
+      "source_pages": [
+        59,
+        60,
+        61,
+        62
+      ]
+    },
+    {
+      "encounter_date": "2021-05-12",
+      "provider": "ProCare Medical Group (Cindy Kopitz, FNP)",
+      "specialty": "Primary Care / GYN",
+      "encounter_type": "Evaluation",
+      "body_parts": [
+        "Urinary tract"
+      ],
+      "symptoms": [],
+      "diagnoses": [],
+      "treatments": [
+        "Urinalysis",
+        "HCG test",
+        "Referral for PAP on 05/19/2021"
+      ],
+      "medications": [
+        "Macrobid 100 mg capsule",
+        "metroNIDAZOLE 500 mg tablet"
+      ],
+      "work_status": "",
+      "accident_timing": "PRE_ACCIDENT",
+      "causation_assessment": "UNCLEAR",
+      "significance": "Pre-accident visit documenting treatment for urinary/vaginal infection and referral for follow-up care.",
+      "evidence_quote": "Encounter signed-off by Cindy Kopitz, FNP, 05/12/2021.",
+      "source_pages": [
+        69,
+        70
+      ]
+    },
+    {
+      "encounter_date": "2021-05-19",
+      "provider": "ProCare Medical Group (Alex Foley, CNM)",
+      "specialty": "Gynecology",
+      "encounter_type": "Routine Gyn Exam",
+      "body_parts": [
+        "Pelvic",
+        "Reproductive system"
+      ],
+      "symptoms": [],
+      "diagnoses": [
+        "Contraception"
+      ],
+      "treatments": [
+        "Medication review",
+        "Vitals check"
+      ],
+      "medications": [
+        "Olosetron 10 mg-10 mg tablet",
+        "Diflucan 150 mg tablet",
+        "Macrobid 100 mg capsule",
+        "metroNIDAZOLE 500 mg tablet",
+        "ofloxacin 0.3 % ear drops",
+        "P-Vit Gummy",
+        "Reglan 10 mg tablet"
+      ],
+      "work_status": "",
+      "accident_timing": "PRE_ACCIDENT",
+      "causation_assessment": "UNCLEAR",
+      "significance": "Pre-accident follow-up visit for PAP and medication management; establishes baseline health status prior to the 2023 accident.",
+      "evidence_quote": "Chief Complaint: routine gyn exam",
+      "source_pages": [
+        70,
+        71
+      ]
+    },
+    {
+      "encounter_date": "2021-05-19",
+      "provider": "ProCare Medical Group (Alex Foley, CNM)",
+      "specialty": "Gynecology / Primary Care",
+      "encounter_type": "Gynecological Examination / Pap Smear Screening",
+      "body_parts": [
+        "Abdomen",
+        "Cervix",
+        "Uterus",
+        "Adnexa"
+      ],
+      "symptoms": [
+        "Right upper quadrant abdominal pain since October 2020",
+        "No vaginal or vulvar concerns"
+      ],
+      "diagnoses": [
+        "Z01.419: Encounter for gynecological examination (general) (routine) without abnormal findings",
+        "Z12.4: Encounter for screening for malignant neoplasm of cervix",
+        "Z30.40: Encounter for surveillance of implantable subdermal contraceptive"
+      ],
+      "treatments": [
+        "Pap smear sample taken",
+        "Nexplanon insertion site checked (intact)",
+        "Message sent to family practice regarding gallbladder ultrasound results"
+      ],
+      "medications": [],
+      "work_status": "",
+      "accident_timing": "PRE_ACCIDENT",
+      "causation_assessment": "LIKELY_PREEXISTING",
+      "significance": "This encounter documents the patient's gynecological health and abdominal pain history prior to the 2023 accident, establishing a baseline for pre-existing conditions.",
+      "evidence_quote": "Patient is a 25-year-old female who presents in clinic today for gynecological examination inclusive of Pap smear screening... Patient endorses that she has been dealing with right upper quadrant abdominal pain since her Nexplanon contraceptive implant was placed in October 2020.",
+      "source_pages": [
+        71,
+        72,
+        73
+      ]
+    },
+    {
+      "encounter_date": "2021-09-17",
+      "provider": "ProCare Medical Group (Cindy Koplitiz, FNP)",
+      "specialty": "Primary Care / Family Practice",
+      "encounter_type": "Evaluation for UTI and Vaginitis",
+      "body_parts": [
+        "Bladder",
+        "Vagina",
+        "Abdomen"
+      ],
+      "symptoms": [
+        "Urinary frequency",
+        "Urgency",
+        "Slight itching",
+        "Pain (dysuria)"
+      ],
+      "diagnoses": [
+        "R30.9: Painful micturition, unspecified",
+        "N76.0: Acute vaginitis"
+      ],
+      "treatments": [
+        "Urinalysis (Dipstick)",
+        "Urine Culture (Routine)",
+        "Vaginitis Panel (NU SWAB VAGINITIS PLUS)",
+        "Prescriptions for antibiotics and antifungal"
+      ],
+      "medications": [
+        "Macrobid 100 mg capsule",
+        "Diflucan 150 mg tablet"
+      ],
+      "work_status": "",
+      "accident_timing": "PRE_ACCIDENT",
+      "causation_assessment": "LIKELY_PREEXISTING",
+      "significance": "This encounter documents acute infectious conditions (UTI and vaginitis) treated prior to the 2023 accident, relevant for distinguishing pre-existing medical history from post-accident complaints.",
+      "evidence_quote": "This is a 25-year-old female who presents the clinic today in regards to possible bladder infection and vaginal itching. Patient states she been having urgency and frequency for the last week with slight itching and pain.",
+      "source_pages": [
+        74,
+        75,
+        76,
+        77,
+        78
+      ]
+    },
+    {
+      "encounter_date": "2022-05-14",
+      "provider": "ProCare Medical Group",
+      "specialty": "Primary Care / General",
+      "encounter_type": "Office Visit",
+      "body_parts": [],
+      "symptoms": [],
+      "diagnoses": [],
+      "treatments": [],
+      "medications": [],
+      "work_status": "",
+      "accident_timing": "PRE_ACCIDENT",
+      "causation_assessment": "LIKELY_PREEXISTING",
+      "significance": "Documents a medical visit prior to the 2023 accident, establishing a history of care at ProCare Medical Group. Relevant for assessing pre-existing conditions or prior treatment patterns.",
+      "evidence_quote": "05/14/2022 ... CHARGE 99214",
+      "source_pages": [
+        122
+      ]
+    },
+    {
+      "encounter_date": "2022-08-18",
+      "provider": "ProCare Medical Group",
+      "specialty": "Primary Care / General",
+      "encounter_type": "Office Visit",
+      "body_parts": [],
+      "symptoms": [],
+      "diagnoses": [],
+      "treatments": [],
+      "medications": [],
+      "work_status": "",
+      "accident_timing": "PRE_ACCIDENT",
+      "causation_assessment": "LIKELY_PREEXISTING",
+      "significance": "Second pre-accident visit recorded in billing history. Indicates ongoing medical management prior to the MVA.",
+      "evidence_quote": "08/18/2022 ... CHARGE 99214",
+      "source_pages": [
+        123
+      ]
+    },
+    {
+      "encounter_date": "2022-09-02",
+      "provider": "ProCare Medical Group",
+      "specialty": "Primary Care / General",
+      "encounter_type": "Office Visit",
+      "body_parts": [],
+      "symptoms": [],
+      "diagnoses": [],
+      "treatments": [],
+      "medications": [],
+      "work_status": "",
+      "accident_timing": "PRE_ACCIDENT",
+      "causation_assessment": "LIKELY_PREEXISTING",
+      "significance": "Third pre-accident visit recorded in billing history. Further establishes medical history prior to the 2023 accident.",
+      "evidence_quote": "09/02/2022 ... PAYMENT ACH",
+      "source_pages": [
+        123
+      ]
+    },
+    {
+      "encounter_date": "2022-12-15",
+      "provider": "ProCare Medical Group / LISA ETTIENNE, DNP",
+      "specialty": "Primary Care",
+      "encounter_type": "Telehealth Visit / Results Review",
+      "body_parts": [
+        "vagina",
+        "vertebral column"
+      ],
+      "symptoms": [
+        "None recorded at visit"
+      ],
+      "diagnoses": [
+        "Candidiasis of vagina",
+        "Hemangioma of vertebral column",
+        "Vitamin D deficiency"
+      ],
+      "treatments": [
+        "Prescription for Diflucan 150 mg"
+      ],
+      "medications": [
+        "Diflucan 150 mg tablet",
+        "Diclofenac sodium 75 mg",
+        "Tizanidine 4 mg",
+        "Metronidazole 500 mg",
+        "Nitrofurantoin 100 mg",
+        "Pyridium 100 mg",
+        "Ergocalciferol"
+      ],
+      "work_status": "",
+      "accident_timing": "PRE_ACCIDENT",
+      "causation_assessment": "LIKELY_PREEXISTING",
+      "significance": "Documents pre-existing hemangioma of the vertebral column and vitamin D deficiency prior to the accident date, establishing a baseline for spinal conditions.",
+      "evidence_quote": "Victoria Is a 26 year old with medicals oonoems of hemangloma of the vertebral column and vitamin I) deficiency... Assessment/Plan 1. Candidiasis ofvagine-",
+      "source_pages": [
+        99,
+        100,
+        101
+      ]
+    },
+    {
+      "encounter_date": "2023-08-03",
+      "provider": "Big Bend (Village of) Fire Department / Prohealth Waukesha Memorial Hosp-Mukwonago",
+      "specialty": "Emergency Medical Services",
+      "encounter_type": "Prehospital Care / Transport",
+      "body_parts": [
+        "head",
+        "left index finger",
+        "cervical spine",
+        "upper back",
+        "right knee"
+      ],
+      "symptoms": [
+        "left side head pain",
+        "left index finger knuckle laceration",
+        "pain over cervical spine",
+        "upper back pain",
+        "right knee pain"
+      ],
+      "diagnoses": [
+        "Injury-Head w/o Loss of Consciousness",
+        "Secondary Injury - Neck"
+      ],
+      "treatments": [
+        "bandaid and ice pack applied to finger",
+        "ice pack applied to head",
+        "c-collared",
+        "strapped to cot",
+        "transported to ER"
+      ],
+      "medications": [],
+      "work_status": "",
+      "accident_timing": "SAME_DAY",
+      "causation_assessment": "LIKELY_RELATED",
+      "significance": "This encounter documents the immediate injuries sustained on the day of the accident and the transport to the emergency department.",
+      "evidence_quote": "Patient complained of left side head pain... left index finger knuckle had a small laceration... pain over cervical spine and upper back and she also complained of right knee pain.",
+      "source_pages": [
+        170,
+        171,
+        172,
+        173
+      ]
+    },
+    {
+      "encounter_date": "2023-08-03",
+      "provider": "ProHealth Waukesha Memorial Hospital, Inc. Mukwonago Emergency",
+      "specialty": "ER",
+      "encounter_type": "ER visit",
+      "body_parts": [
+        "neck",
+        "upper thoracic spine",
+        "right knee",
+        "head"
+      ],
+      "symptoms": [
+        "neck pain",
+        "upper back pain",
+        "right knee pain",
+        "headache"
+      ],
+      "diagnoses": [
+        "Contusion of right knee, initial encounter",
+        "Sprain of ligaments of thoracic spine, initial encounter",
+        "Cervicalgia",
+        "Pain in right shoulder",
+        "Pain in left shoulder",
+        "Headache, unspecified"
+      ],
+      "treatments": [
+        "CT scan of the C-spine",
+        "X-ray of the T-spine and chest",
+        "Ketorolac for pain",
+        "Prescription for Naprosyn provided"
+      ],
+      "medications": [
+        "Ketorolac",
+        "Naprosyn"
+      ],
+      "work_status": "",
+      "accident_timing": "SAME_DAY",
+      "causation_assessment": "LIKELY_RELATED",
+      "significance": "Initial emergency evaluation immediately following the motor vehicle accident. Documents acute complaints and negative imaging for fracture.",
+      "evidence_quote": "Patient presents ED for evaluation after motor vehicle crash... Patient is complaining neck pain and she does have some tenderness in her neck and upper thoracic spine.",
+      "source_pages": [
+        188,
+        189,
+        190
+      ]
+    },
+    {
+      "encounter_date": "2023-08-03",
+      "provider": "ProHealth Waukesha Memorial Hospital, Inc.",
+      "specialty": "ER",
+      "encounter_type": "ER visit",
+      "body_parts": [
+        "cervical spine",
+        "thoracic spine",
+        "right knee",
+        "chest",
+        "abdomen"
+      ],
+      "symptoms": [
+        "neck pain",
+        "bilateral superior shoulder pain",
+        "right knee pain",
+        "mild redness to right knee",
+        "diffuse tenderness posterior neck",
+        "tender along the upper thoracic spine"
+      ],
+      "diagnoses": [
+        "acute injury that poses a threat to life or bodily function",
+        "No acute fracture or malalignment identified (C-spine, T-spine)",
+        "Incidental nonaggressive-appearing lytic lesion in the T1 vertebral body"
+      ],
+      "treatments": [
+        "C-collar placed and removed",
+        "CT C-Spine WO Contrast",
+        "XR Chest AP/PA 1 View",
+        "XR Spine Thoracic 3 Views",
+        "Ketorolac injection",
+        "Naproxen prescription"
+      ],
+      "medications": [
+        "ketorolac (TORADOL) injection 30 mg",
+        "naproxen (NAPROSYN) 500 MG tablet"
+      ],
+      "work_status": "",
+      "accident_timing": "SAME_DAY",
+      "causation_assessment": "LIKELY_RELATED",
+      "significance": "Initial emergency evaluation following MVA on the same day. Documents acute complaints of neck and knee pain, rules out fractures via CT and X-ray, and notes an incidental T1 vertebral lesion potentially pre-existing.",
+      "evidence_quote": "passenger in MVA today... c/o neck pain and bilateral superior shoulder pain",
+      "source_pages": [
+        190,
+        191,
+        192,
+        193,
+        194,
+        195,
+        196,
+        197
+      ]
+    },
+    {
+      "encounter_date": "2023-08-03",
+      "provider": "ProHealth Waukesha Memorial Hospital, Inc.",
+      "specialty": "Hospital",
+      "encounter_type": "Admission/Discharge",
+      "body_parts": [],
+      "symptoms": [
+        "Pain"
+      ],
+      "diagnoses": [],
+      "treatments": [
+        "Ketorolac injection",
+        "Fall Risk Assessment",
+        "Skin Injury Prevention",
+        "Patient Education (Tobacco, Safety, Medication Management)"
+      ],
+      "medications": [
+        "Ketorolac (Toradol) 30 mg IM"
+      ],
+      "work_status": "",
+      "accident_timing": "SAME_DAY",
+      "causation_assessment": "UNCLEAR",
+      "significance": "Documents a hospital admission and discharge on the date of the accident with administration of pain medication, though specific injury diagnoses are not detailed in these pages.",
+      "evidence_quote": "Adm: 8/3/2023, D/C: 8/3/2023... ketorolac (TORADOL) injection 30 mg",
+      "source_pages": [
+        197,
+        198,
+        199,
+        200,
+        201,
+        202,
+        203,
+        204
+      ]
+    },
+    {
+      "encounter_date": "2023-08-03",
+      "provider": "ProHealth Waukesha Memorial Hospital, Inc.",
+      "specialty": "ER",
+      "encounter_type": "Discharge",
+      "body_parts": [],
+      "symptoms": [],
+      "diagnoses": [],
+      "treatments": [
+        "Patient Education",
+        "Comfort Menu Review"
+      ],
+      "medications": [],
+      "work_status": "",
+      "accident_timing": "SAME_DAY",
+      "causation_assessment": "UNCLEAR",
+      "significance": "Confirms hospital admission and discharge on the date of the accident. These pages contain administrative discharge instructions and education templates but do not document specific injuries, symptoms, or diagnoses for this patient.",
+      "evidence_quote": "Adm: 8/3/2023, D/C: 8/3/2023",
+      "source_pages": [
+        204,
+        205,
+        206,
+        207,
+        209
+      ]
+    },
+    {
+      "encounter_date": "2023-08-03",
+      "provider": "ProHealth Waukesha Memorial Hospital, Inc.",
+      "specialty": "",
+      "encounter_type": "Admission/Discharge",
+      "body_parts": [],
+      "symptoms": [],
+      "diagnoses": [],
+      "treatments": [],
+      "medications": [],
+      "work_status": "",
+      "accident_timing": "SAME_DAY",
+      "causation_assessment": "UNCLEAR",
+      "significance": "Documents a hospital admission and discharge on the date of the accident, confirming medical contact occurred, though clinical details are absent from these pages.",
+      "evidence_quote": "Adm: 8/3/2023, D/C: 8/3/2023",
+      "source_pages": [
+        211,
+        212,
+        213,
+        214,
+        215,
+        216,
+        217,
+        218
+      ]
+    },
+    {
+      "encounter_date": "2023-08-03",
+      "provider": "ProHealth Waukesha Memorial Hospital, Inc.",
+      "specialty": "ER",
+      "encounter_type": "ER visit",
+      "body_parts": [
+        "back",
+        "shoulder",
+        "neck",
+        "head"
+      ],
+      "symptoms": [
+        "pain",
+        "constant pain",
+        "aching pain"
+      ],
+      "diagnoses": [],
+      "treatments": [
+        "Vital signs monitoring",
+        "Pain assessment"
+      ],
+      "medications": [],
+      "work_status": "",
+      "accident_timing": "SAME_DAY",
+      "causation_assessment": "LIKELY_RELATED",
+      "significance": "Documents acute presentation on the date of the accident with high pain scores (8-10/10) in multiple body regions including back, shoulder, and neck.",
+      "evidence_quote": "Pain Location back;shoulder;neck -BB at 08/03/23 1011",
+      "source_pages": [
+        218,
+        219,
+        220,
+        221,
+        222,
+        223,
+        224,
+        225
+      ]
+    },
+    {
+      "encounter_date": "2023-08-03",
+      "provider": "ProHealth Waukesha Memorial Hospital, Inc.",
+      "specialty": "ER",
+      "encounter_type": "ER visit",
+      "body_parts": [
+        "back",
+        "shoulder",
+        "neck",
+        "head",
+        "right knee"
+      ],
+      "symptoms": [
+        "pain",
+        "tenderness",
+        "swelling",
+        "headache",
+        "mildly impaired mobility"
+      ],
+      "diagnoses": [],
+      "treatments": [
+        "cervical collar",
+        "ice pack applied",
+        "HOB elevated",
+        "positioned for comfort",
+        "pain management discussed",
+        "prescriptions reviewed/given",
+        "follow-up care reviewed",
+        "work note given"
+      ],
+      "medications": [],
+      "work_status": "work note given",
+      "accident_timing": "SAME_DAY",
+      "causation_assessment": "LIKELY_RELATED",
+      "significance": "This is the initial emergency department evaluation on the date of the accident, documenting acute pain in multiple regions and trauma management protocols initiated following an MVA.",
+      "evidence_quote": "Adm: 8/3/2023, D/C: 8/3/2023... Presents via EMS with MVA",
+      "source_pages": [
+        225,
+        226,
+        227,
+        228,
+        229,
+        230,
+        231,
+        232
+      ]
+    },
+    {
+      "encounter_date": "2023-08-03",
+      "provider": "ProHealth Waukesha Memorial Hospital, Inc.",
+      "specialty": "ER",
+      "encounter_type": "ER visit / Admission & Discharge",
+      "body_parts": [
+        "neck",
+        "upper back",
+        "right knee"
+      ],
+      "symptoms": [
+        "neck pain",
+        "upper back pain",
+        "R knee pain"
+      ],
+      "diagnoses": [],
+      "treatments": [
+        "pain management discussed",
+        "prescriptions reviewed/given",
+        "follow-up care reviewed",
+        "work note given"
+      ],
+      "medications": [],
+      "work_status": "work note given",
+      "accident_timing": "SAME_DAY",
+      "causation_assessment": "LIKELY_RELATED",
+      "significance": "Initial medical presentation immediately following the motor vehicle accident, documenting acute pain complaints and discharge planning.",
+      "evidence_quote": "Presents via EMS with MVA... Reports neck, upper back, R knee pain.",
+      "source_pages": [
+        232,
+        233
+      ]
+    },
+    {
+      "encounter_date": "2023-11-28",
+      "provider": "Dr. Mark Sirotinskiy / Layton Ave Injury",
+      "specialty": "Chiropractic",
+      "encounter_type": "Initial evaluation",
+      "body_parts": [
+        "Cervical spine",
+        "Thoracic spine",
+        "Neck",
+        "Mid-Back"
+      ],
+      "symptoms": [
+        "Neck Pain",
+        "Mid-Back Pain"
+      ],
+      "diagnoses": [
+        "Cervical spine sprain (S13.4XXA)",
+        "Cervical spine strain (S16.1 XXA)",
+        "Thoracic spine sprain (S23.3)",
+        "Thoracic spine strain (S29.012A)"
+      ],
+      "treatments": [
+        "New Patient evaluation",
+        "Neurostimulation Electrodes",
+        "Ice/Heat",
+        "Mechanical Traction",
+        "EMS"
+      ],
+      "medications": [],
+      "work_status": "",
+      "accident_timing": "POST_ACCIDENT",
+      "causation_assessment": "LIKELY_RELATED",
+      "significance": "Initial chiropractic evaluation documenting acute pain and explicitly linking diagnoses to the motor vehicle accident.",
+      "evidence_quote": "The diagnoses above are causally related to the patient's motor vehicle Accident on: 8/3/2023",
+      "source_pages": [
+        163,
+        164
+      ]
+    },
+    {
+      "encounter_date": "2023-11-30",
+      "provider": "Dr. Mark Sirotinskiy / Layton Ave Injury",
+      "specialty": "Chiropractic",
+      "encounter_type": "Follow-up",
+      "body_parts": [
+        "Cervical spine",
+        "Thoracic spine",
+        "Neck",
+        "Mid-Back"
+      ],
+      "symptoms": [
+        "Neck Pain",
+        "Mid-Back Pain"
+      ],
+      "diagnoses": [
+        "Cervical spine sprain (S13.4XXA)",
+        "Cervical spine strain (S16.1 XXA)",
+        "Thoracic spine sprain (S23.3)",
+        "Thoracic spine strain (S29.012A)"
+      ],
+      "treatments": [
+        "Ice/Heat",
+        "Mechanical Traction",
+        "EMS",
+        "Therapeutic exercises",
+        "Adjustments"
+      ],
+      "medications": [],
+      "work_status": "",
+      "accident_timing": "POST_ACCIDENT",
+      "causation_assessment": "LIKELY_RELATED",
+      "significance": "Follow-up visit two days after initial evaluation showing continued pain and ongoing conservative treatment plan.",
+      "evidence_quote": "Ms. Williams involved in a MVA on 8/3/2023 and was the driver.",
+      "source_pages": [
+        162
+      ]
+    },
+    {
+      "encounter_date": "2023-11-30",
+      "provider": "Layton Ave Injury / Dr. Mark Sirotinskiy",
+      "specialty": "Chiropractic",
+      "encounter_type": "Follow-up treatment",
+      "body_parts": [
+        "cervical spine",
+        "thoracic spine",
+        "trapezius"
+      ],
+      "symptoms": [
+        "Neck Pain 8/10 VAS",
+        "Mid-Back Pain 8/10 VAS",
+        "sharp, achy and stiff pain",
+        "worse by Twisting/Rotation",
+        "worse by Bending and Lifting"
+      ],
+      "diagnoses": [
+        "Cervical spine sprain (S13.4XXA)",
+        "Cervical spine strain (S16.1 XXA)",
+        "Thoracic spine sprain (S23.3)",
+        "Thoracic spine strain (S29.012A)"
+      ],
+      "treatments": [
+        "Ice/Heat",
+        "Mechanical Traction",
+        "EMS",
+        "Therapeutic exercises",
+        "Adjustments"
+      ],
+      "medications": [],
+      "work_status": "",
+      "accident_timing": "POST_ACCIDENT",
+      "causation_assessment": "LIKELY_RELATED",
+      "significance": "Earliest encounter in this set, establishing the baseline of ongoing treatment and symptom reporting for the MVA injuries.",
+      "evidence_quote": "Description of Event: Ms. Williams involved in a MVA on 8/3/2023... The patient feels the same as last visit",
+      "source_pages": [
+        162
+      ]
+    },
+    {
+      "encounter_date": "2023-12-01",
+      "provider": "Layton Ave Injury / Dr. Mark Sirotinskiy",
+      "specialty": "Chiropractic",
+      "encounter_type": "Follow-up treatment",
+      "body_parts": [
+        "cervical spine",
+        "thoracic spine",
+        "trapezius"
+      ],
+      "symptoms": [
+        "Neck Pain 8/10 VAS",
+        "Mid-Back Pain 8/10 VAS",
+        "sharp, achy and stiff pain",
+        "worse by Twisting/Rotation",
+        "worse by Bending and Lifting"
+      ],
+      "diagnoses": [
+        "Cervical spine sprain (S13.4XXA)",
+        "Cervical spine strain (S16.1 XXA)",
+        "Thoracic spine sprain (S23.3)",
+        "Thoracic spine strain (S29.012A)"
+      ],
+      "treatments": [
+        "Ice/Heat",
+        "Mechanical Traction",
+        "EMS",
+        "Therapeutic exercises",
+        "Adjustments"
+      ],
+      "medications": [],
+      "work_status": "",
+      "accident_timing": "POST_ACCIDENT",
+      "causation_assessment": "LIKELY_RELATED",
+      "significance": "Part of a series of frequent visits in December 2023 documenting persistent symptoms attributed to the August 2023 MVA.",
+      "evidence_quote": "Description of Event: Ms. Williams involved in a MVA on 8/3/2023... The patient feels the same as last visit",
+      "source_pages": [
+        161
+      ]
+    },
+    {
+      "encounter_date": "2023-12-04",
+      "provider": "Layton Ave Injury / Dr. Mark Sirotinskiy",
+      "specialty": "Chiropractic",
+      "encounter_type": "Follow-up treatment",
+      "body_parts": [
+        "cervical spine",
+        "thoracic spine",
+        "trapezius"
+      ],
+      "symptoms": [
+        "Neck Pain 8/10 VAS",
+        "Mid-Back Pain 8/10 VAS",
+        "sharp, achy and stiff pain",
+        "worse by Twisting/Rotation",
+        "worse by Bending and Lifting"
+      ],
+      "diagnoses": [
+        "Cervical spine sprain (S13.4XXA)",
+        "Cervical spine strain (S16.1 XXA)",
+        "Thoracic spine sprain (S23.3)",
+        "Thoracic spine strain (S29.012A)"
+      ],
+      "treatments": [
+        "Ice/Heat",
+        "Mechanical Traction",
+        "EMS",
+        "Therapeutic exercises",
+        "Adjustments"
+      ],
+      "medications": [],
+      "work_status": "",
+      "accident_timing": "POST_ACCIDENT",
+      "causation_assessment": "LIKELY_RELATED",
+      "significance": "Documents continued chiropractic management for the same MVA-related complaints with consistent pain ratings.",
+      "evidence_quote": "Description of Event: Ms. Williams involved in a MVA on 8/3/2023... The patient feels the same as last visit",
+      "source_pages": [
+        160
+      ]
+    },
+    {
+      "encounter_date": "2023-12-06",
+      "provider": "Layton Ave Injury / Dr. Mark Sirotinskiy",
+      "specialty": "Chiropractic",
+      "encounter_type": "Follow-up treatment",
+      "body_parts": [
+        "cervical spine",
+        "thoracic spine",
+        "trapezius"
+      ],
+      "symptoms": [
+        "Neck Pain 8/10 VAS",
+        "Mid-Back Pain 8/10 VAS",
+        "sharp, achy and stiff pain",
+        "worse by Twisting/Rotation",
+        "worse by Bending and Lifting"
+      ],
+      "diagnoses": [
+        "Cervical spine sprain (S13.4XXA)",
+        "Cervical spine strain (S16.1 XXA)",
+        "Thoracic spine sprain (S23.3)",
+        "Thoracic spine strain (S29.012A)"
+      ],
+      "treatments": [
+        "Ice/Heat",
+        "Mechanical Traction",
+        "EMS",
+        "Therapeutic exercises",
+        "Adjustments"
+      ],
+      "medications": [],
+      "work_status": "",
+      "accident_timing": "POST_ACCIDENT",
+      "causation_assessment": "LIKELY_RELATED",
+      "significance": "Continues the pattern of consistent treatment for MVA-related neck and back pain with no change in reported symptoms.",
+      "evidence_quote": "Description of Event: Ms. Williams involved in a MVA on 8/3/2023... The patient feels the same as last visit",
+      "source_pages": [
+        159
+      ]
+    },
+    {
+      "encounter_date": "2023-12-08",
+      "provider": "Layton Ave Injury / Dr. Mark Sirotinskiy",
+      "specialty": "Chiropractic",
+      "encounter_type": "Follow-up treatment",
+      "body_parts": [
+        "cervical spine",
+        "thoracic spine",
+        "trapezius"
+      ],
+      "symptoms": [
+        "Neck Pain 8/10 VAS",
+        "Mid-Back Pain 8/10 VAS",
+        "sharp and stiff pain",
+        "worse by Twisting/Rotation",
+        "worse by Bending and Lifting"
+      ],
+      "diagnoses": [
+        "Cervical spine sprain (S13.4XXA)",
+        "Cervical spine strain (S16.1 XXA)",
+        "Thoracic spine sprain (S23.3)",
+        "Thoracic spine strain (S29.012A)"
+      ],
+      "treatments": [
+        "Ice/Heat",
+        "Mechanical Traction",
+        "EMS",
+        "Therapeutic exercises",
+        "Adjustments"
+      ],
+      "medications": [],
+      "work_status": "no lifting more than 5 pounds for the next 2 weeks.",
+      "accident_timing": "POST_ACCIDENT",
+      "causation_assessment": "LIKELY_RELATED",
+      "significance": "Includes a specific work restriction note and a new referral to a pain specialist, indicating escalation in care due to persistent symptoms.",
+      "evidence_quote": "Patient was provided work restriction note consisting of no lifting more than 5 pounds for the next 2 weeks. The patient was also provided a referral to a pain specialist.",
+      "source_pages": [
+        157,
+        158
+      ]
+    },
+    {
+      "encounter_date": "2023-12-11",
+      "provider": "Dr. Mark Sirotinskiy / Layton Ave Injury",
+      "specialty": "Chiropractic",
+      "encounter_type": "Follow-up",
+      "body_parts": [
+        "cervical spine",
+        "thoracic spine",
+        "trapezius"
+      ],
+      "symptoms": [
+        "neck pain",
+        "mid-back pain"
+      ],
+      "diagnoses": [
+        "Cervical spine sprain",
+        "Cervical spine strain",
+        "Thoracic spine sprain",
+        "Thoracic spine strain"
+      ],
+      "treatments": [
+        "Ice/Heat",
+        "Mechanical Traction",
+        "EMS",
+        "Therapeutic exercises",
+        "Adjustments"
+      ],
+      "medications": [],
+      "work_status": "",
+      "accident_timing": "POST_ACCIDENT",
+      "causation_assessment": "LIKELY_RELATED",
+      "significance": "Documents ongoing neck and mid-back pain rated 8/10 linked to the MVA, with standard chiropractic treatment plan initiated.",
+      "evidence_quote": "Ms. Williams involved in a MVA on 8/3/2023... Neck Pain that is rated 8/10 on VAS",
+      "source_pages": [
+        155
+      ]
+    },
+    {
+      "encounter_date": "2023-12-11",
+      "provider": "Layton Ave Injury / Dr. Mark Sirotinskiy",
+      "specialty": "Chiropractic",
+      "encounter_type": "Follow-up treatment",
+      "body_parts": [
+        "cervical spine",
+        "thoracic spine",
+        "trapezius"
+      ],
+      "symptoms": [
+        "Neck Pain 8/10 VAS",
+        "Mid-Back Pain 8/10 VAS",
+        "sharp, achy and stiff pain",
+        "worse by Twisting/Rotation",
+        "worse by Bending and Lifting"
+      ],
+      "diagnoses": [
+        "Cervical spine sprain (S13.4XXA)",
+        "Cervical spine strain (S16.1 XXA)",
+        "Thoracic spine sprain (S23.3)",
+        "Thoracic spine strain (S29.012A)"
+      ],
+      "treatments": [
+        "Ice/Heat",
+        "Mechanical Traction",
+        "EMS",
+        "Therapeutic exercises",
+        "Adjustments"
+      ],
+      "medications": [],
+      "work_status": "The patient was taken off of work for 2 weeks.",
+      "accident_timing": "POST_ACCIDENT",
+      "causation_assessment": "LIKELY_RELATED",
+      "significance": "Documents ongoing treatment with persistent high pain levels (8/10) and results in a 2-week work restriction, indicating significant functional impairment linked to the MVA.",
+      "evidence_quote": "Description of Event: Ms. Williams involved in a MVA on 8/3/2023... The patient was taken off of work for 2 weeks.",
+      "source_pages": [
+        155,
+        156
+      ]
+    },
+    {
+      "encounter_date": "2023-12-12",
+      "provider": "Sara I Vanderburgh, PA-C / Midwest Orthopedic Network Wisconsin",
+      "specialty": "Orthopedics",
+      "encounter_type": "Medication management",
+      "body_parts": [
+        "Muscles",
+        "Affected Area"
+      ],
+      "symptoms": [
+        "Muscle spasms",
+        "Pain"
+      ],
+      "diagnoses": [],
+      "treatments": [
+        "Prescription of Tizanidine",
+        "Prescription of Medrol Dosepak",
+        "Prescription of Lidopro Ointment"
+      ],
+      "medications": [
+        "Tizanidine 2 mg",
+        "Medrol Dosepak 4 mg",
+        "Lidopro 4% Ointment"
+      ],
+      "work_status": "",
+      "accident_timing": "POST_ACCIDENT",
+      "causation_assessment": "UNCLEAR",
+      "significance": "Prescription of muscle relaxant, steroid taper, and topical analgesic for pain and spasms following chiropractic care.",
+      "evidence_quote": "TAKE ONE TABLET BY MOUTH AT BEDTIME AS NEEDED FOR MUSCLE SPASMS",
+      "source_pages": [
+        165,
+        166,
+        167,
+        168
+      ]
+    },
+    {
+      "encounter_date": "2023-12-12",
+      "provider": "Midwest Orthopedic Network (Shailesh Gandhi, MD / Sara Vanderburgh, PA-C)",
+      "specialty": "Orthopedics",
+      "encounter_type": "Initial Consultation",
+      "body_parts": [
+        "cervical spine",
+        "thoracic spine",
+        "right trapezius",
+        "neck",
+        "upper back",
+        "chest"
+      ],
+      "symptoms": [
+        "neck pain",
+        "thoracic back pain",
+        "radiating pain to right chest",
+        "paresthesias",
+        "intermittent headaches",
+        "trouble taking deep breaths due to pain and muscle spasms"
+      ],
+      "diagnoses": [
+        "neck and thoracic back pain following motor vehicle accident"
+      ],
+      "treatments": [
+        "trigger point injection (bupivacaine) right trapezius",
+        "dry needling",
+        "ordered MRI of cervical and thoracic spine",
+        "physical therapy referral"
+      ],
+      "medications": [
+        "Medrol Dosepak",
+        "LidoPro",
+        "tizanidine"
+      ],
+      "work_status": "Continue to remain off of work until after her next visit",
+      "accident_timing": "POST_ACCIDENT",
+      "causation_assessment": "LIKELY_RELATED",
+      "significance": "This is the first specialty evaluation following the accident, documenting ongoing pain and initiating a treatment plan including injections, imaging, and therapy.",
+      "evidence_quote": "The patient is a 27-year-old female presenting today for complaints of neck and thoracic back pain following a motor vehicle accident that occurred on 08/03/2023.",
+      "source_pages": [
+        174,
+        175,
+        176
+      ]
+    },
+    {
+      "encounter_date": "2023-12-12",
+      "provider": "Midwest Orthopedic Network / Dr. Shailesh Gandhi MD / Sara Vanderburgh PA-C",
+      "specialty": "Orthopedics",
+      "encounter_type": "Consultation",
+      "body_parts": [
+        "Neck",
+        "Thoracic back"
+      ],
+      "symptoms": [
+        "Neck pain",
+        "Thoracic back pain"
+      ],
+      "diagnoses": [
+        "Neck pain",
+        "Thoracic back pain"
+      ],
+      "treatments": [
+        "MRI ordered (Cervical and Thoracic)",
+        "Injection (Trigger Point)",
+        "Physical Therapy Referral"
+      ],
+      "medications": [
+        "Medrol Dosepak",
+        "Muscle relaxers",
+        "LidoPro ointment"
+      ],
+      "work_status": "",
+      "accident_timing": "POST_ACCIDENT",
+      "causation_assessment": "AGGRAVATION_POSSIBLE",
+      "significance": "Initial orthopedic evaluation post-MVA where imaging and injections were ordered; subsequent note confirms medications prescribed at this visit.",
+      "evidence_quote": "Appointment Date: 12/12/2023... DIAGNOSIS: Neck pain / Thoracic back pain",
+      "source_pages": [
+        176,
+        177,
+        178,
+        183
+      ]
+    },
+    {
+      "encounter_date": "2023-12-13",
+      "provider": "Dr. Mark Sirotinskiy / Layton Ave Injury",
+      "specialty": "Chiropractic",
+      "encounter_type": "Follow-up",
+      "body_parts": [
+        "cervical spine",
+        "thoracic spine",
+        "trapezius"
+      ],
+      "symptoms": [
+        "neck pain",
+        "mid-back pain"
+      ],
+      "diagnoses": [
+        "Cervical spine sprain",
+        "Cervical spine strain",
+        "Thoracic spine sprain",
+        "Thoracic spine strain"
+      ],
+      "treatments": [
+        "Ice/Heat",
+        "Mechanical Traction",
+        "EMS",
+        "Therapeutic exercises",
+        "Adjustments",
+        "Referral to specialist noted"
+      ],
+      "medications": [],
+      "work_status": "",
+      "accident_timing": "POST_ACCIDENT",
+      "causation_assessment": "LIKELY_RELATED",
+      "significance": "Notes that patient saw a specialist for an injection and MRI order, indicating escalation of care beyond chiropractic.",
+      "evidence_quote": "The patient saw the specialist who provided an injection, prescribed medication, and ordered an MRI.",
+      "source_pages": [
+        153,
+        154
+      ]
+    },
+    {
+      "encounter_date": "2023-12-18",
+      "provider": "Dr. Mark Sirotinskiy / Layton Ave Injury",
+      "specialty": "Chiropractic",
+      "encounter_type": "Follow-up",
+      "body_parts": [
+        "cervical spine",
+        "thoracic spine",
+        "trapezius"
+      ],
+      "symptoms": [
+        "neck pain",
+        "mid-back pain"
+      ],
+      "diagnoses": [
+        "Cervical spine sprain",
+        "Cervical spine strain",
+        "Thoracic spine sprain",
+        "Thoracic spine strain"
+      ],
+      "treatments": [
+        "Ice/Heat",
+        "Mechanical Traction",
+        "EMS",
+        "Therapeutic exercises",
+        "Adjustments",
+        "MRI scheduled"
+      ],
+      "medications": [],
+      "work_status": "",
+      "accident_timing": "POST_ACCIDENT",
+      "causation_assessment": "LIKELY_RELATED",
+      "significance": "Confirms MRI appointment was scheduled for the same day as this visit.",
+      "evidence_quote": "The patient is scheduled for an MRI later today.",
+      "source_pages": [
+        151,
+        152
+      ]
+    },
+    {
+      "encounter_date": "2023-12-20",
+      "provider": "Dr. Mark Sirotinskiy / Layton Ave Injury",
+      "specialty": "Chiropractic",
+      "encounter_type": "Follow-up",
+      "body_parts": [
+        "cervical spine",
+        "thoracic spine",
+        "trapezius"
+      ],
+      "symptoms": [
+        "neck pain",
+        "mid-back pain"
+      ],
+      "diagnoses": [
+        "Cervical spine sprain",
+        "Cervical spine strain",
+        "Thoracic spine sprain",
+        "Thoracic spine strain"
+      ],
+      "treatments": [
+        "Ice/Heat",
+        "Mechanical Traction",
+        "EMS",
+        "Therapeutic exercises",
+        "Adjustments",
+        "MRI rescheduled"
+      ],
+      "medications": [],
+      "work_status": "",
+      "accident_timing": "POST_ACCIDENT",
+      "causation_assessment": "LIKELY_RELATED",
+      "significance": "Indicates the previously scheduled MRI was rescheduled for the following week.",
+      "evidence_quote": "The patient' MRI was rescheduled for next week.",
+      "source_pages": [
+        149,
+        150
+      ]
+    },
+    {
+      "encounter_date": "2023-12-20",
+      "provider": "Milwaukee MH Imaging / Dr. Malcolm Hatfield",
+      "specialty": "Radiology",
+      "encounter_type": "Imaging",
+      "body_parts": [
+        "Thoracic spine"
+      ],
+      "symptoms": [
+        "Trauma pain"
+      ],
+      "diagnoses": [
+        "Soft tissue swelling",
+        "Disc and facet disease"
+      ],
+      "treatments": [
+        "MRI Thoracic Spine without contrast"
+      ],
+      "medications": [],
+      "work_status": "",
+      "accident_timing": "POST_ACCIDENT",
+      "causation_assessment": "AGGRAVATION_POSSIBLE",
+      "significance": "Imaging reveals soft tissue swelling consistent with contusion alongside pre-existing disc and facet disease.",
+      "evidence_quote": "CLINICAL DATA: Trauma pain... Note made of facet and disc disease throughout the mid and lower thoracic spine",
+      "source_pages": [
+        179,
+        180
+      ]
+    },
+    {
+      "encounter_date": "2023-12-20",
+      "provider": "Milwaukee MH Imaging / Dr. Malcolm Hatfield",
+      "specialty": "Radiology",
+      "encounter_type": "Imaging",
+      "body_parts": [
+        "Cervical spine"
+      ],
+      "symptoms": [
+        "Trauma pain"
+      ],
+      "diagnoses": [
+        "Multilevel disc disease",
+        "C3-4 disc protrusion"
+      ],
+      "treatments": [
+        "MRI Cervical Spine without contrast"
+      ],
+      "medications": [],
+      "work_status": "",
+      "accident_timing": "POST_ACCIDENT",
+      "causation_assessment": "AGGRAVATION_POSSIBLE",
+      "significance": "Imaging reveals multilevel disc disease and protrusion with no significant cord encroachment.",
+      "evidence_quote": "IMPRESSION: Multilevel disc as well as uncovertebral and facet disease as discussed above",
+      "source_pages": [
+        181,
+        182
+      ]
+    },
+    {
+      "encounter_date": "2023-12-20",
+      "provider": "Milwaukee MH Imaging",
+      "specialty": "Radiology",
+      "encounter_type": "Imaging",
+      "body_parts": [
+        "thoracic spine"
+      ],
+      "symptoms": [
+        "Trauma pain"
+      ],
+      "diagnoses": [
+        "Soft tissue swelling",
+        "disc and facet disease"
+      ],
+      "treatments": [],
+      "medications": [],
+      "work_status": "",
+      "accident_timing": "POST_ACCIDENT",
+      "causation_assessment": "AGGRAVATION_POSSIBLE",
+      "significance": "Imaging performed months post-accident reveals soft tissue contusion consistent with trauma alongside pre-existing degenerative disc and facet disease.",
+      "evidence_quote": "Soft tissue swelling noted posterior to the spinal canal consistent with a soft tissue contusion. Note made of facet and disc disease throughout the mid and lower thoracic spine",
+      "source_pages": [
+        234,
+        235
+      ]
+    },
+    {
+      "encounter_date": "2023-12-20",
+      "provider": "Milwaukee MH Imaging",
+      "specialty": "Radiology",
+      "encounter_type": "Imaging",
+      "body_parts": [
+        "cervical spine"
+      ],
+      "symptoms": [
+        "Trauma pain"
+      ],
+      "diagnoses": [
+        "Multilevel disc disease",
+        "uncovertebral and facet disease",
+        "C3-4 midline disc protrusion"
+      ],
+      "treatments": [],
+      "medications": [],
+      "work_status": "",
+      "accident_timing": "POST_ACCIDENT",
+      "causation_assessment": "AGGRAVATION_POSSIBLE",
+      "significance": "Imaging performed months post-accident documents multilevel degenerative changes and disc protrusion in the context of trauma pain.",
+      "evidence_quote": "Multilevel disc as well as uncovertebral and facet disease... with no significant nerve root or cord encroachment.",
+      "source_pages": [
+        236,
+        237
+      ]
+    },
+    {
+      "encounter_date": "2023-12-26",
+      "provider": "Layton Ave Injury / Dr. Mark Sirotinskiy",
+      "specialty": "Chiropractic",
+      "encounter_type": "Follow-up treatment",
+      "body_parts": [
+        "Posterior cervical (neck)",
+        "upper thoracic",
+        "mid thoracic",
+        "left trapezius",
+        "right posterior trapezius"
+      ],
+      "symptoms": [
+        "Neck Pain (8/10 VAS, sharp, achy, stiff)",
+        "Mid-Back Pain (8/10 VAS, sharp, stiff)"
+      ],
+      "diagnoses": [
+        "Cervical spine sprain (S13.4XXA)",
+        "Cervical spine strain (S16.1 XXA)",
+        "Thoracic spine sprain (S23.3)",
+        "Thoracic spine strain (S29.012A)"
+      ],
+      "treatments": [
+        "Ice/Heat",
+        "Mechanical Traction",
+        "EMS",
+        "Therapeutic exercises",
+        "Adjustments (CMT 1-2 Regions C3-7, T1-T6, T6-T10)"
+      ],
+      "medications": [],
+      "work_status": "",
+      "accident_timing": "POST_ACCIDENT",
+      "causation_assessment": "LIKELY_RELATED",
+      "significance": "Documents ongoing treatment and notes that the patient underwent an MRI and is awaiting specialist follow-up for results.",
+      "evidence_quote": "Ms. Williams involved in a MVA on 8/3/2023... The patient underwent her MRI and is waiting for a follow up with the specialist for the results.",
+      "source_pages": [
+        147,
+        148
+      ]
+    },
+    {
+      "encounter_date": "2023-12-26",
+      "provider": "Dr. Mark Sirotinskiy / Layton Ave Injury",
+      "specialty": "Chiropractic",
+      "encounter_type": "Follow-up",
+      "body_parts": [],
+      "symptoms": [],
+      "diagnoses": [],
+      "treatments": [
+        "Waiting for specialist follow up"
+      ],
+      "medications": [],
+      "work_status": "",
+      "accident_timing": "POST_ACCIDENT",
+      "causation_assessment": "LIKELY_RELATED",
+      "significance": "Confirms MRI was completed and patient is awaiting results from the specialist.",
+      "evidence_quote": "The patient underwent her MRI and is waiting for a follow up with the specialist for the results.",
+      "source_pages": [
+        148
+      ]
+    },
+    {
+      "encounter_date": "2023-12-29",
+      "provider": "Layton Ave Injury / Dr. Mark Sirotinskiy",
+      "specialty": "Chiropractic",
+      "encounter_type": "Follow-up treatment / Re-Evaluation",
+      "body_parts": [
+        "Posterior cervical (neck)",
+        "upper thoracic",
+        "mid thoracic",
+        "left trapezius",
+        "right posterior trapezius"
+      ],
+      "symptoms": [
+        "Neck Pain (8/10 VAS, sharp, achy, stiff)",
+        "Mid-Back Pain (8/10 VAS, sharp, stiff)"
+      ],
+      "diagnoses": [
+        "Cervical spine sprain (S13.4XXA)",
+        "Cervical spine strain (S16.1 XXA)",
+        "Thoracic spine sprain (S23.3)",
+        "Thoracic spine strain (S29.012A)"
+      ],
+      "treatments": [
+        "Ice/Heat",
+        "Mechanical Traction",
+        "EMS",
+        "Therapeutic exercises",
+        "Adjustments (CMT 1-2 Regions C3-7, T1-T6, T6-T10)",
+        "Level 1 Re-Evaluation"
+      ],
+      "medications": [],
+      "work_status": "",
+      "accident_timing": "POST_ACCIDENT",
+      "causation_assessment": "LIKELY_RELATED",
+      "significance": "Includes detailed objective findings (ROM, orthopedic tests) and notes scheduling for specialist follow-up regarding MRI results.",
+      "evidence_quote": "Cervical ROM: Active Flexion- 35/50... Jackson's compression was Positive Bilaterally... The patient will be scheduled next week to follow up with the specialist",
+      "source_pages": [
+        145,
+        146
+      ]
+    },
+    {
+      "encounter_date": "2024-01-02",
+      "provider": "Layton Ave Injury / Dr. Mark Sirotinskiy",
+      "specialty": "Chiropractic",
+      "encounter_type": "Follow-up treatment",
+      "body_parts": [
+        "Posterior cervical (neck)",
+        "upper thoracic",
+        "mid thoracic",
+        "left trapezius",
+        "right posterior trapezius"
+      ],
+      "symptoms": [
+        "Neck Pain (8/10 VAS, sharp, achy, stiff)",
+        "Mid-Back Pain (8/10 VAS, sharp, stiff)"
+      ],
+      "diagnoses": [
+        "Cervical spine sprain (S13.4XXA)",
+        "Cervical spine strain (S16.1 XXA)",
+        "Thoracic spine sprain (S23.3)",
+        "Thoracic spine strain (S29.012A)"
+      ],
+      "treatments": [
+        "Ice/Heat",
+        "Mechanical Traction",
+        "EMS",
+        "Therapeutic exercises",
+        "Adjustments (CMT 1-2 Regions C3-7, T1-T6, T6-T10)"
+      ],
+      "medications": [],
+      "work_status": "",
+      "accident_timing": "POST_ACCIDENT",
+      "causation_assessment": "LIKELY_RELATED",
+      "significance": "Continues treatment course and notes patient is scheduled to see specialist in two days for MRI results.",
+      "evidence_quote": "Ms. Williams involved in a MVA on 8/3/2023... The patient is scheduled to see the specialist in two days for her follow up and MRI results.",
+      "source_pages": [
+        143,
+        144
+      ]
+    },
+    {
+      "encounter_date": "2024-01-04",
+      "provider": "Dr. Mark Sirotinskiy / Layton Ave Injury",
+      "specialty": "Chiropractic",
+      "encounter_type": "Follow-up",
+      "body_parts": [
+        "Posterior cervical (neck)",
+        "upper thoracic",
+        "mid thoracic",
+        "left trapezius",
+        "right posterior trapezius",
+        "C3-C7",
+        "T1-T8"
+      ],
+      "symptoms": [
+        "Neck Pain (8/10 VAS)",
+        "Mid-Back Pain (8/10 VAS)"
+      ],
+      "diagnoses": [
+        "Cervical spine sprain (S13.4XXA)",
+        "Cervical spine strain (S16.1 XXA)",
+        "Thoracic spine sprain (S23.3)",
+        "Thoracic spine strain (S29.012A)"
+      ],
+      "treatments": [
+        "Ice/Heat",
+        "Mechanical Traction",
+        "EMS",
+        "Therapeutic exercises",
+        "Adjustments (CMT 1-2 Regions)"
+      ],
+      "medications": [],
+      "work_status": "",
+      "accident_timing": "POST_ACCIDENT",
+      "causation_assessment": "LIKELY_RELATED",
+      "significance": "Documents initial pain levels and treatment plan in January 2024, explicitly linking complaints to the August 2023 MVA.",
+      "evidence_quote": "Description of Event: Ms. Williams involved in a MVA on 8/3/2023... Neck Pain that is rated 8/10 on VAS",
+      "source_pages": [
+        141
+      ]
+    },
+    {
+      "encounter_date": "2024-01-04",
+      "provider": "Layton Ave Injury / Dr. Mark Sirotinskiy",
+      "specialty": "Chiropractic",
+      "encounter_type": "Follow-up treatment",
+      "body_parts": [
+        "Posterior cervical (neck)",
+        "upper thoracic",
+        "mid thoracic",
+        "left trapezius",
+        "right posterior trapezius"
+      ],
+      "symptoms": [
+        "Neck Pain (8/10 VAS, sharp, achy, stiff)",
+        "Mid-Back Pain (8/10 VAS, sharp, stiff)"
+      ],
+      "diagnoses": [
+        "Cervical spine sprain (S13.4XXA)",
+        "Cervical spine strain (S16.1 XXA)",
+        "Thoracic spine sprain (S23.3)",
+        "Thoracic spine strain (S29.012A)"
+      ],
+      "treatments": [
+        "Ice/Heat",
+        "Mechanical Traction",
+        "EMS",
+        "Therapeutic exercises",
+        "Adjustments (CMT 1-2 Regions C3-7, T1-T6, T6-T10)"
+      ],
+      "medications": [],
+      "work_status": "",
+      "accident_timing": "POST_ACCIDENT",
+      "causation_assessment": "LIKELY_RELATED",
+      "significance": "Documents ongoing care and notes that the patient followed up with a specialist who recommended injections based on MRI results.",
+      "evidence_quote": "Ms. Williams involved in a MVA on 8/3/2023... The patient followed up with the specialist who provided MRI results and recommended injections at this time.",
+      "source_pages": [
+        141,
+        142
+      ]
+    },
+    {
+      "encounter_date": "2024-01-04",
+      "provider": "Midwest Orthopedic Network",
+      "specialty": "Orthopedics",
+      "encounter_type": "Follow-up",
+      "body_parts": [
+        "cervical spine",
+        "thoracic spine",
+        "right shoulder",
+        "right arm",
+        "right chest"
+      ],
+      "symptoms": [
+        "neck pain",
+        "thoracic back pain",
+        "radiating pain to right upper back, right arm, right chest",
+        "paresthesias"
+      ],
+      "diagnoses": [
+        "Bilateral neck and thoracic back pain",
+        "Multilevel disk as well as uncovertebral and facet disease"
+      ],
+      "treatments": [
+        "Schedule for a cervical ESI at C6-C7",
+        "Continue physical therapy",
+        "Continue home exercise program and supportive care at home"
+      ],
+      "medications": [
+        "Medrol Dosepak",
+        "muscle relaxers",
+        "LidoPro ointment",
+        "Albuterol inhaler",
+        "Tylenol",
+        "ibuprofen"
+      ],
+      "work_status": "Continue regular work duties",
+      "accident_timing": "POST_ACCIDENT",
+      "causation_assessment": "AGGRAVATION_POSSIBLE",
+      "significance": "Follow-up visit documenting persistent pain post-MVA with MRI findings of multilevel degenerative disease, leading to escalation to epidural steroid injection.",
+      "evidence_quote": "Patient with bilateral neck and thoracic back pain... following a motor vehicle accident on 08/03/2023. MRI did show multilevel disk as well as uncovertebral and facet disease",
+      "source_pages": [
+        183,
+        184,
+        185
+      ]
+    },
+    {
+      "encounter_date": "2024-01-04",
+      "provider": "Midwest Orthopedic Network / Dr. Shailesh Gandhi MD / Sara Vanderburgh PA-C",
+      "specialty": "Orthopedics",
+      "encounter_type": "Follow-up",
+      "body_parts": [
+        "Cervical spine",
+        "Thoracic back",
+        "Right shoulder",
+        "Right arm",
+        "Right chest"
+      ],
+      "symptoms": [
+        "Neck pain",
+        "Thoracic back pain",
+        "Radiating pain",
+        "Paresthesias"
+      ],
+      "diagnoses": [
+        "Cervical and thoracic back pain"
+      ],
+      "treatments": [
+        "Review of MRI results",
+        "Discussion of prior injection failure"
+      ],
+      "medications": [
+        "Albuterol inhaler",
+        "Tylenol",
+        "Ibuprofen"
+      ],
+      "work_status": "",
+      "accident_timing": "POST_ACCIDENT",
+      "causation_assessment": "AGGRAVATION_POSSIBLE",
+      "significance": "Follow-up visit documenting persistent pain and review of imaging findings showing degenerative changes.",
+      "evidence_quote": "The patient is a 27-year-old female presenting today for followup regarding her neck and thoracic back pain following a motor vehicle accident that occurred on 08/03/2023.",
+      "source_pages": [
+        183
+      ]
+    },
+    {
+      "encounter_date": "2024-01-05",
+      "provider": "Dr. Mark Sirotinskiy / Layton Ave Injury",
+      "specialty": "Chiropractic",
+      "encounter_type": "Follow-up",
+      "body_parts": [
+        "Posterior cervical (neck)",
+        "upper thoracic",
+        "mid thoracic",
+        "left trapezius",
+        "right posterior trapezius",
+        "C3-C7",
+        "T1-T8"
+      ],
+      "symptoms": [
+        "Neck Pain (8/10 VAS)",
+        "Mid-Back Pain (8/10 VAS)"
+      ],
+      "diagnoses": [
+        "Cervical spine sprain (S13.4XXA)",
+        "Cervical spine strain (S16.1 XXA)",
+        "Thoracic spine sprain (S23.3)",
+        "Thoracic spine strain (S29.012A)"
+      ],
+      "treatments": [
+        "Ice/Heat",
+        "Mechanical Traction",
+        "EMS",
+        "Therapeutic exercises",
+        "Adjustments (CMT 1-2 Regions)"
+      ],
+      "medications": [],
+      "work_status": "",
+      "accident_timing": "POST_ACCIDENT",
+      "causation_assessment": "LIKELY_RELATED",
+      "significance": "Continues treatment course with stable pain levels reported compared to the prior visit.",
+      "evidence_quote": "The patient feels the same as last visit... Neck Pain that is rated 8/10 on VAS",
+      "source_pages": [
+        140
+      ]
+    },
+    {
+      "encounter_date": "2024-01-10",
+      "provider": "Dr. Mark Sirotinskiy / Layton Ave Injury",
+      "specialty": "Chiropractic",
+      "encounter_type": "Follow-up",
+      "body_parts": [
+        "Posterior cervical (neck)",
+        "upper thoracic",
+        "mid thoracic",
+        "left trapezius",
+        "right posterior trapezius",
+        "C3-C7",
+        "T1-T8"
+      ],
+      "symptoms": [
+        "Neck Pain (7/10 VAS)",
+        "Mid-Back Pain (8/10 VAS)"
+      ],
+      "diagnoses": [
+        "Cervical spine sprain (S13.4XXA)",
+        "Cervical spine strain (S16.1 XXA)",
+        "Thoracic spine sprain (S23.3)",
+        "Thoracic spine strain (S29.012A)"
+      ],
+      "treatments": [
+        "Ice/Heat",
+        "Mechanical Traction",
+        "EMS",
+        "Therapeutic exercises",
+        "Adjustments (CMT 1-2 Regions)"
+      ],
+      "medications": [],
+      "work_status": "",
+      "accident_timing": "POST_ACCIDENT",
+      "causation_assessment": "LIKELY_RELATED",
+      "significance": "Notes slight improvement in patient status compared to prior visits, indicating progression in treatment.",
+      "evidence_quote": "Patient is showing slight improvement since the prior visit and is progressing as anticipated",
+      "source_pages": [
+        139
+      ]
+    },
+    {
+      "encounter_date": "2024-01-11",
+      "provider": "Dr. Mark Sirotinskiy / Layton Ave Injury",
+      "specialty": "Chiropractic",
+      "encounter_type": "Follow-up",
+      "body_parts": [
+        "Posterior cervical (neck)",
+        "upper thoracic",
+        "mid thoracic",
+        "left trapezius",
+        "right posterior trapezius",
+        "C3-C7",
+        "T1-T8"
+      ],
+      "symptoms": [
+        "Neck Pain (7/10 VAS)",
+        "Mid-Back Pain (8/10 VAS)"
+      ],
+      "diagnoses": [
+        "Cervical spine sprain (S13.4XXA)",
+        "Cervical spine strain (S16.1 XXA)",
+        "Thoracic spine sprain (S23.3)",
+        "Thoracic spine strain (S29.012A)"
+      ],
+      "treatments": [
+        "Ice/Heat",
+        "Mechanical Traction",
+        "EMS",
+        "Therapeutic exercises",
+        "Adjustments (CMT 1-2 Regions)",
+        "Scheduled for injections one week from today"
+      ],
+      "medications": [],
+      "work_status": "",
+      "accident_timing": "POST_ACCIDENT",
+      "causation_assessment": "LIKELY_RELATED",
+      "significance": "Documents escalation of treatment plan with scheduling of injections for pain management.",
+      "evidence_quote": "The patient is scheduled for injections one week from today",
+      "source_pages": [
+        137,
+        138
+      ]
+    },
+    {
+      "encounter_date": "2024-01-16",
+      "provider": "Dr. Mark Sirotinskiy / Layton Ave Injury",
+      "specialty": "Chiropractic",
+      "encounter_type": "Follow-up",
+      "body_parts": [
+        "Posterior cervical (neck)",
+        "upper thoracic",
+        "mid thoracic",
+        "left trapezius",
+        "right posterior trapezius",
+        "C3-C7",
+        "T1-T8"
+      ],
+      "symptoms": [
+        "Neck Pain (7/10 VAS)",
+        "Mid-Back Pain (8/10 VAS)"
+      ],
+      "diagnoses": [
+        "Cervical spine sprain (S13.4XXA)",
+        "Cervical spine strain (S16.1 XXA)",
+        "Thoracic spine sprain (S23.3)",
+        "Thoracic spine strain (S29.012A)"
+      ],
+      "treatments": [
+        "Ice/Heat",
+        "Mechanical Traction",
+        "EMS",
+        "Therapeutic exercises",
+        "Adjustments (CMT 1-2 Regions)",
+        "Scheduled for injections in two days"
+      ],
+      "medications": [],
+      "work_status": "",
+      "accident_timing": "POST_ACCIDENT",
+      "causation_assessment": "LIKELY_RELATED",
+      "significance": "Confirms ongoing treatment and imminent injection procedure scheduled for the following week.",
+      "evidence_quote": "The patient is scheduled for injections in two days",
+      "source_pages": [
+        135,
+        136
+      ]
+    },
+    {
+      "encounter_date": "2024-01-16",
+      "provider": "Midwest Orthopedic Network (Shailesh S Gandhi, MD)",
+      "specialty": "Orthopedics",
+      "encounter_type": "Medication Management",
+      "body_parts": [],
+      "symptoms": [
+        "nausea"
+      ],
+      "diagnoses": [
+        "nausea"
+      ],
+      "treatments": [
+        "prescribed Ondansetron HCl 4 mg tablet"
+      ],
+      "medications": [
+        "Ondansetron HCl 4 mg tablet"
+      ],
+      "work_status": "",
+      "accident_timing": "POST_ACCIDENT",
+      "causation_assessment": "UNCLEAR",
+      "significance": "Indicates ongoing medication management post-initial orthopedic consultation, potentially for side effects or unrelated symptoms.",
+      "evidence_quote": "TAKE ONE TABLET BY MOUTH THREE TIMES DAILY AS NEEDED FOR NAUSEA",
+      "source_pages": [
+        169
+      ]
+    },
+    {
+      "encounter_date": "2024-01-16",
+      "provider": "Shailesh S Gandhi, MD / Midwest Orthopedic Network Wisconsin",
+      "specialty": "Orthopedics",
+      "encounter_type": "Medication management",
+      "body_parts": [],
+      "symptoms": [
+        "Nausea"
+      ],
+      "diagnoses": [],
+      "treatments": [
+        "Prescription of Ondansetron"
+      ],
+      "medications": [
+        "Ondansetron 4 mg"
+      ],
+      "work_status": "",
+      "accident_timing": "POST_ACCIDENT",
+      "causation_assessment": "UNCLEAR",
+      "significance": "Prescription for nausea, potentially related to medication side effects or unrelated condition.",
+      "evidence_quote": "TAKE ONE TABLET BY MOUTH THREE TIMES DAILY AS NEEDED FOR NAUSEA",
+      "source_pages": [
+        169
+      ]
+    },
+    {
+      "encounter_date": "2024-01-17",
+      "provider": "Dr. Mark Sirotinskiy",
+      "specialty": "Chiropractic",
+      "encounter_type": "Follow-up",
+      "body_parts": [
+        "Posterior cervical (neck)",
+        "upper thoracic",
+        "mid thoracic",
+        "left trapezius",
+        "right posterior trapezius"
+      ],
+      "symptoms": [
+        "Neck Pain 7/10",
+        "Mid-Back Pain 7/10"
+      ],
+      "diagnoses": [
+        "Cervical spine sprain (S13.4XXA)",
+        "Cervical spine strain (S16.1 XXA)",
+        "Thoracic spine sprain (S23.3)",
+        "Thoracic spine strain (S29.012A)"
+      ],
+      "treatments": [
+        "Ice/Heat",
+        "Mechanical Traction",
+        "EMS",
+        "Therapeutic exercises",
+        "Adjustments"
+      ],
+      "medications": [],
+      "work_status": "",
+      "accident_timing": "POST_ACCIDENT",
+      "causation_assessment": "LIKELY_RELATED",
+      "significance": "Earliest visit in this set showing highest pain levels (7/10). Plan indicates scheduled injections for the following day, suggesting escalation of care.",
+      "evidence_quote": "Neck Pain that is rated 7/10 on VAS... The patient is scheduled for injections tomorrow.",
+      "source_pages": [
+        133,
+        134
+      ]
+    },
+    {
+      "encounter_date": "2024-01-17",
+      "provider": "Dr. Mark Sirotinskiy / Layton Ave Injury",
+      "specialty": "Chiropractic",
+      "encounter_type": "Follow-up",
+      "body_parts": [],
+      "symptoms": [],
+      "diagnoses": [],
+      "treatments": [
+        "Scheduled for injections tomorrow"
+      ],
+      "medications": [],
+      "work_status": "",
+      "accident_timing": "POST_ACCIDENT",
+      "causation_assessment": "UNCLEAR",
+      "significance": "Fragment of a note confirming visit date and injection plan; full clinical details are on a prior page not provided.",
+      "evidence_quote": "The patient is scheduled for injections tomorrow",
+      "source_pages": [
+        134
+      ]
+    },
+    {
+      "encounter_date": "2024-01-18",
+      "provider": "Illinois Orthopedic Network, LLC",
+      "specialty": "Pain Management",
+      "encounter_type": "Procedure",
+      "body_parts": [
+        "cervical spine"
+      ],
+      "symptoms": [
+        "neck pain radiating down right arm"
+      ],
+      "diagnoses": [
+        "Cervical radiculopathy"
+      ],
+      "treatments": [
+        "Cervical epidural steroid injection at the C6-C7 level with a right tilt",
+        "10 mg of dexamethasone injected"
+      ],
+      "medications": [
+        "Dexamethasone",
+        "Lidocaine"
+      ],
+      "work_status": "",
+      "accident_timing": "POST_ACCIDENT",
+      "causation_assessment": "AGGRAVATION_POSSIBLE",
+      "significance": "Interventional pain procedure performed to address radicular symptoms following the accident, consistent with the treatment plan established on 01/04/2024.",
+      "evidence_quote": "PROCEDURE PERFORMED: Cervical epidural steroid injection at the C6-C7 level with a right tilt... PRE-OP DIAGNOSIS: Cervical radiculopathy.",
+      "source_pages": [
+        186
+      ]
+    },
+    {
+      "encounter_date": "2024-01-22",
+      "provider": "Dr. Mark Sirotinskiy",
+      "specialty": "Chiropractic",
+      "encounter_type": "Follow-up",
+      "body_parts": [
+        "Posterior cervical (neck)",
+        "upper thoracic",
+        "mid thoracic",
+        "left trapezius",
+        "right posterior trapezius"
+      ],
+      "symptoms": [
+        "Neck Pain 6/10",
+        "Mid-Back Pain 6/10"
+      ],
+      "diagnoses": [
+        "Cervical spine sprain (S13.4XXA)",
+        "Cervical spine strain (S16.1 XXA)",
+        "Thoracic spine sprain (S23.3)",
+        "Thoracic spine strain (S29.012A)"
+      ],
+      "treatments": [
+        "Ice/Heat",
+        "Mechanical Traction",
+        "EMS",
+        "Therapeutic exercises",
+        "Adjustments"
+      ],
+      "medications": [],
+      "work_status": "",
+      "accident_timing": "POST_ACCIDENT",
+      "causation_assessment": "LIKELY_RELATED",
+      "significance": "Pain levels decreased to 6/10. Patient reports relief from injections received the previous week, confirming recent procedural intervention.",
+      "evidence_quote": "The patient received injections last week and states they have provided some relief.",
+      "source_pages": [
+        131,
+        132
+      ]
+    },
+    {
+      "encounter_date": "2024-01-31",
+      "provider": "Dr. Mark Sirotinskiy",
+      "specialty": "Chiropractic",
+      "encounter_type": "Follow-up",
+      "body_parts": [
+        "Posterior cervical (neck)",
+        "upper thoracic",
+        "mid thoracic",
+        "left trapezius",
+        "right posterior trapezius"
+      ],
+      "symptoms": [
+        "Neck Pain 5/10",
+        "Mid-Back Pain 5/10"
+      ],
+      "diagnoses": [
+        "Cervical spine sprain (S13.4XXA)",
+        "Cervical spine strain (S16.1 XXA)",
+        "Thoracic spine sprain (S23.3)",
+        "Thoracic spine strain (S29.012A)"
+      ],
+      "treatments": [
+        "Ice/Heat",
+        "Mechanical Traction",
+        "EMS",
+        "Therapeutic exercises",
+        "Adjustments"
+      ],
+      "medications": [],
+      "work_status": "",
+      "accident_timing": "POST_ACCIDENT",
+      "causation_assessment": "LIKELY_RELATED",
+      "significance": "Continued improvement with pain at 5/10. Note indicates patient is scheduled to follow up with a specialist the next day.",
+      "evidence_quote": "Patient is showing slight improvement since the prior visit... The patient is scheduled to follow up with the specialist tomorrow.",
+      "source_pages": [
+        129,
+        130
+      ]
+    },
+    {
+      "encounter_date": "2024-02-05",
+      "provider": "Dr. Mark Sirotinskiy",
+      "specialty": "Chiropractic",
+      "encounter_type": "Follow-up",
+      "body_parts": [
+        "Posterior cervical (neck)",
+        "upper thoracic",
+        "mid thoracic",
+        "left trapezius",
+        "right posterior trapezius"
+      ],
+      "symptoms": [
+        "Neck Pain 5/10",
+        "Mid-Back Pain 5/10"
+      ],
+      "diagnoses": [
+        "Cervical spine sprain (S13.4XXA)",
+        "Cervical spine strain (S16.1 XXA)",
+        "Thoracic spine sprain (S23.3)",
+        "Thoracic spine strain (S29.012A)"
+      ],
+      "treatments": [
+        "Ice/Heat",
+        "Mechanical Traction",
+        "EMS",
+        "Therapeutic exercises",
+        "Adjustments"
+      ],
+      "medications": [],
+      "work_status": "",
+      "accident_timing": "POST_ACCIDENT",
+      "causation_assessment": "LIKELY_RELATED",
+      "significance": "Pain levels stable at 5/10. Patient reports feeling the same as last visit, indicating plateau in recovery.",
+      "evidence_quote": "Neck Pain that is rated 5/10 on VAS... The patient feels the same as last visit",
+      "source_pages": [
+        127,
+        128
+      ]
+    },
+    {
+      "encounter_date": "2024-02-05",
+      "provider": "Dr. Mark Sirotinskiy / Layton Ave Injury",
+      "specialty": "Chiropractic / Physical Therapy",
+      "encounter_type": "Follow-up Treatment",
+      "body_parts": [
+        "Neck",
+        "Mid-Back",
+        "Cervical Spine",
+        "Thoracic Spine",
+        "Trapezius"
+      ],
+      "symptoms": [
+        "Neck Pain (5/10)",
+        "Mid-Back Pain (5/10)",
+        "Sharp pain",
+        "Stiffness",
+        "Worse by Twisting/Rotation",
+        "Worse by Bending and Lifting"
+      ],
+      "diagnoses": [
+        "Cervical spine sprain (S13.4XXA)",
+        "Cervical spine strain (S16.1 XXA)",
+        "Thoracic spine sprain (S23.3)",
+        "Thoracic spine strain (S29.012A)"
+      ],
+      "treatments": [
+        "Ice/Heat",
+        "Mechanical Traction",
+        "EMS",
+        "Therapeutic exercises",
+        "Adjustments (CMT)"
+      ],
+      "medications": [],
+      "work_status": "",
+      "accident_timing": "POST_ACCIDENT",
+      "causation_assessment": "LIKELY_RELATED",
+      "significance": "Post-accident treatment visit documenting ongoing neck and back pain attributed to the 8/3/2023 MVA. Treatment plan includes chiropractic adjustments and physical therapy modalities.",
+      "evidence_quote": "Ms. Williams involved in a MVA on 8/3/2023... Neck Pain that is rated 5/10 on VAS",
+      "source_pages": [
+        127
+      ]
+    },
+    {
+      "encounter_date": "2024-02-07",
+      "provider": "Dr. Mark Sirotinskiy / Layton Ave Injury",
+      "specialty": "Chiropractic / Physical Therapy",
+      "encounter_type": "Follow-up Treatment",
+      "body_parts": [
+        "Neck",
+        "Mid-Back",
+        "Cervical Spine",
+        "Thoracic Spine",
+        "Trapezius"
+      ],
+      "symptoms": [
+        "Neck Pain (5/10)",
+        "Mid-Back Pain (4/10)",
+        "Sharp, achy and stiff pain",
+        "Worse by Twisting/Rotation",
+        "Worse by Bending and Lifting"
+      ],
+      "diagnoses": [
+        "Cervical spine sprain (S13.4XXA)",
+        "Cervical spine strain (S16.1 XXA)",
+        "Thoracic spine sprain (S23.3)",
+        "Thoracic spine strain (S29.012A)"
+      ],
+      "treatments": [
+        "Ice/Heat",
+        "Mechanical Traction",
+        "EMS",
+        "Therapeutic exercises",
+        "Adjustments (CMT)"
+      ],
+      "medications": [],
+      "work_status": "",
+      "accident_timing": "POST_ACCIDENT",
+      "causation_assessment": "LIKELY_RELATED",
+      "significance": "Follow-up visit two days later showing slight improvement. Continues treatment for MVA-related injuries with consistent diagnoses and modalities.",
+      "evidence_quote": "Ms. Williams involved in a MVA on 8/3/2023... Patient is showing slight improvement since the prior visit",
+      "source_pages": [
+        125,
+        126
+      ]
+    },
+    {
+      "encounter_date": "2024-12-12",
+      "provider": "ProCare Medical Group / Cindy Koplitz",
+      "specialty": "Primary Care",
+      "encounter_type": "Evaluation",
+      "body_parts": [
+        "Genitourinary",
+        "Neck"
+      ],
+      "symptoms": [
+        "Vaginal discharge with odor",
+        "mild vaginal itching"
+      ],
+      "diagnoses": [
+        "Bacterial vaginosis",
+        "Vaginitis"
+      ],
+      "treatments": [
+        "MetroGel insert nightly for five nights",
+        "Diflucan 150 mg tablet one x1",
+        "STD screening (wet mount)"
+      ],
+      "medications": [
+        "MetroGel",
+        "Diflucan"
+      ],
+      "work_status": "",
+      "accident_timing": "POST_ACCIDENT",
+      "causation_assessment": "UNCLEAR",
+      "significance": "This encounter documents a gynecological evaluation and treatment for vaginitis occurring over one year after the accident date, with no stated connection to trauma.",
+      "evidence_quote": "1. Bacterial vaginosis. We will treatltte patient empirically with MetroGel insert nighlly for five nights.",
+      "source_pages": [
+        7,
+        8
+      ]
+    },
+    {
+      "encounter_date": "2024-12-12",
+      "provider": "ProCare Medical Group",
+      "specialty": "Radiology",
+      "encounter_type": "Imaging",
+      "body_parts": [
+        "abdomen",
+        "aorta",
+        "kidneys"
+      ],
+      "symptoms": [],
+      "diagnoses": [],
+      "treatments": [],
+      "medications": [],
+      "work_status": "",
+      "accident_timing": "POST_ACCIDENT",
+      "causation_assessment": "UNCLEAR",
+      "significance": "Abdominal ultrasound performed over a year post-accident showing normal findings with no evidence of aneurysm or acute pathology.",
+      "evidence_quote": "US, DUPLEX, ABDOMEN, COMPLETE ... No evidence of aneurysm ... Kidneys normal",
+      "source_pages": [
+        109
+      ]
+    },
+    {
+      "encounter_date": "2024-12-12",
+      "provider": "ProCare Medical Group",
+      "specialty": "Radiology",
+      "encounter_type": "Imaging",
+      "body_parts": [
+        "thoracic spine"
+      ],
+      "symptoms": [],
+      "diagnoses": [],
+      "treatments": [],
+      "medications": [],
+      "work_status": "",
+      "accident_timing": "POST_ACCIDENT",
+      "causation_assessment": "UNCLEAR",
+      "significance": "Thoracic spine MRI report generated post-accident; specific findings are obscured by text quality but indicates imaging was performed.",
+      "evidence_quote": "MRI, THORACIC SPINE, W/O CONTRAST for WILLIAMS, VICTORIA",
+      "source_pages": [
+        110,
+        111
+      ]
+    },
+    {
+      "encounter_date": "2024-12-12",
+      "provider": "ProCare Medical Group",
+      "specialty": "Radiology",
+      "encounter_type": "Imaging",
+      "body_parts": [
+        "lumbar spine"
+      ],
+      "symptoms": [],
+      "diagnoses": [
+        "disc degeneration"
+      ],
+      "treatments": [],
+      "medications": [],
+      "work_status": "",
+      "accident_timing": "POST_ACCIDENT",
+      "causation_assessment": "LIKELY_PREEXISTING",
+      "significance": "Lumbar spine MRI performed post-accident showing degenerative disc changes without acute fracture, suggesting chronic condition.",
+      "evidence_quote": "MRI, LUMBAR SPINE, W/O CONTRAST ... disc degeneration ... No acute fracture",
+      "source_pages": [
+        112
+      ]
+    }
+  ],
+  "summary": {
+    "encounter_count": 71,
+    "provider_count": 21,
+    "pre_accident_count": 17,
+    "post_accident_count": 54,
+    "date_unclear_count": 0,
+    "first_post_accident_date": "2023-08-03",
+    "last_post_accident_date": "2024-12-12",
+    "body_parts": [
+      "urinary tract",
+      "vagina",
+      "deltoid",
+      "skin",
+      "ears",
+      "abdomen",
+      "GI tract",
+      "Pelvic",
+      "Reproductive system",
+      "Cervix",
+      "Uterus",
+      "Adnexa",
+      "Bladder",
+      "vertebral column",
+      "head",
+      "left index finger",
+      "cervical spine",
+      "upper back",
+      "right knee",
+      "neck",
+      "upper thoracic spine",
+      "thoracic spine",
+      "chest",
+      "back",
+      "shoulder",
+      "Mid-Back",
+      "trapezius",
+      "Muscles",
+      "Affected Area",
+      "right trapezius",
+      "Thoracic back",
+      "Posterior cervical (neck)",
+      "upper thoracic",
+      "mid thoracic",
+      "left trapezius",
+      "right posterior trapezius",
+      "C3-C7",
+      "T1-T8",
+      "right shoulder",
+      "right arm",
+      "right chest",
+      "Genitourinary",
+      "aorta",
+      "kidneys",
+      "lumbar spine"
+    ],
+    "escalation_flags": [
+      "Injection or interventional pain treatment documented.",
+      "Conservative therapy documented."
+    ],
+    "gap_alerts": [
+      "Gap of 117 days between documented encounters on 2023-08-03 and 2023-11-28.",
+      "Gap of 309 days between documented encounters on 2024-02-07 and 2024-12-12."
+    ],
+    "comparison_count": 42,
+    "aggravation_candidate_count": 1,
+    "new_post_accident_body_part_count": 28
+  },
+  "comparisons": [
+    {
+      "body_part": "Abdomen",
+      "comparison_label": "POSSIBLE_AGGRAVATION",
+      "pre_accident_summary": "Dates: 2021-05-12 to 2021-09-17. Providers: ProCare Medical Group, ProCare Medical Group (Alex Foley, CNM), ProCare Medical Group (Cindy Koplitiz, FNP). Symptoms: abdominal discomfort, nausea, urgency and frequency with urination, constipation. Diagnoses: Dysuria, Nausea with vomiting, Chronic constipation, Z01.419: Encounter for gynecological examination (general) (routine) without abnormal findings. Treatments: Urinalysis, Urine culture, Abdominal ultrasound ordered, Medication prescription.",
+      "post_accident_summary": "Dates: 2023-08-03 to 2024-12-12. Providers: ProHealth Waukesha Memorial Hospital, Inc., ProCare Medical Group. Symptoms: neck pain, bilateral superior shoulder pain, right knee pain, mild redness to right knee. Diagnoses: acute injury that poses a threat to life or bodily function, No acute fracture or malalignment identified (C-spine, T-spine), Incidental nonaggressive-appearing lytic lesion in the T1 vertebral body. Treatments: C-collar placed and removed, CT C-Spine WO Contrast, XR Chest AP/PA 1 View, XR Spine Thoracic 3 Views.",
+      "change_summary": "Post-accident records add symptoms such as neck pain, bilateral superior shoulder pain, right knee pain. Post-accident records add diagnoses or impressions such as acute injury that poses a threat to life or bodily function, No acute fracture or malalignment identified (C-spine, T-spine), Incidental nonaggressive-appearing lytic lesion in the T1 vertebral body. Post-accident care adds treatment steps such as C-collar placed and removed, CT C-Spine WO Contrast, XR Chest AP/PA 1 View. Treatment appears to escalate after the accident through injections or interventional treatment.",
+      "aggravation_argument": "Pre-accident records already document abdomen, but the post-accident record shows a potentially worse or more active presentation. Baseline: Dates: 2021-05-12 to 2021-09-17. Providers: ProCare Medical Group, ProCare Medical Group (Alex Foley, CNM), ProCare Medical Group (Cindy Koplitiz, FNP). Symptoms: abdominal discomfort, nausea, urgency and frequency with urination, constipation. Diagnoses: Dysuria, Nausea with vomiting, Chronic constipation, Z01.419: Encounter for gynecological examination (general) (routine) without abnormal findings. Treatments: Urinalysis, Urine culture, Abdominal ultrasound ordered, Medication prescription. Post-accident: Dates: 2023-08-03 to 2024-12-12. Providers: ProHealth Waukesha Memorial Hospital, Inc., ProCare Medical Group. Symptoms: neck pain, bilateral superior shoulder pain, right knee pain, mild redness to right knee. Diagnoses: acute injury that poses a threat to life or bodily function, No acute fracture or malalignment identified (C-spine, T-spine), Incidental nonaggressive-appearing lytic lesion in the T1 vertebral body. Treatments: C-collar placed and removed, CT C-Spine WO Contrast, XR Chest AP/PA 1 View, XR Spine Thoracic 3 Views. Change noted: Post-accident records add symptoms such as neck pain, bilateral superior shoulder pain, right knee pain. Post-accident records add diagnoses or impressions such as acute injury that poses a threat to life or bodily function, No acute fracture or malalignment identified (C-spine, T-spine), Incidental nonaggressive-appearing lytic lesion in the T1 vertebral body. Post-accident care adds treatment steps such as C-collar placed and removed, CT C-Spine WO Contrast, XR Chest AP/PA 1 View. Treatment appears to escalate after the accident through injections or interventional treatment.",
+      "defense_counterpoint": "Defense will argue the abdomen was already symptomatic or under treatment before the accident, and that the post-accident records reflect continuation of a preexisting condition rather than accident-related worsening.",
+      "pre_accident_pages": [
+        59,
+        60,
+        61,
+        62,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78
+      ],
+      "post_accident_pages": [
+        109,
+        190,
+        191,
+        192,
+        193,
+        194,
+        195,
+        196,
+        197
+      ]
+    },
+    {
+      "body_part": "Adnexa",
+      "comparison_label": "PRE_ACCIDENT_BASELINE_ONLY",
+      "pre_accident_summary": "Date: 2021-05-19. Providers: ProCare Medical Group (Alex Foley, CNM). Symptoms: Right upper quadrant abdominal pain since October 2020, No vaginal or vulvar concerns. Diagnoses: Z01.419: Encounter for gynecological examination (general) (routine) without abnormal findings, Z12.4: Encounter for screening for malignant neoplasm of cervix, Z30.40: Encounter for surveillance of implantable subdermal contraceptive. Treatments: Pap smear sample taken, Nexplanon insertion site checked (intact), Message sent to family practice regarding gallbladder ultrasound results.",
+      "post_accident_summary": "No post-accident adnexa encounters were extracted.",
+      "change_summary": "This body part appears only in the pre-accident records extracted so far.",
+      "aggravation_argument": "The records show adnexa on both sides of the accident date, which gives you a baseline for comparison even if the extracted change is limited. Baseline: Date: 2021-05-19. Providers: ProCare Medical Group (Alex Foley, CNM). Symptoms: Right upper quadrant abdominal pain since October 2020, No vaginal or vulvar concerns. Diagnoses: Z01.419: Encounter for gynecological examination (general) (routine) without abnormal findings, Z12.4: Encounter for screening for malignant neoplasm of cervix, Z30.40: Encounter for surveillance of implantable subdermal contraceptive. Treatments: Pap smear sample taken, Nexplanon insertion site checked (intact), Message sent to family practice regarding gallbladder ultrasound results. Post-accident: No post-accident adnexa encounters were extracted.",
+      "defense_counterpoint": "Defense will argue the adnexa was already symptomatic or under treatment before the accident, and that the post-accident records reflect continuation of a preexisting condition rather than accident-related worsening.",
+      "pre_accident_pages": [
+        71,
+        72,
+        73
+      ],
+      "post_accident_pages": []
+    },
+    {
+      "body_part": "Affected Area",
+      "comparison_label": "POST_ACCIDENT_ONLY",
+      "pre_accident_summary": "No pre-accident affected area encounters were extracted.",
+      "post_accident_summary": "Date: 2023-12-12. Providers: Sara I Vanderburgh, PA-C / Midwest Orthopedic Network Wisconsin. Symptoms: Muscle spasms, Pain. Treatments: Prescription of Tizanidine, Prescription of Medrol Dosepak, Prescription of Lidopro Ointment.",
+      "change_summary": "No pre-accident treatment for affected area was extracted, so the post-accident record reads as a newly documented complaint in this dataset.",
+      "aggravation_argument": "No pre-accident affected area treatment was extracted in this record set, so the documented post-accident course reads like a newly documented complaint. Post-accident: Date: 2023-12-12. Providers: Sara I Vanderburgh, PA-C / Midwest Orthopedic Network Wisconsin. Symptoms: Muscle spasms, Pain. Treatments: Prescription of Tizanidine, Prescription of Medrol Dosepak, Prescription of Lidopro Ointment.",
+      "defense_counterpoint": "Defense may argue that the absence of pre-accident affected area treatment in this dataset does not prove the body part was symptom-free before the crash.",
+      "pre_accident_pages": [],
+      "post_accident_pages": [
+        165,
+        166,
+        167,
+        168
+      ]
+    },
+    {
+      "body_part": "Aorta",
+      "comparison_label": "POST_ACCIDENT_ONLY",
+      "pre_accident_summary": "No pre-accident aorta encounters were extracted.",
+      "post_accident_summary": "Date: 2024-12-12. Providers: ProCare Medical Group.",
+      "change_summary": "No pre-accident treatment for aorta was extracted, so the post-accident record reads as a newly documented complaint in this dataset.",
+      "aggravation_argument": "No pre-accident aorta treatment was extracted in this record set, so the documented post-accident course reads like a newly documented complaint. Post-accident: Date: 2024-12-12. Providers: ProCare Medical Group.",
+      "defense_counterpoint": "Defense may argue that the absence of pre-accident aorta treatment in this dataset does not prove the body part was symptom-free before the crash.",
+      "pre_accident_pages": [],
+      "post_accident_pages": [
+        109
+      ]
+    },
+    {
+      "body_part": "Back",
+      "comparison_label": "POST_ACCIDENT_ONLY",
+      "pre_accident_summary": "No pre-accident back encounters were extracted.",
+      "post_accident_summary": "Dates: 2023-08-03 to 2023-08-03. Providers: ProHealth Waukesha Memorial Hospital, Inc.. Symptoms: pain, constant pain, aching pain, tenderness. Treatments: Vital signs monitoring, Pain assessment, cervical collar, ice pack applied.",
+      "change_summary": "No pre-accident treatment for back was extracted, so the post-accident record reads as a newly documented complaint in this dataset.",
+      "aggravation_argument": "No pre-accident back treatment was extracted in this record set, so the documented post-accident course reads like a newly documented complaint. Post-accident: Dates: 2023-08-03 to 2023-08-03. Providers: ProHealth Waukesha Memorial Hospital, Inc.. Symptoms: pain, constant pain, aching pain, tenderness. Treatments: Vital signs monitoring, Pain assessment, cervical collar, ice pack applied.",
+      "defense_counterpoint": "Defense may argue that the absence of pre-accident back treatment in this dataset does not prove the body part was symptom-free before the crash.",
+      "pre_accident_pages": [],
+      "post_accident_pages": [
+        218,
+        219,
+        220,
+        221,
+        222,
+        223,
+        224,
+        225,
+        226,
+        227,
+        228,
+        229,
+        230,
+        231,
+        232
+      ]
+    },
+    {
+      "body_part": "Bladder",
+      "comparison_label": "PRE_ACCIDENT_BASELINE_ONLY",
+      "pre_accident_summary": "Date: 2021-09-17. Providers: ProCare Medical Group (Cindy Koplitiz, FNP). Symptoms: Urinary frequency, Urgency, Slight itching, Pain (dysuria). Diagnoses: R30.9: Painful micturition, unspecified, N76.0: Acute vaginitis. Treatments: Urinalysis (Dipstick), Urine Culture (Routine), Vaginitis Panel (NU SWAB VAGINITIS PLUS), Prescriptions for antibiotics and antifungal.",
+      "post_accident_summary": "No post-accident bladder encounters were extracted.",
+      "change_summary": "This body part appears only in the pre-accident records extracted so far.",
+      "aggravation_argument": "The records show bladder on both sides of the accident date, which gives you a baseline for comparison even if the extracted change is limited. Baseline: Date: 2021-09-17. Providers: ProCare Medical Group (Cindy Koplitiz, FNP). Symptoms: Urinary frequency, Urgency, Slight itching, Pain (dysuria). Diagnoses: R30.9: Painful micturition, unspecified, N76.0: Acute vaginitis. Treatments: Urinalysis (Dipstick), Urine Culture (Routine), Vaginitis Panel (NU SWAB VAGINITIS PLUS), Prescriptions for antibiotics and antifungal. Post-accident: No post-accident bladder encounters were extracted.",
+      "defense_counterpoint": "Defense will argue the bladder was already symptomatic or under treatment before the accident, and that the post-accident records reflect continuation of a preexisting condition rather than accident-related worsening.",
+      "pre_accident_pages": [
+        74,
+        75,
+        76,
+        77,
+        78
+      ],
+      "post_accident_pages": []
+    },
+    {
+      "body_part": "C3 C7",
+      "comparison_label": "POST_ACCIDENT_ONLY",
+      "pre_accident_summary": "No pre-accident c3 c7 encounters were extracted.",
+      "post_accident_summary": "Dates: 2024-01-04 to 2024-01-16. Providers: Dr. Mark Sirotinskiy / Layton Ave Injury. Symptoms: Neck Pain (8/10 VAS), Mid-Back Pain (8/10 VAS), Neck Pain (7/10 VAS). Diagnoses: Cervical spine sprain (S13.4XXA), Cervical spine strain (S16.1 XXA), Thoracic spine sprain (S23.3), Thoracic spine strain (S29.012A). Treatments: Ice/Heat, Mechanical Traction, EMS, Therapeutic exercises.",
+      "change_summary": "No pre-accident treatment for c3 c7 was extracted, so the post-accident record reads as a newly documented complaint in this dataset.",
+      "aggravation_argument": "No pre-accident c3 c7 treatment was extracted in this record set, so the documented post-accident course reads like a newly documented complaint. Post-accident: Dates: 2024-01-04 to 2024-01-16. Providers: Dr. Mark Sirotinskiy / Layton Ave Injury. Symptoms: Neck Pain (8/10 VAS), Mid-Back Pain (8/10 VAS), Neck Pain (7/10 VAS). Diagnoses: Cervical spine sprain (S13.4XXA), Cervical spine strain (S16.1 XXA), Thoracic spine sprain (S23.3), Thoracic spine strain (S29.012A). Treatments: Ice/Heat, Mechanical Traction, EMS, Therapeutic exercises.",
+      "defense_counterpoint": "Defense may argue that the absence of pre-accident c3 c7 treatment in this dataset does not prove the body part was symptom-free before the crash.",
+      "pre_accident_pages": [],
+      "post_accident_pages": [
+        135,
+        136,
+        137,
+        138,
+        139,
+        140,
+        141
+      ]
+    },
+    {
+      "body_part": "Cervical Spine",
+      "comparison_label": "POST_ACCIDENT_ONLY",
+      "pre_accident_summary": "No pre-accident cervical spine encounters were extracted.",
+      "post_accident_summary": "Dates: 2023-08-03 to 2024-12-12. Providers: Big Bend (Village of) Fire Department / Prohealth Waukesha Memorial Hosp-Mukwonago, ProHealth Waukesha Memorial Hospital, Inc. Mukwonago Emergency, ProHealth Waukesha Memorial Hospital, Inc.. Symptoms: left side head pain, left index finger knuckle laceration, pain over cervical spine, upper back pain. Diagnoses: Injury-Head w/o Loss of Consciousness, Secondary Injury - Neck, Contusion of right knee, initial encounter, Sprain of ligaments of thoracic spine, initial encounter. Treatments: bandaid and ice pack applied to finger, ice pack applied to head, c-collared, strapped to cot.",
+      "change_summary": "No pre-accident treatment for cervical spine was extracted, so the post-accident record reads as a newly documented complaint in this dataset.",
+      "aggravation_argument": "No pre-accident cervical spine treatment was extracted in this record set, so the documented post-accident course reads like a newly documented complaint. Post-accident: Dates: 2023-08-03 to 2024-12-12. Providers: Big Bend (Village of) Fire Department / Prohealth Waukesha Memorial Hosp-Mukwonago, ProHealth Waukesha Memorial Hospital, Inc. Mukwonago Emergency, ProHealth Waukesha Memorial Hospital, Inc.. Symptoms: left side head pain, left index finger knuckle laceration, pain over cervical spine, upper back pain. Diagnoses: Injury-Head w/o Loss of Consciousness, Secondary Injury - Neck, Contusion of right knee, initial encounter, Sprain of ligaments of thoracic spine, initial encounter. Treatments: bandaid and ice pack applied to finger, ice pack applied to head, c-collared, strapped to cot.",
+      "defense_counterpoint": "Defense may argue that the absence of pre-accident cervical spine treatment in this dataset does not prove the body part was symptom-free before the crash.",
+      "pre_accident_pages": [],
+      "post_accident_pages": [
+        7,
+        8,
+        125,
+        126,
+        127,
+        149,
+        150,
+        151,
+        152,
+        153,
+        154,
+        155,
+        156,
+        157,
+        158,
+        159,
+        160,
+        161,
+        162,
+        163,
+        164,
+        170,
+        171,
+        172,
+        173,
+        174,
+        175,
+        176,
+        177,
+        178,
+        181,
+        182,
+        183,
+        184,
+        185,
+        186,
+        188,
+        189,
+        190,
+        191,
+        192,
+        193,
+        194,
+        195,
+        196,
+        197,
+        218,
+        219,
+        220,
+        221,
+        222,
+        223,
+        224,
+        225,
+        226,
+        227,
+        228,
+        229,
+        230,
+        231,
+        232,
+        233,
+        236,
+        237
+      ]
+    },
+    {
+      "body_part": "Cervix",
+      "comparison_label": "PRE_ACCIDENT_BASELINE_ONLY",
+      "pre_accident_summary": "Date: 2021-05-19. Providers: ProCare Medical Group (Alex Foley, CNM). Symptoms: Right upper quadrant abdominal pain since October 2020, No vaginal or vulvar concerns. Diagnoses: Z01.419: Encounter for gynecological examination (general) (routine) without abnormal findings, Z12.4: Encounter for screening for malignant neoplasm of cervix, Z30.40: Encounter for surveillance of implantable subdermal contraceptive. Treatments: Pap smear sample taken, Nexplanon insertion site checked (intact), Message sent to family practice regarding gallbladder ultrasound results.",
+      "post_accident_summary": "No post-accident cervix encounters were extracted.",
+      "change_summary": "This body part appears only in the pre-accident records extracted so far.",
+      "aggravation_argument": "The records show cervix on both sides of the accident date, which gives you a baseline for comparison even if the extracted change is limited. Baseline: Date: 2021-05-19. Providers: ProCare Medical Group (Alex Foley, CNM). Symptoms: Right upper quadrant abdominal pain since October 2020, No vaginal or vulvar concerns. Diagnoses: Z01.419: Encounter for gynecological examination (general) (routine) without abnormal findings, Z12.4: Encounter for screening for malignant neoplasm of cervix, Z30.40: Encounter for surveillance of implantable subdermal contraceptive. Treatments: Pap smear sample taken, Nexplanon insertion site checked (intact), Message sent to family practice regarding gallbladder ultrasound results. Post-accident: No post-accident cervix encounters were extracted.",
+      "defense_counterpoint": "Defense will argue the cervix was already symptomatic or under treatment before the accident, and that the post-accident records reflect continuation of a preexisting condition rather than accident-related worsening.",
+      "pre_accident_pages": [
+        71,
+        72,
+        73
+      ],
+      "post_accident_pages": []
+    },
+    {
+      "body_part": "Chest",
+      "comparison_label": "POST_ACCIDENT_ONLY",
+      "pre_accident_summary": "No pre-accident chest encounters were extracted.",
+      "post_accident_summary": "Dates: 2023-08-03 to 2023-12-12. Providers: ProHealth Waukesha Memorial Hospital, Inc., Midwest Orthopedic Network (Shailesh Gandhi, MD / Sara Vanderburgh, PA-C). Symptoms: neck pain, bilateral superior shoulder pain, right knee pain, mild redness to right knee. Diagnoses: acute injury that poses a threat to life or bodily function, No acute fracture or malalignment identified (C-spine, T-spine), Incidental nonaggressive-appearing lytic lesion in the T1 vertebral body, neck and thoracic back pain following motor vehicle accident. Treatments: C-collar placed and removed, CT C-Spine WO Contrast, XR Chest AP/PA 1 View, XR Spine Thoracic 3 Views.",
+      "change_summary": "No pre-accident treatment for chest was extracted, so the post-accident record reads as a newly documented complaint in this dataset.",
+      "aggravation_argument": "No pre-accident chest treatment was extracted in this record set, so the documented post-accident course reads like a newly documented complaint. Post-accident: Dates: 2023-08-03 to 2023-12-12. Providers: ProHealth Waukesha Memorial Hospital, Inc., Midwest Orthopedic Network (Shailesh Gandhi, MD / Sara Vanderburgh, PA-C). Symptoms: neck pain, bilateral superior shoulder pain, right knee pain, mild redness to right knee. Diagnoses: acute injury that poses a threat to life or bodily function, No acute fracture or malalignment identified (C-spine, T-spine), Incidental nonaggressive-appearing lytic lesion in the T1 vertebral body, neck and thoracic back pain following motor vehicle accident. Treatments: C-collar placed and removed, CT C-Spine WO Contrast, XR Chest AP/PA 1 View, XR Spine Thoracic 3 Views.",
+      "defense_counterpoint": "Defense may argue that the absence of pre-accident chest treatment in this dataset does not prove the body part was symptom-free before the crash.",
+      "pre_accident_pages": [],
+      "post_accident_pages": [
+        174,
+        175,
+        176,
+        190,
+        191,
+        192,
+        193,
+        194,
+        195,
+        196,
+        197
+      ]
+    },
+    {
+      "body_part": "Deltoid",
+      "comparison_label": "PRE_ACCIDENT_BASELINE_ONLY",
+      "pre_accident_summary": "Date: 2019-11-21. Providers: ProCare Medical Group. Symptoms: urinary symptoms, vaginitis symptoms. Diagnoses: Acute urinary tract infection, Venereal disease screening, Acute vaginitis, Adult health examination. Treatments: continued Keflex, urine culture ordered, STI screen, Diflucan prescribed.",
+      "post_accident_summary": "No post-accident deltoid encounters were extracted.",
+      "change_summary": "This body part appears only in the pre-accident records extracted so far.",
+      "aggravation_argument": "The records show deltoid on both sides of the accident date, which gives you a baseline for comparison even if the extracted change is limited. Baseline: Date: 2019-11-21. Providers: ProCare Medical Group. Symptoms: urinary symptoms, vaginitis symptoms. Diagnoses: Acute urinary tract infection, Venereal disease screening, Acute vaginitis, Adult health examination. Treatments: continued Keflex, urine culture ordered, STI screen, Diflucan prescribed. Post-accident: No post-accident deltoid encounters were extracted.",
+      "defense_counterpoint": "Defense will argue the deltoid was already symptomatic or under treatment before the accident, and that the post-accident records reflect continuation of a preexisting condition rather than accident-related worsening.",
+      "pre_accident_pages": [
+        36
+      ],
+      "post_accident_pages": []
+    },
+    {
+      "body_part": "Ears",
+      "comparison_label": "PRE_ACCIDENT_BASELINE_ONLY",
+      "pre_accident_summary": "Date: 2021-03-15. Providers: ProCare Medical Group. Symptoms: difficulty hearing, possible bacterial vaginosis symptoms. Diagnoses: Bacterial vaginosis, Impacted cerumen bilateral. Treatments: Ear irrigation, Medication prescription.",
+      "post_accident_summary": "No post-accident ears encounters were extracted.",
+      "change_summary": "This body part appears only in the pre-accident records extracted so far.",
+      "aggravation_argument": "The records show ears on both sides of the accident date, which gives you a baseline for comparison even if the extracted change is limited. Baseline: Date: 2021-03-15. Providers: ProCare Medical Group. Symptoms: difficulty hearing, possible bacterial vaginosis symptoms. Diagnoses: Bacterial vaginosis, Impacted cerumen bilateral. Treatments: Ear irrigation, Medication prescription. Post-accident: No post-accident ears encounters were extracted.",
+      "defense_counterpoint": "Defense will argue the ears was already symptomatic or under treatment before the accident, and that the post-accident records reflect continuation of a preexisting condition rather than accident-related worsening.",
+      "pre_accident_pages": [
+        57,
+        58
+      ],
+      "post_accident_pages": []
+    },
+    {
+      "body_part": "Genitourinary",
+      "comparison_label": "POST_ACCIDENT_ONLY",
+      "pre_accident_summary": "No pre-accident genitourinary encounters were extracted.",
+      "post_accident_summary": "Date: 2024-12-12. Providers: ProCare Medical Group / Cindy Koplitz. Symptoms: Vaginal discharge with odor, mild vaginal itching. Diagnoses: Bacterial vaginosis, Vaginitis. Treatments: MetroGel insert nightly for five nights, Diflucan 150 mg tablet one x1, STD screening (wet mount).",
+      "change_summary": "No pre-accident treatment for genitourinary was extracted, so the post-accident record reads as a newly documented complaint in this dataset.",
+      "aggravation_argument": "No pre-accident genitourinary treatment was extracted in this record set, so the documented post-accident course reads like a newly documented complaint. Post-accident: Date: 2024-12-12. Providers: ProCare Medical Group / Cindy Koplitz. Symptoms: Vaginal discharge with odor, mild vaginal itching. Diagnoses: Bacterial vaginosis, Vaginitis. Treatments: MetroGel insert nightly for five nights, Diflucan 150 mg tablet one x1, STD screening (wet mount).",
+      "defense_counterpoint": "Defense may argue that the absence of pre-accident genitourinary treatment in this dataset does not prove the body part was symptom-free before the crash.",
+      "pre_accident_pages": [],
+      "post_accident_pages": [
+        7,
+        8
+      ]
+    },
+    {
+      "body_part": "Gi Tract",
+      "comparison_label": "PRE_ACCIDENT_BASELINE_ONLY",
+      "pre_accident_summary": "Date: 2021-05-12. Providers: ProCare Medical Group. Symptoms: abdominal discomfort, nausea, urgency and frequency with urination, constipation. Diagnoses: Dysuria, Nausea with vomiting, Chronic constipation. Treatments: Urinalysis, Urine culture, Abdominal ultrasound ordered, Medication prescription.",
+      "post_accident_summary": "No post-accident gi tract encounters were extracted.",
+      "change_summary": "This body part appears only in the pre-accident records extracted so far.",
+      "aggravation_argument": "The records show gi tract on both sides of the accident date, which gives you a baseline for comparison even if the extracted change is limited. Baseline: Date: 2021-05-12. Providers: ProCare Medical Group. Symptoms: abdominal discomfort, nausea, urgency and frequency with urination, constipation. Diagnoses: Dysuria, Nausea with vomiting, Chronic constipation. Treatments: Urinalysis, Urine culture, Abdominal ultrasound ordered, Medication prescription. Post-accident: No post-accident gi tract encounters were extracted.",
+      "defense_counterpoint": "Defense will argue the gi tract was already symptomatic or under treatment before the accident, and that the post-accident records reflect continuation of a preexisting condition rather than accident-related worsening.",
+      "pre_accident_pages": [
+        59,
+        60,
+        61,
+        62
+      ],
+      "post_accident_pages": []
+    },
+    {
+      "body_part": "Head",
+      "comparison_label": "POST_ACCIDENT_ONLY",
+      "pre_accident_summary": "No pre-accident head encounters were extracted.",
+      "post_accident_summary": "Dates: 2023-08-03 to 2023-08-03. Providers: Big Bend (Village of) Fire Department / Prohealth Waukesha Memorial Hosp-Mukwonago, ProHealth Waukesha Memorial Hospital, Inc. Mukwonago Emergency, ProHealth Waukesha Memorial Hospital, Inc.. Symptoms: left side head pain, left index finger knuckle laceration, pain over cervical spine, upper back pain. Diagnoses: Injury-Head w/o Loss of Consciousness, Secondary Injury - Neck, Contusion of right knee, initial encounter, Sprain of ligaments of thoracic spine, initial encounter. Treatments: bandaid and ice pack applied to finger, ice pack applied to head, c-collared, strapped to cot.",
+      "change_summary": "No pre-accident treatment for head was extracted, so the post-accident record reads as a newly documented complaint in this dataset.",
+      "aggravation_argument": "No pre-accident head treatment was extracted in this record set, so the documented post-accident course reads like a newly documented complaint. Post-accident: Dates: 2023-08-03 to 2023-08-03. Providers: Big Bend (Village of) Fire Department / Prohealth Waukesha Memorial Hosp-Mukwonago, ProHealth Waukesha Memorial Hospital, Inc. Mukwonago Emergency, ProHealth Waukesha Memorial Hospital, Inc.. Symptoms: left side head pain, left index finger knuckle laceration, pain over cervical spine, upper back pain. Diagnoses: Injury-Head w/o Loss of Consciousness, Secondary Injury - Neck, Contusion of right knee, initial encounter, Sprain of ligaments of thoracic spine, initial encounter. Treatments: bandaid and ice pack applied to finger, ice pack applied to head, c-collared, strapped to cot.",
+      "defense_counterpoint": "Defense may argue that the absence of pre-accident head treatment in this dataset does not prove the body part was symptom-free before the crash.",
+      "pre_accident_pages": [],
+      "post_accident_pages": [
+        170,
+        171,
+        172,
+        173,
+        188,
+        189,
+        190,
+        218,
+        219,
+        220,
+        221,
+        222,
+        223,
+        224,
+        225,
+        226,
+        227,
+        228,
+        229,
+        230,
+        231,
+        232
+      ]
+    },
+    {
+      "body_part": "Kidneys",
+      "comparison_label": "POST_ACCIDENT_ONLY",
+      "pre_accident_summary": "No pre-accident kidneys encounters were extracted.",
+      "post_accident_summary": "Date: 2024-12-12. Providers: ProCare Medical Group.",
+      "change_summary": "No pre-accident treatment for kidneys was extracted, so the post-accident record reads as a newly documented complaint in this dataset.",
+      "aggravation_argument": "No pre-accident kidneys treatment was extracted in this record set, so the documented post-accident course reads like a newly documented complaint. Post-accident: Date: 2024-12-12. Providers: ProCare Medical Group.",
+      "defense_counterpoint": "Defense may argue that the absence of pre-accident kidneys treatment in this dataset does not prove the body part was symptom-free before the crash.",
+      "pre_accident_pages": [],
+      "post_accident_pages": [
+        109
+      ]
+    },
+    {
+      "body_part": "Left Index Finger",
+      "comparison_label": "POST_ACCIDENT_ONLY",
+      "pre_accident_summary": "No pre-accident left index finger encounters were extracted.",
+      "post_accident_summary": "Date: 2023-08-03. Providers: Big Bend (Village of) Fire Department / Prohealth Waukesha Memorial Hosp-Mukwonago. Symptoms: left side head pain, left index finger knuckle laceration, pain over cervical spine, upper back pain. Diagnoses: Injury-Head w/o Loss of Consciousness, Secondary Injury - Neck. Treatments: bandaid and ice pack applied to finger, ice pack applied to head, c-collared, strapped to cot.",
+      "change_summary": "No pre-accident treatment for left index finger was extracted, so the post-accident record reads as a newly documented complaint in this dataset.",
+      "aggravation_argument": "No pre-accident left index finger treatment was extracted in this record set, so the documented post-accident course reads like a newly documented complaint. Post-accident: Date: 2023-08-03. Providers: Big Bend (Village of) Fire Department / Prohealth Waukesha Memorial Hosp-Mukwonago. Symptoms: left side head pain, left index finger knuckle laceration, pain over cervical spine, upper back pain. Diagnoses: Injury-Head w/o Loss of Consciousness, Secondary Injury - Neck. Treatments: bandaid and ice pack applied to finger, ice pack applied to head, c-collared, strapped to cot.",
+      "defense_counterpoint": "Defense may argue that the absence of pre-accident left index finger treatment in this dataset does not prove the body part was symptom-free before the crash.",
+      "pre_accident_pages": [],
+      "post_accident_pages": [
+        170,
+        171,
+        172,
+        173
+      ]
+    },
+    {
+      "body_part": "Left Trapezius",
+      "comparison_label": "POST_ACCIDENT_ONLY",
+      "pre_accident_summary": "No pre-accident left trapezius encounters were extracted.",
+      "post_accident_summary": "Dates: 2023-12-26 to 2024-02-05. Providers: Layton Ave Injury / Dr. Mark Sirotinskiy, Dr. Mark Sirotinskiy / Layton Ave Injury, Dr. Mark Sirotinskiy. Symptoms: Neck Pain (8/10 VAS, sharp, achy, stiff), Mid-Back Pain (8/10 VAS, sharp, stiff), Neck Pain (8/10 VAS), Mid-Back Pain (8/10 VAS). Diagnoses: Cervical spine sprain (S13.4XXA), Cervical spine strain (S16.1 XXA), Thoracic spine sprain (S23.3), Thoracic spine strain (S29.012A). Treatments: Ice/Heat, Mechanical Traction, EMS, Therapeutic exercises.",
+      "change_summary": "No pre-accident treatment for left trapezius was extracted, so the post-accident record reads as a newly documented complaint in this dataset.",
+      "aggravation_argument": "No pre-accident left trapezius treatment was extracted in this record set, so the documented post-accident course reads like a newly documented complaint. Post-accident: Dates: 2023-12-26 to 2024-02-05. Providers: Layton Ave Injury / Dr. Mark Sirotinskiy, Dr. Mark Sirotinskiy / Layton Ave Injury, Dr. Mark Sirotinskiy. Symptoms: Neck Pain (8/10 VAS, sharp, achy, stiff), Mid-Back Pain (8/10 VAS, sharp, stiff), Neck Pain (8/10 VAS), Mid-Back Pain (8/10 VAS). Diagnoses: Cervical spine sprain (S13.4XXA), Cervical spine strain (S16.1 XXA), Thoracic spine sprain (S23.3), Thoracic spine strain (S29.012A). Treatments: Ice/Heat, Mechanical Traction, EMS, Therapeutic exercises.",
+      "defense_counterpoint": "Defense may argue that the absence of pre-accident left trapezius treatment in this dataset does not prove the body part was symptom-free before the crash.",
+      "pre_accident_pages": [],
+      "post_accident_pages": [
+        127,
+        128,
+        129,
+        130,
+        131,
+        132,
+        133,
+        134,
+        135,
+        136,
+        137,
+        138,
+        139,
+        140,
+        141,
+        142,
+        143,
+        144,
+        145,
+        146,
+        147,
+        148
+      ]
+    },
+    {
+      "body_part": "Lumbar Spine",
+      "comparison_label": "POST_ACCIDENT_ONLY",
+      "pre_accident_summary": "No pre-accident lumbar spine encounters were extracted.",
+      "post_accident_summary": "Date: 2024-12-12. Providers: ProCare Medical Group. Diagnoses: disc degeneration.",
+      "change_summary": "No pre-accident treatment for lumbar spine was extracted, so the post-accident record reads as a newly documented complaint in this dataset.",
+      "aggravation_argument": "No pre-accident lumbar spine treatment was extracted in this record set, so the documented post-accident course reads like a newly documented complaint. Post-accident: Date: 2024-12-12. Providers: ProCare Medical Group. Diagnoses: disc degeneration.",
+      "defense_counterpoint": "Defense may argue that the absence of pre-accident lumbar spine treatment in this dataset does not prove the body part was symptom-free before the crash.",
+      "pre_accident_pages": [],
+      "post_accident_pages": [
+        112
+      ]
+    },
+    {
+      "body_part": "Mid Thoracic",
+      "comparison_label": "POST_ACCIDENT_ONLY",
+      "pre_accident_summary": "No pre-accident mid thoracic encounters were extracted.",
+      "post_accident_summary": "Dates: 2023-12-26 to 2024-02-05. Providers: Layton Ave Injury / Dr. Mark Sirotinskiy, Dr. Mark Sirotinskiy / Layton Ave Injury, Dr. Mark Sirotinskiy. Symptoms: Neck Pain (8/10 VAS, sharp, achy, stiff), Mid-Back Pain (8/10 VAS, sharp, stiff), Neck Pain (8/10 VAS), Mid-Back Pain (8/10 VAS). Diagnoses: Cervical spine sprain (S13.4XXA), Cervical spine strain (S16.1 XXA), Thoracic spine sprain (S23.3), Thoracic spine strain (S29.012A). Treatments: Ice/Heat, Mechanical Traction, EMS, Therapeutic exercises.",
+      "change_summary": "No pre-accident treatment for mid thoracic was extracted, so the post-accident record reads as a newly documented complaint in this dataset.",
+      "aggravation_argument": "No pre-accident mid thoracic treatment was extracted in this record set, so the documented post-accident course reads like a newly documented complaint. Post-accident: Dates: 2023-12-26 to 2024-02-05. Providers: Layton Ave Injury / Dr. Mark Sirotinskiy, Dr. Mark Sirotinskiy / Layton Ave Injury, Dr. Mark Sirotinskiy. Symptoms: Neck Pain (8/10 VAS, sharp, achy, stiff), Mid-Back Pain (8/10 VAS, sharp, stiff), Neck Pain (8/10 VAS), Mid-Back Pain (8/10 VAS). Diagnoses: Cervical spine sprain (S13.4XXA), Cervical spine strain (S16.1 XXA), Thoracic spine sprain (S23.3), Thoracic spine strain (S29.012A). Treatments: Ice/Heat, Mechanical Traction, EMS, Therapeutic exercises.",
+      "defense_counterpoint": "Defense may argue that the absence of pre-accident mid thoracic treatment in this dataset does not prove the body part was symptom-free before the crash.",
+      "pre_accident_pages": [],
+      "post_accident_pages": [
+        127,
+        128,
+        129,
+        130,
+        131,
+        132,
+        133,
+        134,
+        135,
+        136,
+        137,
+        138,
+        139,
+        140,
+        141,
+        142,
+        143,
+        144,
+        145,
+        146,
+        147,
+        148
+      ]
+    },
+    {
+      "body_part": "Muscles",
+      "comparison_label": "POST_ACCIDENT_ONLY",
+      "pre_accident_summary": "No pre-accident muscles encounters were extracted.",
+      "post_accident_summary": "Date: 2023-12-12. Providers: Sara I Vanderburgh, PA-C / Midwest Orthopedic Network Wisconsin. Symptoms: Muscle spasms, Pain. Treatments: Prescription of Tizanidine, Prescription of Medrol Dosepak, Prescription of Lidopro Ointment.",
+      "change_summary": "No pre-accident treatment for muscles was extracted, so the post-accident record reads as a newly documented complaint in this dataset.",
+      "aggravation_argument": "No pre-accident muscles treatment was extracted in this record set, so the documented post-accident course reads like a newly documented complaint. Post-accident: Date: 2023-12-12. Providers: Sara I Vanderburgh, PA-C / Midwest Orthopedic Network Wisconsin. Symptoms: Muscle spasms, Pain. Treatments: Prescription of Tizanidine, Prescription of Medrol Dosepak, Prescription of Lidopro Ointment.",
+      "defense_counterpoint": "Defense may argue that the absence of pre-accident muscles treatment in this dataset does not prove the body part was symptom-free before the crash.",
+      "pre_accident_pages": [],
+      "post_accident_pages": [
+        165,
+        166,
+        167,
+        168
+      ]
+    },
+    {
+      "body_part": "Pelvic",
+      "comparison_label": "PRE_ACCIDENT_BASELINE_ONLY",
+      "pre_accident_summary": "Date: 2021-05-19. Providers: ProCare Medical Group (Alex Foley, CNM). Diagnoses: Contraception. Treatments: Medication review, Vitals check.",
+      "post_accident_summary": "No post-accident pelvic encounters were extracted.",
+      "change_summary": "This body part appears only in the pre-accident records extracted so far.",
+      "aggravation_argument": "The records show pelvic on both sides of the accident date, which gives you a baseline for comparison even if the extracted change is limited. Baseline: Date: 2021-05-19. Providers: ProCare Medical Group (Alex Foley, CNM). Diagnoses: Contraception. Treatments: Medication review, Vitals check. Post-accident: No post-accident pelvic encounters were extracted.",
+      "defense_counterpoint": "Defense will argue the pelvic was already symptomatic or under treatment before the accident, and that the post-accident records reflect continuation of a preexisting condition rather than accident-related worsening.",
+      "pre_accident_pages": [
+        70,
+        71
+      ],
+      "post_accident_pages": []
+    },
+    {
+      "body_part": "Posterior Cervical Neck",
+      "comparison_label": "POST_ACCIDENT_ONLY",
+      "pre_accident_summary": "No pre-accident posterior cervical neck encounters were extracted.",
+      "post_accident_summary": "Dates: 2023-12-26 to 2024-02-05. Providers: Layton Ave Injury / Dr. Mark Sirotinskiy, Dr. Mark Sirotinskiy / Layton Ave Injury, Dr. Mark Sirotinskiy. Symptoms: Neck Pain (8/10 VAS, sharp, achy, stiff), Mid-Back Pain (8/10 VAS, sharp, stiff), Neck Pain (8/10 VAS), Mid-Back Pain (8/10 VAS). Diagnoses: Cervical spine sprain (S13.4XXA), Cervical spine strain (S16.1 XXA), Thoracic spine sprain (S23.3), Thoracic spine strain (S29.012A). Treatments: Ice/Heat, Mechanical Traction, EMS, Therapeutic exercises.",
+      "change_summary": "No pre-accident treatment for posterior cervical neck was extracted, so the post-accident record reads as a newly documented complaint in this dataset.",
+      "aggravation_argument": "No pre-accident posterior cervical neck treatment was extracted in this record set, so the documented post-accident course reads like a newly documented complaint. Post-accident: Dates: 2023-12-26 to 2024-02-05. Providers: Layton Ave Injury / Dr. Mark Sirotinskiy, Dr. Mark Sirotinskiy / Layton Ave Injury, Dr. Mark Sirotinskiy. Symptoms: Neck Pain (8/10 VAS, sharp, achy, stiff), Mid-Back Pain (8/10 VAS, sharp, stiff), Neck Pain (8/10 VAS), Mid-Back Pain (8/10 VAS). Diagnoses: Cervical spine sprain (S13.4XXA), Cervical spine strain (S16.1 XXA), Thoracic spine sprain (S23.3), Thoracic spine strain (S29.012A). Treatments: Ice/Heat, Mechanical Traction, EMS, Therapeutic exercises.",
+      "defense_counterpoint": "Defense may argue that the absence of pre-accident posterior cervical neck treatment in this dataset does not prove the body part was symptom-free before the crash.",
+      "pre_accident_pages": [],
+      "post_accident_pages": [
+        127,
+        128,
+        129,
+        130,
+        131,
+        132,
+        133,
+        134,
+        135,
+        136,
+        137,
+        138,
+        139,
+        140,
+        141,
+        142,
+        143,
+        144,
+        145,
+        146,
+        147,
+        148
+      ]
+    },
+    {
+      "body_part": "Reproductive System",
+      "comparison_label": "PRE_ACCIDENT_BASELINE_ONLY",
+      "pre_accident_summary": "Date: 2021-05-19. Providers: ProCare Medical Group (Alex Foley, CNM). Diagnoses: Contraception. Treatments: Medication review, Vitals check.",
+      "post_accident_summary": "No post-accident reproductive system encounters were extracted.",
+      "change_summary": "This body part appears only in the pre-accident records extracted so far.",
+      "aggravation_argument": "The records show reproductive system on both sides of the accident date, which gives you a baseline for comparison even if the extracted change is limited. Baseline: Date: 2021-05-19. Providers: ProCare Medical Group (Alex Foley, CNM). Diagnoses: Contraception. Treatments: Medication review, Vitals check. Post-accident: No post-accident reproductive system encounters were extracted.",
+      "defense_counterpoint": "Defense will argue the reproductive system was already symptomatic or under treatment before the accident, and that the post-accident records reflect continuation of a preexisting condition rather than accident-related worsening.",
+      "pre_accident_pages": [
+        70,
+        71
+      ],
+      "post_accident_pages": []
+    },
+    {
+      "body_part": "Right Arm",
+      "comparison_label": "POST_ACCIDENT_ONLY",
+      "pre_accident_summary": "No pre-accident right arm encounters were extracted.",
+      "post_accident_summary": "Dates: 2024-01-04 to 2024-01-04. Providers: Midwest Orthopedic Network, Midwest Orthopedic Network / Dr. Shailesh Gandhi MD / Sara Vanderburgh PA-C. Symptoms: neck pain, thoracic back pain, radiating pain to right upper back, right arm, right chest, paresthesias. Diagnoses: Bilateral neck and thoracic back pain, Multilevel disk as well as uncovertebral and facet disease, Cervical and thoracic back pain. Treatments: Schedule for a cervical ESI at C6-C7, Continue physical therapy, Continue home exercise program and supportive care at home, Review of MRI results.",
+      "change_summary": "No pre-accident treatment for right arm was extracted, so the post-accident record reads as a newly documented complaint in this dataset.",
+      "aggravation_argument": "No pre-accident right arm treatment was extracted in this record set, so the documented post-accident course reads like a newly documented complaint. Post-accident: Dates: 2024-01-04 to 2024-01-04. Providers: Midwest Orthopedic Network, Midwest Orthopedic Network / Dr. Shailesh Gandhi MD / Sara Vanderburgh PA-C. Symptoms: neck pain, thoracic back pain, radiating pain to right upper back, right arm, right chest, paresthesias. Diagnoses: Bilateral neck and thoracic back pain, Multilevel disk as well as uncovertebral and facet disease, Cervical and thoracic back pain. Treatments: Schedule for a cervical ESI at C6-C7, Continue physical therapy, Continue home exercise program and supportive care at home, Review of MRI results.",
+      "defense_counterpoint": "Defense may argue that the absence of pre-accident right arm treatment in this dataset does not prove the body part was symptom-free before the crash.",
+      "pre_accident_pages": [],
+      "post_accident_pages": [
+        183,
+        184,
+        185
+      ]
+    },
+    {
+      "body_part": "Right Chest",
+      "comparison_label": "POST_ACCIDENT_ONLY",
+      "pre_accident_summary": "No pre-accident right chest encounters were extracted.",
+      "post_accident_summary": "Dates: 2024-01-04 to 2024-01-04. Providers: Midwest Orthopedic Network, Midwest Orthopedic Network / Dr. Shailesh Gandhi MD / Sara Vanderburgh PA-C. Symptoms: neck pain, thoracic back pain, radiating pain to right upper back, right arm, right chest, paresthesias. Diagnoses: Bilateral neck and thoracic back pain, Multilevel disk as well as uncovertebral and facet disease, Cervical and thoracic back pain. Treatments: Schedule for a cervical ESI at C6-C7, Continue physical therapy, Continue home exercise program and supportive care at home, Review of MRI results.",
+      "change_summary": "No pre-accident treatment for right chest was extracted, so the post-accident record reads as a newly documented complaint in this dataset.",
+      "aggravation_argument": "No pre-accident right chest treatment was extracted in this record set, so the documented post-accident course reads like a newly documented complaint. Post-accident: Dates: 2024-01-04 to 2024-01-04. Providers: Midwest Orthopedic Network, Midwest Orthopedic Network / Dr. Shailesh Gandhi MD / Sara Vanderburgh PA-C. Symptoms: neck pain, thoracic back pain, radiating pain to right upper back, right arm, right chest, paresthesias. Diagnoses: Bilateral neck and thoracic back pain, Multilevel disk as well as uncovertebral and facet disease, Cervical and thoracic back pain. Treatments: Schedule for a cervical ESI at C6-C7, Continue physical therapy, Continue home exercise program and supportive care at home, Review of MRI results.",
+      "defense_counterpoint": "Defense may argue that the absence of pre-accident right chest treatment in this dataset does not prove the body part was symptom-free before the crash.",
+      "pre_accident_pages": [],
+      "post_accident_pages": [
+        183,
+        184,
+        185
+      ]
+    },
+    {
+      "body_part": "Right Knee",
+      "comparison_label": "POST_ACCIDENT_ONLY",
+      "pre_accident_summary": "No pre-accident right knee encounters were extracted.",
+      "post_accident_summary": "Dates: 2023-08-03 to 2023-08-03. Providers: Big Bend (Village of) Fire Department / Prohealth Waukesha Memorial Hosp-Mukwonago, ProHealth Waukesha Memorial Hospital, Inc. Mukwonago Emergency, ProHealth Waukesha Memorial Hospital, Inc.. Symptoms: left side head pain, left index finger knuckle laceration, pain over cervical spine, upper back pain. Diagnoses: Injury-Head w/o Loss of Consciousness, Secondary Injury - Neck, Contusion of right knee, initial encounter, Sprain of ligaments of thoracic spine, initial encounter. Treatments: bandaid and ice pack applied to finger, ice pack applied to head, c-collared, strapped to cot.",
+      "change_summary": "No pre-accident treatment for right knee was extracted, so the post-accident record reads as a newly documented complaint in this dataset.",
+      "aggravation_argument": "No pre-accident right knee treatment was extracted in this record set, so the documented post-accident course reads like a newly documented complaint. Post-accident: Dates: 2023-08-03 to 2023-08-03. Providers: Big Bend (Village of) Fire Department / Prohealth Waukesha Memorial Hosp-Mukwonago, ProHealth Waukesha Memorial Hospital, Inc. Mukwonago Emergency, ProHealth Waukesha Memorial Hospital, Inc.. Symptoms: left side head pain, left index finger knuckle laceration, pain over cervical spine, upper back pain. Diagnoses: Injury-Head w/o Loss of Consciousness, Secondary Injury - Neck, Contusion of right knee, initial encounter, Sprain of ligaments of thoracic spine, initial encounter. Treatments: bandaid and ice pack applied to finger, ice pack applied to head, c-collared, strapped to cot.",
+      "defense_counterpoint": "Defense may argue that the absence of pre-accident right knee treatment in this dataset does not prove the body part was symptom-free before the crash.",
+      "pre_accident_pages": [],
+      "post_accident_pages": [
+        170,
+        171,
+        172,
+        173,
+        188,
+        189,
+        190,
+        191,
+        192,
+        193,
+        194,
+        195,
+        196,
+        197,
+        225,
+        226,
+        227,
+        228,
+        229,
+        230,
+        231,
+        232,
+        233
+      ]
+    },
+    {
+      "body_part": "Right Posterior Trapezius",
+      "comparison_label": "POST_ACCIDENT_ONLY",
+      "pre_accident_summary": "No pre-accident right posterior trapezius encounters were extracted.",
+      "post_accident_summary": "Dates: 2023-12-26 to 2024-02-05. Providers: Layton Ave Injury / Dr. Mark Sirotinskiy, Dr. Mark Sirotinskiy / Layton Ave Injury, Dr. Mark Sirotinskiy. Symptoms: Neck Pain (8/10 VAS, sharp, achy, stiff), Mid-Back Pain (8/10 VAS, sharp, stiff), Neck Pain (8/10 VAS), Mid-Back Pain (8/10 VAS). Diagnoses: Cervical spine sprain (S13.4XXA), Cervical spine strain (S16.1 XXA), Thoracic spine sprain (S23.3), Thoracic spine strain (S29.012A). Treatments: Ice/Heat, Mechanical Traction, EMS, Therapeutic exercises.",
+      "change_summary": "No pre-accident treatment for right posterior trapezius was extracted, so the post-accident record reads as a newly documented complaint in this dataset.",
+      "aggravation_argument": "No pre-accident right posterior trapezius treatment was extracted in this record set, so the documented post-accident course reads like a newly documented complaint. Post-accident: Dates: 2023-12-26 to 2024-02-05. Providers: Layton Ave Injury / Dr. Mark Sirotinskiy, Dr. Mark Sirotinskiy / Layton Ave Injury, Dr. Mark Sirotinskiy. Symptoms: Neck Pain (8/10 VAS, sharp, achy, stiff), Mid-Back Pain (8/10 VAS, sharp, stiff), Neck Pain (8/10 VAS), Mid-Back Pain (8/10 VAS). Diagnoses: Cervical spine sprain (S13.4XXA), Cervical spine strain (S16.1 XXA), Thoracic spine sprain (S23.3), Thoracic spine strain (S29.012A). Treatments: Ice/Heat, Mechanical Traction, EMS, Therapeutic exercises.",
+      "defense_counterpoint": "Defense may argue that the absence of pre-accident right posterior trapezius treatment in this dataset does not prove the body part was symptom-free before the crash.",
+      "pre_accident_pages": [],
+      "post_accident_pages": [
+        127,
+        128,
+        129,
+        130,
+        131,
+        132,
+        133,
+        134,
+        135,
+        136,
+        137,
+        138,
+        139,
+        140,
+        141,
+        142,
+        143,
+        144,
+        145,
+        146,
+        147,
+        148
+      ]
+    },
+    {
+      "body_part": "Right Shoulder",
+      "comparison_label": "POST_ACCIDENT_ONLY",
+      "pre_accident_summary": "No pre-accident right shoulder encounters were extracted.",
+      "post_accident_summary": "Dates: 2024-01-04 to 2024-01-04. Providers: Midwest Orthopedic Network, Midwest Orthopedic Network / Dr. Shailesh Gandhi MD / Sara Vanderburgh PA-C. Symptoms: neck pain, thoracic back pain, radiating pain to right upper back, right arm, right chest, paresthesias. Diagnoses: Bilateral neck and thoracic back pain, Multilevel disk as well as uncovertebral and facet disease, Cervical and thoracic back pain. Treatments: Schedule for a cervical ESI at C6-C7, Continue physical therapy, Continue home exercise program and supportive care at home, Review of MRI results.",
+      "change_summary": "No pre-accident treatment for right shoulder was extracted, so the post-accident record reads as a newly documented complaint in this dataset.",
+      "aggravation_argument": "No pre-accident right shoulder treatment was extracted in this record set, so the documented post-accident course reads like a newly documented complaint. Post-accident: Dates: 2024-01-04 to 2024-01-04. Providers: Midwest Orthopedic Network, Midwest Orthopedic Network / Dr. Shailesh Gandhi MD / Sara Vanderburgh PA-C. Symptoms: neck pain, thoracic back pain, radiating pain to right upper back, right arm, right chest, paresthesias. Diagnoses: Bilateral neck and thoracic back pain, Multilevel disk as well as uncovertebral and facet disease, Cervical and thoracic back pain. Treatments: Schedule for a cervical ESI at C6-C7, Continue physical therapy, Continue home exercise program and supportive care at home, Review of MRI results.",
+      "defense_counterpoint": "Defense may argue that the absence of pre-accident right shoulder treatment in this dataset does not prove the body part was symptom-free before the crash.",
+      "pre_accident_pages": [],
+      "post_accident_pages": [
+        183,
+        184,
+        185
+      ]
+    },
+    {
+      "body_part": "Right Trapezius",
+      "comparison_label": "POST_ACCIDENT_ONLY",
+      "pre_accident_summary": "No pre-accident right trapezius encounters were extracted.",
+      "post_accident_summary": "Date: 2023-12-12. Providers: Midwest Orthopedic Network (Shailesh Gandhi, MD / Sara Vanderburgh, PA-C). Symptoms: neck pain, thoracic back pain, radiating pain to right chest, paresthesias. Diagnoses: neck and thoracic back pain following motor vehicle accident. Treatments: trigger point injection (bupivacaine) right trapezius, dry needling, ordered MRI of cervical and thoracic spine, physical therapy referral.",
+      "change_summary": "No pre-accident treatment for right trapezius was extracted, so the post-accident record reads as a newly documented complaint in this dataset.",
+      "aggravation_argument": "No pre-accident right trapezius treatment was extracted in this record set, so the documented post-accident course reads like a newly documented complaint. Post-accident: Date: 2023-12-12. Providers: Midwest Orthopedic Network (Shailesh Gandhi, MD / Sara Vanderburgh, PA-C). Symptoms: neck pain, thoracic back pain, radiating pain to right chest, paresthesias. Diagnoses: neck and thoracic back pain following motor vehicle accident. Treatments: trigger point injection (bupivacaine) right trapezius, dry needling, ordered MRI of cervical and thoracic spine, physical therapy referral.",
+      "defense_counterpoint": "Defense may argue that the absence of pre-accident right trapezius treatment in this dataset does not prove the body part was symptom-free before the crash.",
+      "pre_accident_pages": [],
+      "post_accident_pages": [
+        174,
+        175,
+        176
+      ]
+    },
+    {
+      "body_part": "Shoulder",
+      "comparison_label": "POST_ACCIDENT_ONLY",
+      "pre_accident_summary": "No pre-accident shoulder encounters were extracted.",
+      "post_accident_summary": "Dates: 2023-08-03 to 2023-08-03. Providers: ProHealth Waukesha Memorial Hospital, Inc.. Symptoms: pain, constant pain, aching pain, tenderness. Treatments: Vital signs monitoring, Pain assessment, cervical collar, ice pack applied.",
+      "change_summary": "No pre-accident treatment for shoulder was extracted, so the post-accident record reads as a newly documented complaint in this dataset.",
+      "aggravation_argument": "No pre-accident shoulder treatment was extracted in this record set, so the documented post-accident course reads like a newly documented complaint. Post-accident: Dates: 2023-08-03 to 2023-08-03. Providers: ProHealth Waukesha Memorial Hospital, Inc.. Symptoms: pain, constant pain, aching pain, tenderness. Treatments: Vital signs monitoring, Pain assessment, cervical collar, ice pack applied.",
+      "defense_counterpoint": "Defense may argue that the absence of pre-accident shoulder treatment in this dataset does not prove the body part was symptom-free before the crash.",
+      "pre_accident_pages": [],
+      "post_accident_pages": [
+        218,
+        219,
+        220,
+        221,
+        222,
+        223,
+        224,
+        225,
+        226,
+        227,
+        228,
+        229,
+        230,
+        231,
+        232
+      ]
+    },
+    {
+      "body_part": "Skin",
+      "comparison_label": "PRE_ACCIDENT_BASELINE_ONLY",
+      "pre_accident_summary": "Date: 2020-01-28. Providers: ProCare Medical Group. Symptoms: vaginal discharge with slight odor. Diagnoses: Bacterial vaginosis, Tuberculosis screening. Treatments: Clindamycin prescribed, Diflucan prescribed, TB skin test administered.",
+      "post_accident_summary": "No post-accident skin encounters were extracted.",
+      "change_summary": "This body part appears only in the pre-accident records extracted so far.",
+      "aggravation_argument": "The records show skin on both sides of the accident date, which gives you a baseline for comparison even if the extracted change is limited. Baseline: Date: 2020-01-28. Providers: ProCare Medical Group. Symptoms: vaginal discharge with slight odor. Diagnoses: Bacterial vaginosis, Tuberculosis screening. Treatments: Clindamycin prescribed, Diflucan prescribed, TB skin test administered. Post-accident: No post-accident skin encounters were extracted.",
+      "defense_counterpoint": "Defense will argue the skin was already symptomatic or under treatment before the accident, and that the post-accident records reflect continuation of a preexisting condition rather than accident-related worsening.",
+      "pre_accident_pages": [
+        40,
+        41,
+        42,
+        43
+      ],
+      "post_accident_pages": []
+    },
+    {
+      "body_part": "T1 T8",
+      "comparison_label": "POST_ACCIDENT_ONLY",
+      "pre_accident_summary": "No pre-accident t1 t8 encounters were extracted.",
+      "post_accident_summary": "Dates: 2024-01-04 to 2024-01-16. Providers: Dr. Mark Sirotinskiy / Layton Ave Injury. Symptoms: Neck Pain (8/10 VAS), Mid-Back Pain (8/10 VAS), Neck Pain (7/10 VAS). Diagnoses: Cervical spine sprain (S13.4XXA), Cervical spine strain (S16.1 XXA), Thoracic spine sprain (S23.3), Thoracic spine strain (S29.012A). Treatments: Ice/Heat, Mechanical Traction, EMS, Therapeutic exercises.",
+      "change_summary": "No pre-accident treatment for t1 t8 was extracted, so the post-accident record reads as a newly documented complaint in this dataset.",
+      "aggravation_argument": "No pre-accident t1 t8 treatment was extracted in this record set, so the documented post-accident course reads like a newly documented complaint. Post-accident: Dates: 2024-01-04 to 2024-01-16. Providers: Dr. Mark Sirotinskiy / Layton Ave Injury. Symptoms: Neck Pain (8/10 VAS), Mid-Back Pain (8/10 VAS), Neck Pain (7/10 VAS). Diagnoses: Cervical spine sprain (S13.4XXA), Cervical spine strain (S16.1 XXA), Thoracic spine sprain (S23.3), Thoracic spine strain (S29.012A). Treatments: Ice/Heat, Mechanical Traction, EMS, Therapeutic exercises.",
+      "defense_counterpoint": "Defense may argue that the absence of pre-accident t1 t8 treatment in this dataset does not prove the body part was symptom-free before the crash.",
+      "pre_accident_pages": [],
+      "post_accident_pages": [
+        135,
+        136,
+        137,
+        138,
+        139,
+        140,
+        141
+      ]
+    },
+    {
+      "body_part": "Thoracic Back",
+      "comparison_label": "POST_ACCIDENT_ONLY",
+      "pre_accident_summary": "No pre-accident thoracic back encounters were extracted.",
+      "post_accident_summary": "Dates: 2023-12-12 to 2024-01-04. Providers: Midwest Orthopedic Network / Dr. Shailesh Gandhi MD / Sara Vanderburgh PA-C. Symptoms: Neck pain, Thoracic back pain, Radiating pain, Paresthesias. Diagnoses: Neck pain, Thoracic back pain, Cervical and thoracic back pain. Treatments: MRI ordered (Cervical and Thoracic), Injection (Trigger Point), Physical Therapy Referral, Review of MRI results.",
+      "change_summary": "No pre-accident treatment for thoracic back was extracted, so the post-accident record reads as a newly documented complaint in this dataset.",
+      "aggravation_argument": "No pre-accident thoracic back treatment was extracted in this record set, so the documented post-accident course reads like a newly documented complaint. Post-accident: Dates: 2023-12-12 to 2024-01-04. Providers: Midwest Orthopedic Network / Dr. Shailesh Gandhi MD / Sara Vanderburgh PA-C. Symptoms: Neck pain, Thoracic back pain, Radiating pain, Paresthesias. Diagnoses: Neck pain, Thoracic back pain, Cervical and thoracic back pain. Treatments: MRI ordered (Cervical and Thoracic), Injection (Trigger Point), Physical Therapy Referral, Review of MRI results.",
+      "defense_counterpoint": "Defense may argue that the absence of pre-accident thoracic back treatment in this dataset does not prove the body part was symptom-free before the crash.",
+      "pre_accident_pages": [],
+      "post_accident_pages": [
+        176,
+        177,
+        178,
+        183
+      ]
+    },
+    {
+      "body_part": "Upper Back",
+      "comparison_label": "POST_ACCIDENT_ONLY",
+      "pre_accident_summary": "No pre-accident upper back encounters were extracted.",
+      "post_accident_summary": "Dates: 2023-08-03 to 2024-12-12. Providers: Big Bend (Village of) Fire Department / Prohealth Waukesha Memorial Hosp-Mukwonago, ProHealth Waukesha Memorial Hospital, Inc., Dr. Mark Sirotinskiy / Layton Ave Injury. Symptoms: left side head pain, left index finger knuckle laceration, pain over cervical spine, upper back pain. Diagnoses: Injury-Head w/o Loss of Consciousness, Secondary Injury - Neck, acute injury that poses a threat to life or bodily function, No acute fracture or malalignment identified (C-spine, T-spine). Treatments: bandaid and ice pack applied to finger, ice pack applied to head, c-collared, strapped to cot.",
+      "change_summary": "No pre-accident treatment for upper back was extracted, so the post-accident record reads as a newly documented complaint in this dataset.",
+      "aggravation_argument": "No pre-accident upper back treatment was extracted in this record set, so the documented post-accident course reads like a newly documented complaint. Post-accident: Dates: 2023-08-03 to 2024-12-12. Providers: Big Bend (Village of) Fire Department / Prohealth Waukesha Memorial Hosp-Mukwonago, ProHealth Waukesha Memorial Hospital, Inc., Dr. Mark Sirotinskiy / Layton Ave Injury. Symptoms: left side head pain, left index finger knuckle laceration, pain over cervical spine, upper back pain. Diagnoses: Injury-Head w/o Loss of Consciousness, Secondary Injury - Neck, acute injury that poses a threat to life or bodily function, No acute fracture or malalignment identified (C-spine, T-spine). Treatments: bandaid and ice pack applied to finger, ice pack applied to head, c-collared, strapped to cot.",
+      "defense_counterpoint": "Defense may argue that the absence of pre-accident upper back treatment in this dataset does not prove the body part was symptom-free before the crash.",
+      "pre_accident_pages": [],
+      "post_accident_pages": [
+        110,
+        111,
+        125,
+        126,
+        127,
+        149,
+        150,
+        151,
+        152,
+        153,
+        154,
+        155,
+        156,
+        157,
+        158,
+        159,
+        160,
+        161,
+        162,
+        163,
+        164,
+        170,
+        171,
+        172,
+        173,
+        174,
+        175,
+        176,
+        179,
+        180,
+        183,
+        184,
+        185,
+        190,
+        191,
+        192,
+        193,
+        194,
+        195,
+        196,
+        197,
+        232,
+        233,
+        234,
+        235
+      ]
+    },
+    {
+      "body_part": "Trapezius",
+      "comparison_label": "POST_ACCIDENT_ONLY",
+      "pre_accident_summary": "No pre-accident trapezius encounters were extracted.",
+      "post_accident_summary": "Dates: 2023-11-30 to 2024-02-07. Providers: Layton Ave Injury / Dr. Mark Sirotinskiy, Dr. Mark Sirotinskiy / Layton Ave Injury. Symptoms: Neck Pain 8/10 VAS, Mid-Back Pain 8/10 VAS, sharp, achy and stiff pain, worse by Twisting/Rotation. Diagnoses: Cervical spine sprain (S13.4XXA), Cervical spine strain (S16.1 XXA), Thoracic spine sprain (S23.3), Thoracic spine strain (S29.012A). Treatments: Ice/Heat, Mechanical Traction, EMS, Therapeutic exercises.",
+      "change_summary": "No pre-accident treatment for trapezius was extracted, so the post-accident record reads as a newly documented complaint in this dataset.",
+      "aggravation_argument": "No pre-accident trapezius treatment was extracted in this record set, so the documented post-accident course reads like a newly documented complaint. Post-accident: Dates: 2023-11-30 to 2024-02-07. Providers: Layton Ave Injury / Dr. Mark Sirotinskiy, Dr. Mark Sirotinskiy / Layton Ave Injury. Symptoms: Neck Pain 8/10 VAS, Mid-Back Pain 8/10 VAS, sharp, achy and stiff pain, worse by Twisting/Rotation. Diagnoses: Cervical spine sprain (S13.4XXA), Cervical spine strain (S16.1 XXA), Thoracic spine sprain (S23.3), Thoracic spine strain (S29.012A). Treatments: Ice/Heat, Mechanical Traction, EMS, Therapeutic exercises.",
+      "defense_counterpoint": "Defense may argue that the absence of pre-accident trapezius treatment in this dataset does not prove the body part was symptom-free before the crash.",
+      "pre_accident_pages": [],
+      "post_accident_pages": [
+        125,
+        126,
+        127,
+        149,
+        150,
+        151,
+        152,
+        153,
+        154,
+        155,
+        156,
+        157,
+        158,
+        159,
+        160,
+        161,
+        162
+      ]
+    },
+    {
+      "body_part": "Upper Thoracic",
+      "comparison_label": "POST_ACCIDENT_ONLY",
+      "pre_accident_summary": "No pre-accident upper thoracic encounters were extracted.",
+      "post_accident_summary": "Dates: 2023-12-26 to 2024-02-05. Providers: Layton Ave Injury / Dr. Mark Sirotinskiy, Dr. Mark Sirotinskiy / Layton Ave Injury, Dr. Mark Sirotinskiy. Symptoms: Neck Pain (8/10 VAS, sharp, achy, stiff), Mid-Back Pain (8/10 VAS, sharp, stiff), Neck Pain (8/10 VAS), Mid-Back Pain (8/10 VAS). Diagnoses: Cervical spine sprain (S13.4XXA), Cervical spine strain (S16.1 XXA), Thoracic spine sprain (S23.3), Thoracic spine strain (S29.012A). Treatments: Ice/Heat, Mechanical Traction, EMS, Therapeutic exercises.",
+      "change_summary": "No pre-accident treatment for upper thoracic was extracted, so the post-accident record reads as a newly documented complaint in this dataset.",
+      "aggravation_argument": "No pre-accident upper thoracic treatment was extracted in this record set, so the documented post-accident course reads like a newly documented complaint. Post-accident: Dates: 2023-12-26 to 2024-02-05. Providers: Layton Ave Injury / Dr. Mark Sirotinskiy, Dr. Mark Sirotinskiy / Layton Ave Injury, Dr. Mark Sirotinskiy. Symptoms: Neck Pain (8/10 VAS, sharp, achy, stiff), Mid-Back Pain (8/10 VAS, sharp, stiff), Neck Pain (8/10 VAS), Mid-Back Pain (8/10 VAS). Diagnoses: Cervical spine sprain (S13.4XXA), Cervical spine strain (S16.1 XXA), Thoracic spine sprain (S23.3), Thoracic spine strain (S29.012A). Treatments: Ice/Heat, Mechanical Traction, EMS, Therapeutic exercises.",
+      "defense_counterpoint": "Defense may argue that the absence of pre-accident upper thoracic treatment in this dataset does not prove the body part was symptom-free before the crash.",
+      "pre_accident_pages": [],
+      "post_accident_pages": [
+        127,
+        128,
+        129,
+        130,
+        131,
+        132,
+        133,
+        134,
+        135,
+        136,
+        137,
+        138,
+        139,
+        140,
+        141,
+        142,
+        143,
+        144,
+        145,
+        146,
+        147,
+        148
+      ]
+    },
+    {
+      "body_part": "Upper Thoracic Spine",
+      "comparison_label": "POST_ACCIDENT_ONLY",
+      "pre_accident_summary": "No pre-accident upper thoracic spine encounters were extracted.",
+      "post_accident_summary": "Date: 2023-08-03. Providers: ProHealth Waukesha Memorial Hospital, Inc. Mukwonago Emergency. Symptoms: neck pain, upper back pain, right knee pain, headache. Diagnoses: Contusion of right knee, initial encounter, Sprain of ligaments of thoracic spine, initial encounter, Cervicalgia, Pain in right shoulder. Treatments: CT scan of the C-spine, X-ray of the T-spine and chest, Ketorolac for pain, Prescription for Naprosyn provided.",
+      "change_summary": "No pre-accident treatment for upper thoracic spine was extracted, so the post-accident record reads as a newly documented complaint in this dataset.",
+      "aggravation_argument": "No pre-accident upper thoracic spine treatment was extracted in this record set, so the documented post-accident course reads like a newly documented complaint. Post-accident: Date: 2023-08-03. Providers: ProHealth Waukesha Memorial Hospital, Inc. Mukwonago Emergency. Symptoms: neck pain, upper back pain, right knee pain, headache. Diagnoses: Contusion of right knee, initial encounter, Sprain of ligaments of thoracic spine, initial encounter, Cervicalgia, Pain in right shoulder. Treatments: CT scan of the C-spine, X-ray of the T-spine and chest, Ketorolac for pain, Prescription for Naprosyn provided.",
+      "defense_counterpoint": "Defense may argue that the absence of pre-accident upper thoracic spine treatment in this dataset does not prove the body part was symptom-free before the crash.",
+      "pre_accident_pages": [],
+      "post_accident_pages": [
+        188,
+        189,
+        190
+      ]
+    },
+    {
+      "body_part": "Urinary Tract",
+      "comparison_label": "PRE_ACCIDENT_BASELINE_ONLY",
+      "pre_accident_summary": "Dates: 2019-11-21 to 2021-05-12. Providers: ProCare Medical Group, ProCare Medical Group (Cindy Kopitz, FNP). Symptoms: urinary symptoms, vaginitis symptoms, abdominal discomfort, nausea. Diagnoses: Acute urinary tract infection, Venereal disease screening, Acute vaginitis, Adult health examination. Treatments: continued Keflex, urine culture ordered, STI screen, Diflucan prescribed.",
+      "post_accident_summary": "No post-accident urinary tract encounters were extracted.",
+      "change_summary": "This body part appears only in the pre-accident records extracted so far.",
+      "aggravation_argument": "The records show urinary tract on both sides of the accident date, which gives you a baseline for comparison even if the extracted change is limited. Baseline: Dates: 2019-11-21 to 2021-05-12. Providers: ProCare Medical Group, ProCare Medical Group (Cindy Kopitz, FNP). Symptoms: urinary symptoms, vaginitis symptoms, abdominal discomfort, nausea. Diagnoses: Acute urinary tract infection, Venereal disease screening, Acute vaginitis, Adult health examination. Treatments: continued Keflex, urine culture ordered, STI screen, Diflucan prescribed. Post-accident: No post-accident urinary tract encounters were extracted.",
+      "defense_counterpoint": "Defense will argue the urinary tract was already symptomatic or under treatment before the accident, and that the post-accident records reflect continuation of a preexisting condition rather than accident-related worsening.",
+      "pre_accident_pages": [
+        36,
+        59,
+        60,
+        61,
+        62,
+        69,
+        70
+      ],
+      "post_accident_pages": []
+    },
+    {
+      "body_part": "Uterus",
+      "comparison_label": "PRE_ACCIDENT_BASELINE_ONLY",
+      "pre_accident_summary": "Date: 2021-05-19. Providers: ProCare Medical Group (Alex Foley, CNM). Symptoms: Right upper quadrant abdominal pain since October 2020, No vaginal or vulvar concerns. Diagnoses: Z01.419: Encounter for gynecological examination (general) (routine) without abnormal findings, Z12.4: Encounter for screening for malignant neoplasm of cervix, Z30.40: Encounter for surveillance of implantable subdermal contraceptive. Treatments: Pap smear sample taken, Nexplanon insertion site checked (intact), Message sent to family practice regarding gallbladder ultrasound results.",
+      "post_accident_summary": "No post-accident uterus encounters were extracted.",
+      "change_summary": "This body part appears only in the pre-accident records extracted so far.",
+      "aggravation_argument": "The records show uterus on both sides of the accident date, which gives you a baseline for comparison even if the extracted change is limited. Baseline: Date: 2021-05-19. Providers: ProCare Medical Group (Alex Foley, CNM). Symptoms: Right upper quadrant abdominal pain since October 2020, No vaginal or vulvar concerns. Diagnoses: Z01.419: Encounter for gynecological examination (general) (routine) without abnormal findings, Z12.4: Encounter for screening for malignant neoplasm of cervix, Z30.40: Encounter for surveillance of implantable subdermal contraceptive. Treatments: Pap smear sample taken, Nexplanon insertion site checked (intact), Message sent to family practice regarding gallbladder ultrasound results. Post-accident: No post-accident uterus encounters were extracted.",
+      "defense_counterpoint": "Defense will argue the uterus was already symptomatic or under treatment before the accident, and that the post-accident records reflect continuation of a preexisting condition rather than accident-related worsening.",
+      "pre_accident_pages": [
+        71,
+        72,
+        73
+      ],
+      "post_accident_pages": []
+    },
+    {
+      "body_part": "Vagina",
+      "comparison_label": "PRE_ACCIDENT_BASELINE_ONLY",
+      "pre_accident_summary": "Dates: 2019-11-21 to 2022-12-15. Providers: ProCare Medical Group, ProCare Medical Group (Cindy Koplitiz, FNP), ProCare Medical Group / LISA ETTIENNE, DNP. Symptoms: urinary symptoms, vaginitis symptoms, none reported at this time, vaginal discharge with slight odor. Diagnoses: Acute urinary tract infection, Venereal disease screening, Acute vaginitis, Adult health examination. Treatments: continued Keflex, urine culture ordered, STI screen, Diflucan prescribed.",
+      "post_accident_summary": "No post-accident vagina encounters were extracted.",
+      "change_summary": "This body part appears only in the pre-accident records extracted so far.",
+      "aggravation_argument": "The records show vagina on both sides of the accident date, which gives you a baseline for comparison even if the extracted change is limited. Baseline: Dates: 2019-11-21 to 2022-12-15. Providers: ProCare Medical Group, ProCare Medical Group (Cindy Koplitiz, FNP), ProCare Medical Group / LISA ETTIENNE, DNP. Symptoms: urinary symptoms, vaginitis symptoms, none reported at this time, vaginal discharge with slight odor. Diagnoses: Acute urinary tract infection, Venereal disease screening, Acute vaginitis, Adult health examination. Treatments: continued Keflex, urine culture ordered, STI screen, Diflucan prescribed. Post-accident: No post-accident vagina encounters were extracted.",
+      "defense_counterpoint": "Defense will argue the vagina was already symptomatic or under treatment before the accident, and that the post-accident records reflect continuation of a preexisting condition rather than accident-related worsening.",
+      "pre_accident_pages": [
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        57,
+        58,
+        74,
+        75,
+        76,
+        77,
+        78,
+        99,
+        100,
+        101
+      ],
+      "post_accident_pages": []
+    },
+    {
+      "body_part": "Vertebral Column",
+      "comparison_label": "PRE_ACCIDENT_BASELINE_ONLY",
+      "pre_accident_summary": "Date: 2022-12-15. Providers: ProCare Medical Group / LISA ETTIENNE, DNP. Symptoms: None recorded at visit. Diagnoses: Candidiasis of vagina, Hemangioma of vertebral column, Vitamin D deficiency. Treatments: Prescription for Diflucan 150 mg.",
+      "post_accident_summary": "No post-accident vertebral column encounters were extracted.",
+      "change_summary": "This body part appears only in the pre-accident records extracted so far.",
+      "aggravation_argument": "The records show vertebral column on both sides of the accident date, which gives you a baseline for comparison even if the extracted change is limited. Baseline: Date: 2022-12-15. Providers: ProCare Medical Group / LISA ETTIENNE, DNP. Symptoms: None recorded at visit. Diagnoses: Candidiasis of vagina, Hemangioma of vertebral column, Vitamin D deficiency. Treatments: Prescription for Diflucan 150 mg. Post-accident: No post-accident vertebral column encounters were extracted.",
+      "defense_counterpoint": "Defense will argue the vertebral column was already symptomatic or under treatment before the accident, and that the post-accident records reflect continuation of a preexisting condition rather than accident-related worsening.",
+      "pre_accident_pages": [
+        99,
+        100,
+        101
+      ],
+      "post_accident_pages": []
+    }
+  ],
+  "source_documents": [
+    {
+      "file_name": "ProCare Prior Records Victoria.pdf",
+      "file_path": "C:\\Users\\dan\\OneDrive\\Desktop\\Map-ReduceProject\\medreview_v2\\gui_runs\\20260311_100026_316272_procare_prior_records_victoria_plus_6_more_2023_08_03\\source_pdfs\\procare_prior_records_victoria.pdf",
+      "combined_page_start": 1,
+      "combined_page_end": 124,
+      "page_count": 124,
+      "original_order": 1,
+      "document_date": "1996-02-01",
+      "provider_hint": "Medical Records \u2022 CONFIDENTIAL",
+      "document_type": "Imaging",
+      "intake_label": "1996-02-01 - Imaging - Medical Records \u2022 CONFIDENTIAL"
+    },
+    {
+      "file_name": "Chiro Records Victoria.pdf",
+      "file_path": "C:\\Users\\dan\\OneDrive\\Desktop\\Map-ReduceProject\\medreview_v2\\gui_runs\\20260311_100026_316272_procare_prior_records_victoria_plus_6_more_2023_08_03\\source_pdfs\\chiro_records_victoria.pdf",
+      "combined_page_start": 125,
+      "combined_page_end": 164,
+      "page_count": 40,
+      "original_order": 4,
+      "document_date": "1996-02-01",
+      "provider_hint": "Dr. Mark SirotinskiyChart Notes",
+      "document_type": "Imaging",
+      "intake_label": "1996-02-01 - Imaging - Dr. Mark SirotinskiyChart Notes"
+    },
+    {
+      "file_name": "Prescriptions Victoria.pdf",
+      "file_path": "C:\\Users\\dan\\OneDrive\\Desktop\\Map-ReduceProject\\medreview_v2\\gui_runs\\20260311_100026_316272_procare_prior_records_victoria_plus_6_more_2023_08_03\\source_pdfs\\prescriptions_victoria.pdf",
+      "combined_page_start": 165,
+      "combined_page_end": 169,
+      "page_count": 5,
+      "original_order": 7,
+      "document_date": "1996-02-01",
+      "provider_hint": "Prescriptions Victoria",
+      "document_type": "Imaging",
+      "intake_label": "1996-02-01 - Imaging - Prescriptions Victoria"
+    },
+    {
+      "file_name": "Ambulance Records Victoria.pdf",
+      "file_path": "C:\\Users\\dan\\OneDrive\\Desktop\\Map-ReduceProject\\medreview_v2\\gui_runs\\20260311_100026_316272_procare_prior_records_victoria_plus_6_more_2023_08_03\\source_pdfs\\ambulance_records_victoria.pdf",
+      "combined_page_start": 170,
+      "combined_page_end": 173,
+      "page_count": 4,
+      "original_order": 2,
+      "document_date": "1996-02-01",
+      "provider_hint": "Department Destination Name: Prohealth Waukesha Memorial",
+      "document_type": "Billing / Lien",
+      "intake_label": "1996-02-01 - Billing / Lien - Department Destination Name: Prohealth Waukesha Memorial"
+    },
+    {
+      "file_name": "Midwest Ortho Victoria.pdf",
+      "file_path": "C:\\Users\\dan\\OneDrive\\Desktop\\Map-ReduceProject\\medreview_v2\\gui_runs\\20260311_100026_316272_procare_prior_records_victoria_plus_6_more_2023_08_03\\source_pdfs\\midwest_ortho_victoria.pdf",
+      "combined_page_start": 174,
+      "combined_page_end": 186,
+      "page_count": 13,
+      "original_order": 6,
+      "document_date": "2023-02-12",
+      "provider_hint": "DR. SHAIL~N DHI MD/ SARA VANDERBURG H PA-C",
+      "document_type": "Imaging",
+      "intake_label": "2023-02-12 - Imaging - DR. SHAIL~N DHI MD/ SARA VANDERBURG H PA-C"
+    },
+    {
+      "file_name": "ER Records Victoria.pdf",
+      "file_path": "C:\\Users\\dan\\OneDrive\\Desktop\\Map-ReduceProject\\medreview_v2\\gui_runs\\20260311_100026_316272_procare_prior_records_victoria_plus_6_more_2023_08_03\\source_pdfs\\er_records_victoria.pdf",
+      "combined_page_start": 187,
+      "combined_page_end": 233,
+      "page_count": 47,
+      "original_order": 3,
+      "document_date": "2023-08-03",
+      "provider_hint": "Attending Provider: Charles E Cady, MD Referring Provider:",
+      "document_type": "Billing / Lien",
+      "intake_label": "2023-08-03 - Billing / Lien - Attending Provider: Charles E Cady, MD Referring Provider:"
+    },
+    {
+      "file_name": "MRIs Victoria.pdf",
+      "file_path": "C:\\Users\\dan\\OneDrive\\Desktop\\Map-ReduceProject\\medreview_v2\\gui_runs\\20260311_100026_316272_procare_prior_records_victoria_plus_6_more_2023_08_03\\source_pdfs\\mris_victoria.pdf",
+      "combined_page_start": 234,
+      "combined_page_end": 237,
+      "page_count": 4,
+      "original_order": 5,
+      "document_date": "2023-12-20",
+      "provider_hint": "IMAGING",
+      "document_type": "Imaging",
+      "intake_label": "2023-12-20 - Imaging - IMAGING"
+    }
+  ],
+  "notes": [
+    "Labeled ProCare Prior Records Victoria.pdf as 1996-02-01 - Imaging - Medical Records \u2022 CONFIDENTIAL.",
+    "Labeled Ambulance Records Victoria.pdf as 1996-02-01 - Billing / Lien - Department Destination Name: Prohealth Waukesha Memorial.",
+    "Labeled ER Records Victoria.pdf as 2023-08-03 - Billing / Lien - Attending Provider: Charles E Cady, MD Referring Provider:.",
+    "Labeled Chiro Records Victoria.pdf as 1996-02-01 - Imaging - Dr. Mark SirotinskiyChart Notes.",
+    "Labeled MRIs Victoria.pdf as 2023-12-20 - Imaging - IMAGING.",
+    "Labeled Midwest Ortho Victoria.pdf as 2023-02-12 - Imaging - DR. SHAIL~N DHI MD/ SARA VANDERBURG H PA-C.",
+    "Labeled Prescriptions Victoria.pdf as 1996-02-01 - Imaging - Prescriptions Victoria.",
+    "Auto-ordered source PDFs by detected document date where available: 1996-02-01 - Imaging - Medical Records \u2022 CONFIDENTIAL; 1996-02-01 - Imaging - Dr. Mark SirotinskiyChart Notes; 1996-02-01 - Imaging - Prescriptions Victoria; 1996-02-01 - Billing / Lien - Department Destination Name: Prohealth Waukesha Memorial; 2023-02-12 - Imaging - DR. SHAIL~N DHI MD/ SARA VANDERBURG H PA-C; 2023-08-03 - Billing / Lien - Attending Provider: Charles E Cady, MD Referring Provider:; +1 more source PDF(s)",
+    "Prepared intake bundle from 7 source PDF(s).",
+    "Combined PDF path: C:\\Users\\dan\\OneDrive\\Desktop\\Map-ReduceProject\\medreview_v2\\gui_runs\\20260311_100026_316272_procare_prior_records_victoria_plus_6_more_2023_08_03\\procare_prior_records_victoria_plus_6_more_2023_08_03_combined.pdf",
+    "Source PDF ranges: 1996-02-01 - Imaging - Medical Records \u2022 CONFIDENTIAL -> pages 1-124; 1996-02-01 - Imaging - Dr. Mark SirotinskiyChart Notes -> pages 125-164; 1996-02-01 - Imaging - Prescriptions Victoria -> pages 165-169; 1996-02-01 - Billing / Lien - Department Destination Name: Prohealth Waukesha Memorial -> pages 170-173; 2023-02-12 - Imaging - DR. SHAIL~N DHI MD/ SARA VANDERBURG H PA-C -> pages 174-186; 2023-08-03 - Billing / Lien - Attending Provider: Charles E Cady, MD Referring Provider: -> pages 187-233; +1 more source PDF(s)",
+    "OCR mode is auto. Tesseract detected at C:\\Program Files\\Tesseract-OCR\\tesseract.exe.",
+    "Loaded 237 page(s) from C:\\Users\\dan\\OneDrive\\Desktop\\Map-ReduceProject\\medreview_v2\\gui_runs\\20260311_100026_316272_procare_prior_records_victoria_plus_6_more_2023_08_03\\procare_prior_records_victoria_plus_6_more_2023_08_03_combined.pdf.",
+    "Detected text on 237 page(s).",
+    "Prepared 34 chronology chunk(s): 1-8, 8-15, 15-22, 22-29, 29-36, 36-43, 43-50, 50-57, 57-64, 64-71, 71-78, 78-85, 85-92, 92-99, 99-106, 106-113, 113-120, 120-127, 127-134, 134-141, 141-148, 148-155, 155-162, 162-169, 169-176, 176-183, 183-190, 190-197, 197-204, 204-211, 211-218, 218-225, 225-232, 232-237",
+    "Chunk 1-8 returned 1 encounter candidate(s).",
+    "Chunk 8-15 returned 0 encounter candidate(s).",
+    "Chunk 15-22 returned 0 encounter candidate(s).",
+    "Chunk 22-29 returned 0 encounter candidate(s).",
+    "Chunk 29-36 returned 0 encounter candidate(s).",
+    "Chunk 36-43 returned 3 encounter candidate(s).",
+    "Chunk 43-50 returned 0 encounter candidate(s).",
+    "Chunk 50-57 returned 0 encounter candidate(s).",
+    "Chunk 57-64 returned 2 encounter candidate(s).",
+    "Chunk 64-71 returned 2 encounter candidate(s).",
+    "Chunk 71-78 returned 2 encounter candidate(s).",
+    "Chunk 78-85 returned 0 encounter candidate(s).",
+    "Chunk 85-92 returned 0 encounter candidate(s).",
+    "Chunk 92-99 returned 0 encounter candidate(s).",
+    "Chunk 99-106 returned 1 encounter candidate(s).",
+    "Chunk 106-113 returned 3 encounter candidate(s).",
+    "Chunk 113-120 returned 4 encounter candidate(s).",
+    "Chunk 120-127 returned 5 encounter candidate(s).",
+    "Chunk 127-134 returned 4 encounter candidate(s).",
+    "Chunk 134-141 returned 6 encounter candidate(s).",
+    "Chunk 141-148 returned 4 encounter candidate(s).",
+    "Chunk 148-155 returned 5 encounter candidate(s).",
+    "Chunk 155-162 returned 6 encounter candidate(s).",
+    "Chunk 162-169 returned 4 encounter candidate(s).",
+    "Chunk 169-176 returned 3 encounter candidate(s).",
+    "Chunk 176-183 returned 4 encounter candidate(s).",
+    "Chunk 183-190 returned 3 encounter candidate(s).",
+    "Chunk 190-197 returned 1 encounter candidate(s).",
+    "Chunk 197-204 returned 1 encounter candidate(s).",
+    "Chunk 204-211 returned 1 encounter candidate(s).",
+    "Chunk 211-218 returned 1 encounter candidate(s).",
+    "Chunk 218-225 returned 1 encounter candidate(s).",
+    "Chunk 225-232 returned 1 encounter candidate(s).",
+    "Chunk 232-237 returned 3 encounter candidate(s).",
+    "Merged 71 raw encounter candidate(s) into 71 unique chronology item(s).",
+    "Built 42 pre/post comparison item(s)."
+  ]
+}

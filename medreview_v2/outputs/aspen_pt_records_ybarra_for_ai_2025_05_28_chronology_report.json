@@ -1,0 +1,801 @@
+{
+  "case_id": "aspen_pt_records_ybarra_for_ai_2025_05_28",
+  "accident_date": "2025-05-28",
+  "provider_kind": "ollama",
+  "model_name": "qwen3.5:27b",
+  "pdf_path": "C:\\Users\\dan\\OneDrive\\Desktop\\Map-ReduceProject\\medreview_v2\\gui_runs\\20260310_154824_188282_aspen_pt_records_ybarra_for_ai_2025_05_28\\aspen_pt_records_ybarra_for_ai.pdf",
+  "generated_at": "2026-03-10T21:03:02.845830+00:00",
+  "scanned_chunks": [
+    [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    [
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22
+    ],
+    [
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29
+    ],
+    [
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36
+    ],
+    [
+      36,
+      37,
+      38
+    ]
+  ],
+  "encounters": [
+    {
+      "encounter_date": "2025-06-19",
+      "provider": "Outside facility (Radiology)",
+      "specialty": "Radiology",
+      "encounter_type": "Imaging",
+      "body_parts": [
+        "left shoulder"
+      ],
+      "symptoms": [],
+      "diagnoses": [
+        "Degenerative cystic change in greater tuberosity",
+        "Tendinopathy of subscapularis",
+        "Full-thickness supraspinatus and infraspinatus tear",
+        "Degenerative change in AC joint",
+        "Grade 2 fatty infiltration"
+      ],
+      "treatments": [],
+      "medications": [],
+      "work_status": "",
+      "accident_timing": "POST_ACCIDENT",
+      "causation_assessment": "AGGRAVATION_POSSIBLE",
+      "significance": "Imaging confirms extent of rotator cuff tear and degenerative changes prior to orthopedic consultation, supporting acute on chronic diagnosis.",
+      "evidence_quote": "I reviewed an MRI from an outside facility as well as the associate radiology report dated 6/19/2025.",
+      "source_pages": [
+        37
+      ]
+    },
+    {
+      "encounter_date": "2025-06-27",
+      "provider": "JOSEPH KELLY, DO",
+      "specialty": "Orthopedics",
+      "encounter_type": "Consultation / Injection",
+      "body_parts": [
+        "left shoulder"
+      ],
+      "symptoms": [
+        "left shoulder pain",
+        "subjective weakness"
+      ],
+      "diagnoses": [
+        "Strain of muscle(s) and tendon(s) of the rotator cuff of left shoulder",
+        "Left shoulder acute on chronic rotator cuff tear"
+      ],
+      "treatments": [
+        "Intraarticular injection (Triamcinolone + Xylocaine)",
+        "Physical therapy referral/continuation",
+        "Discussion of surgical options vs conservative care",
+        "Activity modification discussed"
+      ],
+      "medications": [
+        "Triamcinolone Acetonide 40mg",
+        "Xylocaine 1%"
+      ],
+      "work_status": "",
+      "accident_timing": "POST_ACCIDENT",
+      "causation_assessment": "AGGRAVATION_POSSIBLE",
+      "significance": "Initial orthopedic evaluation post-accident documenting rotator cuff tear and performing therapeutic injection; provider notes acute on chronic pathology with potential propagation from MVC.",
+      "evidence_quote": "76-year-old male referred to me today for evaluation of ongoing left shoulder pain and dysfunction following an MVC in mid May of this year.",
+      "source_pages": [
+        36,
+        37,
+        38
+      ]
+    },
+    {
+      "encounter_date": "2025-06-27",
+      "provider": "Joseph Kelly, DO / Aspen Orthopedic Specialists",
+      "specialty": "Orthopedics",
+      "encounter_type": "Consultation",
+      "body_parts": [
+        "left shoulder"
+      ],
+      "symptoms": [
+        "left shoulder pain",
+        "subjective weakness"
+      ],
+      "diagnoses": [],
+      "treatments": [
+        "Evaluation",
+        "Review of systems"
+      ],
+      "medications": [
+        "B12",
+        "Diltiazem HCl",
+        "Levothyroxine Sodium",
+        "Atorvastatin Calcium",
+        "Folic Acid",
+        "Lisinopril",
+        "Eliquis",
+        "Muscle relaxer (unspecified)"
+      ],
+      "work_status": "",
+      "accident_timing": "POST_ACCIDENT",
+      "causation_assessment": "AGGRAVATION_POSSIBLE",
+      "significance": "Initial orthopedic specialist evaluation post-accident documenting mechanism of injury and history of prior resolved shoulder pain.",
+      "evidence_quote": "76-year-old male referred to me today for evaluation of ongoing left shoulder pain and dysfunction following an MVC in mid May of this year.",
+      "source_pages": [
+        36
+      ]
+    },
+    {
+      "encounter_date": "2025-07-03",
+      "provider": "Aspen BKPT / Sadie Tenhagen, PT",
+      "specialty": "Physical Therapy",
+      "encounter_type": "Evaluation",
+      "body_parts": [
+        "left shoulder"
+      ],
+      "symptoms": [
+        "pain with weight bearing",
+        "difficulty reaching up/out",
+        "showering pain",
+        "sleeping on left side"
+      ],
+      "diagnoses": [
+        "Complete rotator cuff tear or rupture of unspecified shoulder - M75.120",
+        "Pain in left shoulder - M25.512"
+      ],
+      "treatments": [
+        "Patient Education",
+        "Therapeutic Exercise",
+        "Manual Therapy",
+        "Evaluation",
+        "Plan: 2x/wk for 8 weeks"
+      ],
+      "medications": [
+        "B12",
+        "Diltiazem HCl",
+        "Levothyroxine Sodium",
+        "Atorvastatin Calcium",
+        "Folic Acid",
+        "Lisinopril",
+        "Eliquis",
+        "Aleve (occasional)"
+      ],
+      "work_status": "",
+      "accident_timing": "POST_ACCIDENT",
+      "causation_assessment": "AGGRAVATION_POSSIBLE",
+      "significance": "Initial PT evaluation documenting functional limitations and MRI findings of full thickness tear, noting prior chiropractic treatment for shoulder pain.",
+      "evidence_quote": "Pt reports that he t-boned a car on May 28th... Was seeing a chiropractor for the L shoulder pain in the past which resolved the pain.",
+      "source_pages": [
+        33,
+        34,
+        35
+      ]
+    },
+    {
+      "encounter_date": "2025-07-08",
+      "provider": "Aspen BKPT / Sadie Tenhagen, PT",
+      "specialty": "Physical Therapy",
+      "encounter_type": "Treatment",
+      "body_parts": [
+        "left shoulder"
+      ],
+      "symptoms": [
+        "less twinges in shoulder reaching",
+        "not totally gone"
+      ],
+      "diagnoses": [
+        "Complete rotator cuff tear or rupture of unspecified shoulder - M75.120",
+        "Pain in left shoulder - M25.512"
+      ],
+      "treatments": [
+        "Therapeutic Exercise",
+        "Manual Therapy",
+        "Neuromuscular Re-education",
+        "Ice"
+      ],
+      "medications": [
+        "B12",
+        "Diltiazem HCl",
+        "Levothyroxine Sodium",
+        "Atorvastatin Calcium",
+        "Folic Acid",
+        "Lisinopril",
+        "Eliquis"
+      ],
+      "work_status": "",
+      "accident_timing": "POST_ACCIDENT",
+      "causation_assessment": "AGGRAVATION_POSSIBLE",
+      "significance": "Follow-up visit showing symptom improvement but ongoing limitations in external rotation.",
+      "evidence_quote": "Pt reports that he is feeling less twinges in his shoulder as he is reaching.",
+      "source_pages": [
+        31,
+        32
+      ]
+    },
+    {
+      "encounter_date": "2025-07-10",
+      "provider": "Aspen BKPT / Sadie Tenhagen, PT",
+      "specialty": "Physical Therapy",
+      "encounter_type": "Treatment",
+      "body_parts": [
+        "left shoulder"
+      ],
+      "symptoms": [
+        "pain when bringing arm to side",
+        "crepitus with forward flex near 90 deg"
+      ],
+      "diagnoses": [
+        "Complete rotator cuff tear or rupture of unspecified shoulder - M75.120",
+        "Pain in left shoulder - M25.512"
+      ],
+      "treatments": [
+        "Therapeutic Exercise",
+        "Manual Therapy",
+        "Neuromuscular Re-education",
+        "Ice"
+      ],
+      "medications": [
+        "B12",
+        "Diltiazem HCl",
+        "Levothyroxine Sodium",
+        "Atorvastatin Calcium",
+        "Folic Acid",
+        "Lisinopril",
+        "Eliquis"
+      ],
+      "work_status": "",
+      "accident_timing": "POST_ACCIDENT",
+      "causation_assessment": "AGGRAVATION_POSSIBLE",
+      "significance": "Continued treatment documenting specific functional pain triggers and persistent crepitus.",
+      "evidence_quote": "Pt reports that usually when he brings his arm to the side to roll his window down he will have pain.",
+      "source_pages": [
+        29,
+        30
+      ]
+    },
+    {
+      "encounter_date": "2025-07-10",
+      "provider": "Aspen Orthopedic Specialists / Aspen BKPT",
+      "specialty": "Physical Therapy",
+      "encounter_type": "Physical Therapy",
+      "body_parts": [
+        "left shoulder"
+      ],
+      "symptoms": [
+        "pain when bringing arm to side to roll window down (resolved today)",
+        "crepitus with forward flex near 90 deg"
+      ],
+      "diagnoses": [
+        "Complete rotator cuff tear or rupture of unspecified shoulder, not specified as traumatic - M75.120",
+        "Pain in left shoulder - M25.512"
+      ],
+      "treatments": [
+        "Therapeutic Exercise (Bike, Range of Motion, Strengthening)",
+        "Manual Therapy (L shoulder PROM, L subscap release with ER PROM)",
+        "Neuromuscular Re-education (Scapular stability activities)",
+        "Modalities (Ice applied to L shoulder post-session)"
+      ],
+      "medications": [
+        "B12",
+        "dilTIAZem HCl",
+        "Levothyroxine Sodium",
+        "Atorvastatin Calcium",
+        "Folic Acid",
+        "Lisinopril",
+        "Eliquis"
+      ],
+      "work_status": "",
+      "accident_timing": "POST_ACCIDENT",
+      "causation_assessment": "AGGRAVATION_POSSIBLE",
+      "significance": "Documents specific functional pain trigger (rolling window) and improvement in symptoms during the session.",
+      "evidence_quote": "Pt reports that usually when he brings his arm to the side to roll his window down he will have pain. He did not notice any of this today",
+      "source_pages": [
+        29
+      ]
+    },
+    {
+      "encounter_date": "2025-07-15",
+      "provider": "Aspen Orthopedic Specialists / Aspen BKPT",
+      "specialty": "Physical Therapy",
+      "encounter_type": "Physical Therapy",
+      "body_parts": [
+        "left shoulder"
+      ],
+      "symptoms": [
+        "shoulder slowly getting better day by day",
+        "discomfort laying with hand behind head"
+      ],
+      "diagnoses": [
+        "Complete rotator cuff tear or rupture of unspecified shoulder, not specified as traumatic - M75.120",
+        "Pain in left shoulder - M25.512"
+      ],
+      "treatments": [
+        "Therapeutic Exercise (Bike, Range of Motion, Strengthening)",
+        "Manual Therapy (L shoulder PROM, L subscap release with ER PROM, DTM L rhomboids)",
+        "Neuromuscular Re-education (Scapular stability activities)",
+        "Modalities (Ice applied to L shoulder post-session)"
+      ],
+      "medications": [
+        "B12",
+        "dilTIAZem HCl",
+        "Levothyroxine Sodium",
+        "Atorvastatin Calcium",
+        "Folic Acid",
+        "Lisinopril",
+        "Eliquis"
+      ],
+      "work_status": "",
+      "accident_timing": "POST_ACCIDENT",
+      "causation_assessment": "AGGRAVATION_POSSIBLE",
+      "significance": "Documents functional limitation with sleeping position and continued improvement trend.",
+      "evidence_quote": "Tried laying with his hand behind his head and this was not comfortable for him",
+      "source_pages": [
+        27,
+        28
+      ]
+    },
+    {
+      "encounter_date": "2025-07-17",
+      "provider": "Aspen Orthopedic Specialists / Aspen BKPT",
+      "specialty": "Physical Therapy",
+      "encounter_type": "Physical Therapy",
+      "body_parts": [
+        "left shoulder"
+      ],
+      "symptoms": [
+        "notices himself reaching more with the L shoulder",
+        "crepitus present with OH flex (decreasing)"
+      ],
+      "diagnoses": [
+        "Complete rotator cuff tear or rupture of unspecified shoulder, not specified as traumatic - M75.120",
+        "Pain in left shoulder - M25.512"
+      ],
+      "treatments": [
+        "Therapeutic Exercise (Bike, Range of Motion, Strengthening)",
+        "Manual Therapy (L shoulder PROM, GHJ posterior mobs, subscap release, DTM L rhomboids)",
+        "Neuromuscular Re-education (Scapular stability activities)",
+        "Modalities (Ice applied to L shoulder post-session)"
+      ],
+      "medications": [
+        "B12",
+        "dilTIAZem HCl",
+        "Levothyroxine Sodium",
+        "Atorvastatin Calcium",
+        "Folic Acid",
+        "Lisinopril",
+        "Eliquis"
+      ],
+      "work_status": "",
+      "accident_timing": "POST_ACCIDENT",
+      "causation_assessment": "AGGRAVATION_POSSIBLE",
+      "significance": "Shows progression in reaching ability and notes decreasing crepitus.",
+      "evidence_quote": "Crepitus is still present with OH flex, but this is decreasing",
+      "source_pages": [
+        25,
+        26
+      ]
+    },
+    {
+      "encounter_date": "2025-07-21",
+      "provider": "Aspen Orthopedic Specialists / Aspen BKPT",
+      "specialty": "Physical Therapy",
+      "encounter_type": "Physical Therapy",
+      "body_parts": [
+        "left shoulder"
+      ],
+      "symptoms": [
+        "shoulder is getting better",
+        "using arm more and having less pain"
+      ],
+      "diagnoses": [
+        "Complete rotator cuff tear or rupture of unspecified shoulder, not specified as traumatic - M75.120",
+        "Pain in left shoulder - M25.512"
+      ],
+      "treatments": [
+        "Therapeutic Exercise (Bike 43min)",
+        "Manual Therapy (Joint mobilization grade III distraction, posterior glide, Stretched patient passively)",
+        "Modalities (Ice applied to L shoulder 10min)"
+      ],
+      "medications": [
+        "B12",
+        "dilTIAZem HCl",
+        "Levothyroxine Sodium",
+        "Atorvastatin Calcium",
+        "Folic Acid",
+        "Lisinopril",
+        "Eliquis"
+      ],
+      "work_status": "",
+      "accident_timing": "POST_ACCIDENT",
+      "causation_assessment": "AGGRAVATION_POSSIBLE",
+      "significance": "Documents continued PT progress and specific diagnosis of rotator cuff tear (non-traumatic spec).",
+      "evidence_quote": "Complete rotator cuff tear or rupture of unspecified shoulder, not specified as traumatic - M75.120 (Primary)",
+      "source_pages": [
+        23,
+        24
+      ]
+    },
+    {
+      "encounter_date": "2025-07-24",
+      "provider": "Aspen Orthopedic Specialists / Aspen BKPT",
+      "specialty": "Physical Therapy",
+      "encounter_type": "physical therapy",
+      "body_parts": [
+        "left shoulder",
+        "upper trapezius",
+        "rhomboids"
+      ],
+      "symptoms": [
+        "shoulder feeling pretty good",
+        "reached OH with L arm without issue",
+        "visible fatigue noted"
+      ],
+      "diagnoses": [
+        "Complete rotator cuff tear or rupture of unspecified shoulder, not specified astraumatic - M75.120",
+        "Pain in left shoulder - M25.512"
+      ],
+      "treatments": [
+        "Therapeutic Exercise (Bike 17min)",
+        "Manual Therapy (L shoulder PROM, DTM 25 min)",
+        "Neuromuscular Re-education (Scapular stability 12 min)",
+        "Ice applied to L shoulder 10min"
+      ],
+      "medications": [
+        "B12",
+        "dilTIAZem HCl",
+        "Levothyroxine Sodium",
+        "Atorvastatin Calcium",
+        "Folic Acid",
+        "Lisinopril",
+        "Eliquis"
+      ],
+      "work_status": "",
+      "accident_timing": "POST_ACCIDENT",
+      "causation_assessment": "AGGRAVATION_POSSIBLE",
+      "significance": "PT visit documenting functional improvement with overhead reach and strength progressions.",
+      "evidence_quote": "Pt reports that his shoulder is feeling pretty good today... Complete rotator cuff tear or rupture of unspecified shoulder, not specified astraumatic - M75.120",
+      "source_pages": [
+        21,
+        22
+      ]
+    },
+    {
+      "encounter_date": "2025-07-29",
+      "provider": "Aspen Orthopedic Specialists / Aspen BKPT",
+      "specialty": "Physical Therapy",
+      "encounter_type": "physical therapy",
+      "body_parts": [
+        "left shoulder",
+        "glenohumeral joint",
+        "deltoid"
+      ],
+      "symptoms": [
+        "exercises felt challenging",
+        "no pain with anything",
+        "difficulty toward end of D2F ROM"
+      ],
+      "diagnoses": [
+        "Complete rotator cuff tear or rupture of unspecified shoulder, not specified astraumatic - M75.120",
+        "Pain in left shoulder - M25.512"
+      ],
+      "treatments": [
+        "Therapeutic Exercise (Bike 26min)",
+        "Manual Therapy (L shoulder PROM, mobs, DTM 10 min)",
+        "Neuromuscular Re-education (Scapular stability, rhythmic stabs 15 min)",
+        "Ice applied to L shoulder 10min"
+      ],
+      "medications": [
+        "B12",
+        "dilTIAZem HCl",
+        "Levothyroxine Sodium",
+        "Atorvastatin Calcium",
+        "Folic Acid",
+        "Lisinopril",
+        "Eliquis"
+      ],
+      "work_status": "",
+      "accident_timing": "POST_ACCIDENT",
+      "causation_assessment": "AGGRAVATION_POSSIBLE",
+      "significance": "PT visit documenting difficulty with range of motion but no pain during exercises.",
+      "evidence_quote": "Pt reports that the exercises felt a little more challenging today, but no pain with anything... Complete rotator cuff tear or rupture of unspecified shoulder, not specified astraumatic - M75.120",
+      "source_pages": [
+        19,
+        20
+      ]
+    },
+    {
+      "encounter_date": "2025-07-31",
+      "provider": "Aspen Orthopedic Specialists / Aspen BKPT",
+      "specialty": "Physical Therapy",
+      "encounter_type": "physical therapy",
+      "body_parts": [
+        "left shoulder",
+        "glenohumeral joint",
+        "deltoid"
+      ],
+      "symptoms": [
+        "shoulder feeling pretty good",
+        "clicking when bringing arm out to side laying on stomach",
+        "noisy but not painful"
+      ],
+      "diagnoses": [
+        "Complete rotator cuff tear or rupture of unspecified shoulder, not specified astraumatic - M75.120",
+        "Pain in left shoulder - M25.512"
+      ],
+      "treatments": [
+        "Therapeutic Exercise (Bike 27min)",
+        "Manual Therapy (L GHJ posterior mobs, DTM L delt 11 min)",
+        "Neuromuscular Re-education (Scapular stability 11 min)",
+        "Ice applied to L shoulder 10min"
+      ],
+      "medications": [
+        "B12",
+        "dilTIAZem HCl",
+        "Levothyroxine Sodium",
+        "Atorvastatin Calcium",
+        "Folic Acid",
+        "Lisinopril",
+        "Eliquis"
+      ],
+      "work_status": "",
+      "accident_timing": "POST_ACCIDENT",
+      "causation_assessment": "AGGRAVATION_POSSIBLE",
+      "significance": "PT visit noting clicking without pain and progression of peri-scapular strengthening.",
+      "evidence_quote": "Pt reports that his shoulder is feeling pretty good... Complete rotator cuff tear or rupture of unspecified shoulder, not specified astraumatic - M75.120",
+      "source_pages": [
+        17,
+        18
+      ]
+    },
+    {
+      "encounter_date": "2025-08-05",
+      "provider": "Aspen Orthopedic Specialists / Aspen BKPT",
+      "specialty": "Physical Therapy",
+      "encounter_type": "physical therapy",
+      "body_parts": [
+        "left shoulder",
+        "upper trapezius",
+        "rhomboids"
+      ],
+      "symptoms": [
+        "shoulder feeling better",
+        "reaches OH without thinking",
+        "getting stronger"
+      ],
+      "diagnoses": [
+        "Complete rotator cuff tear or rupture of unspecified shoulder, not specified astraumatic - M75.120",
+        "Pain in left shoulder - M25.512"
+      ],
+      "treatments": [
+        "Therapeutic Exercise (Bike 29min)",
+        "Manual Therapy (DTM L UT/LS/rhomboids 9 min)",
+        "Neuromuscular Re-education (Scapular stability 10 min)",
+        "Ice applied to L shoulder 10min"
+      ],
+      "medications": [
+        "B12",
+        "dilTIAZem HCl",
+        "Levothyroxine Sodium",
+        "Atorvastatin Calcium",
+        "Folic Acid",
+        "Lisinopril",
+        "Eliquis"
+      ],
+      "work_status": "",
+      "accident_timing": "POST_ACCIDENT",
+      "causation_assessment": "AGGRAVATION_POSSIBLE",
+      "significance": "PT visit documenting functional improvement and strength progressions for a rotator cuff tear coded as non-traumatic.",
+      "evidence_quote": "Pt reports his shoulder is really feeling a lot better... Complete rotator cuff tear or rupture of unspecified shoulder, not specified astraumatic - M75.120",
+      "source_pages": [
+        15,
+        16
+      ]
+    },
+    {
+      "encounter_date": "2025-08-21",
+      "provider": "ASPEN ORTHOPEDIC SPECIALISTS / Aspen BKPT",
+      "specialty": "Physical Therapy",
+      "encounter_type": "physical therapy",
+      "body_parts": [
+        "left shoulder",
+        "upper arm"
+      ],
+      "symptoms": [
+        "shoulder feeling pretty good",
+        "happy with progress"
+      ],
+      "diagnoses": [
+        "Complete rotator cuff tear or rupture of unspecified shoulder - M75.120",
+        "Pain in left shoulder - M25.512"
+      ],
+      "treatments": [
+        "Therapeutic Exercise (Bike 28min)",
+        "Manual Therapy (DTM through L UT/LS, medial border of scap)",
+        "Neuromuscular Re-education (Scapular stability activities)",
+        "Ice applied to L shoulder"
+      ],
+      "medications": [],
+      "work_status": "",
+      "accident_timing": "POST_ACCIDENT",
+      "causation_assessment": "AGGRAVATION_POSSIBLE",
+      "significance": "Early PT visit in the documented series showing patient tolerance of strengthening exercises and positive subjective report on progress.",
+      "evidence_quote": "Pt reports that the shoulder is really feeling pretty good today, he is happy with how much progress he has made",
+      "source_pages": [
+        7,
+        8
+      ]
+    },
+    {
+      "encounter_date": "2025-08-26",
+      "provider": "ASPEN ORTHOPEDIC SPECIALISTS / Aspen BKPT",
+      "specialty": "Physical Therapy",
+      "encounter_type": "physical therapy",
+      "body_parts": [
+        "left shoulder",
+        "upper arm"
+      ],
+      "symptoms": [
+        "shoulder feeling pretty good overall"
+      ],
+      "diagnoses": [
+        "Complete rotator cuff tear or rupture of unspecified shoulder - M75.120",
+        "Pain in left shoulder - M25.512"
+      ],
+      "treatments": [
+        "Therapeutic Exercise (Bike 25min)",
+        "Manual Therapy (DTM through L UT/LS, L shoulder PROM to tolerance)",
+        "Neuromuscular Re-education (Scapular stability activities)",
+        "Ice applied to L shoulder"
+      ],
+      "medications": [],
+      "work_status": "",
+      "accident_timing": "POST_ACCIDENT",
+      "causation_assessment": "AGGRAVATION_POSSIBLE",
+      "significance": "Continued PT session documenting tolerance of increased exercise volume outside neutral position.",
+      "evidence_quote": "Pt reports that his shoulder is really feeling pretty good overall. He catches himself doing things that he wasn't able to for a while",
+      "source_pages": [
+        5,
+        6
+      ]
+    },
+    {
+      "encounter_date": "2025-08-28",
+      "provider": "ASPEN ORTHOPEDIC SPECIALISTS / Aspen BKPT",
+      "specialty": "Physical Therapy",
+      "encounter_type": "physical therapy",
+      "body_parts": [
+        "left shoulder",
+        "upper arm"
+      ],
+      "symptoms": [
+        "shoulder feeling much better overall",
+        "TTP L ACJ/supra and infra insertion"
+      ],
+      "diagnoses": [
+        "Complete rotator cuff tear or rupture of unspecified shoulder - M75.120",
+        "Pain in left shoulder - M25.512"
+      ],
+      "treatments": [
+        "Therapeutic Exercise (Range of Motion, Strengthening)",
+        "Manual Therapy (DTM L post delt and scap)",
+        "Neuromuscular Re-education (Scapular stability activities)",
+        "Ice applied to L shoulder",
+        "Discharge from PT"
+      ],
+      "medications": [],
+      "work_status": "",
+      "accident_timing": "POST_ACCIDENT",
+      "causation_assessment": "AGGRAVATION_POSSIBLE",
+      "significance": "Final PT visit (16th visit) documenting significant improvement in strength and mobility, allowing completion of ADLs and discharge from care.",
+      "evidence_quote": "Pt has completed 16 PT visits, and has demonstrated significant improvement with L shoulder strength and mobility... Pt ready for DC",
+      "source_pages": [
+        3,
+        4
+      ]
+    },
+    {
+      "encounter_date": "2025-09-23",
+      "provider": "JOSEPH KELLY, DO / ION/Midwest Ortho Network",
+      "specialty": "Orthopedics",
+      "encounter_type": "follow-up",
+      "body_parts": [
+        "left shoulder"
+      ],
+      "symptoms": [
+        "pain resolved",
+        "good motion and strength"
+      ],
+      "diagnoses": [
+        "Strain of muscle(s) and tendon(s) of the rotator cuff of left shoulder - S46.012D",
+        "Left shoulder acute on chronic rotator cuff tear"
+      ],
+      "treatments": [
+        "Conservative treatment completed (PT, injection, medication)",
+        "Return to all activities to tolerance"
+      ],
+      "medications": [],
+      "work_status": "return to all activities to his tolerance",
+      "accident_timing": "POST_ACCIDENT",
+      "causation_assessment": "AGGRAVATION_POSSIBLE",
+      "significance": "Orthopedic follow-up confirming resolution of symptoms post-MVC, noting acute on chronic tear which suggests pre-existing condition aggravated by accident.",
+      "evidence_quote": "patient presents here today for follow-up for his left shoulder injury sustained in a MVC in May 2025... Left shoulder acute on chronic rotator cuff tear",
+      "source_pages": [
+        1,
+        2
+      ]
+    }
+  ],
+  "summary": {
+    "encounter_count": 18,
+    "provider_count": 6,
+    "pre_accident_count": 0,
+    "post_accident_count": 18,
+    "date_unclear_count": 0,
+    "first_post_accident_date": "2025-06-19",
+    "last_post_accident_date": "2025-09-23",
+    "body_parts": [
+      "left shoulder",
+      "upper trapezius",
+      "rhomboids",
+      "glenohumeral joint",
+      "deltoid",
+      "upper arm"
+    ],
+    "escalation_flags": [
+      "Injection or interventional pain treatment documented.",
+      "Conservative therapy documented."
+    ],
+    "gap_alerts": []
+  },
+  "notes": [
+    "OCR mode is off. Using embedded PDF text only.",
+    "Loaded 38 page(s) from C:\\Users\\dan\\OneDrive\\Desktop\\Map-ReduceProject\\medreview_v2\\gui_runs\\20260310_154824_188282_aspen_pt_records_ybarra_for_ai_2025_05_28\\aspen_pt_records_ybarra_for_ai.pdf.",
+    "Detected text on 38 page(s).",
+    "Prepared 6 chronology chunk(s): 1-8, 8-15, 15-22, 22-29, 29-36, 36-38",
+    "Chunk 1-8 returned 4 encounter candidate(s).",
+    "Chunk 8-15 returned 0 encounter candidate(s).",
+    "Chunk 15-22 returned 4 encounter candidate(s).",
+    "Chunk 22-29 returned 4 encounter candidate(s).",
+    "Chunk 29-36 returned 4 encounter candidate(s).",
+    "Chunk 36-38 returned 2 encounter candidate(s).",
+    "Merged 18 raw encounter candidate(s) into 18 unique chronology item(s)."
+  ]
+}

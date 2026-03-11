@@ -1,0 +1,41 @@
+{
+  "case": {
+    "case_id": "chrono_smoke",
+    "client_name": "",
+    "accident_date": "2025-09-16",
+    "jurisdiction": ""
+  },
+  "inputs": {
+    "pdf_path": "C:\\Users\\dan\\OneDrive\\Desktop\\Map-ReduceProject\\medreview_v2\\tmp_chrono_smoke\\sample_record.pdf",
+    "ocr_mode": "auto"
+  },
+  "provider": {
+    "kind": "mock",
+    "model": "mock-imaging-provider",
+    "base_url": "",
+    "api_key_env": "",
+    "timeout_seconds": 30,
+    "options": {}
+  },
+  "outputs": {
+    "directory": "C:\\Users\\dan\\OneDrive\\Desktop\\Map-ReduceProject\\medreview_v2\\tmp_chrono_smoke\\outputs"
+  },
+  "imaging": {
+    "chunk_size": 6,
+    "page_padding": 1,
+    "keywords": [
+      "MRI",
+      "CT",
+      "X-RAY",
+      "XRAY",
+      "RADIOLOGY",
+      "IMPRESSION",
+      "EMG",
+      "ULTRASOUND"
+    ]
+  },
+  "chronology": {
+    "chunk_size": 8,
+    "page_overlap": 1
+  }
+}

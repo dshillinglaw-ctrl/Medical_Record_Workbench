@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MedReview GUI</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <main class="shell">
+    <section class="hero">
+      <p class="eyebrow">MedReview V2</p>
+      <h1>Medical Record Review Workbench</h1>
+      <p class="intro">Use one local browser workspace for imaging analysis, chronology review, and optional OCR fallback when a record is scanned instead of text-searchable.</p>
+    </section>
+
+    <section class="panel form-panel">
+      <div class="tab-strip" role="tablist" aria-label="Review workflows">
+        <button id="tab-imaging" class="tab-button active" type="button" role="tab" aria-selected="true">Imaging Review</button>
+        <button id="tab-chronology" class="tab-button" type="button" role="tab" aria-selected="false">Chronology Review</button>
+      </div>
+
+      <div class="grid">
+        <label class="field field-wide drop-field">
+          <span class="field-label">Medical Record PDF</span>
+          <div id="drop-zone" class="drop-zone" tabindex="0" role="button" aria-label="Drop one or more PDFs here or click to choose files">
+            <input id="pdf-file" name="pdf_file" type="file" accept=".pdf,application/pdf" multiple hidden>
+            <input id="pdf-folder" name="pdf_file" type="file" accept=".pdf,application/pdf" webkitdirectory directory multiple hidden>
+            <div class="drop-copy">
+              <strong>Drag and drop one or more PDFs here</strong>
+              <span>or click to choose files from your computer</span>
+            </div>
+            <div class="drop-tools">
+              <button id="choose-files-button" class="drop-tool-button" type="button">Add Files</button>
+              <button id="choose-folder-button" class="drop-tool-button" type="button">Choose Folder</button>
+              <button id="clear-files-button" class="drop-tool-button" type="button">Clear Selection</button>
+              <span class="drop-tool-copy">New picks append to the current case bundle until you clear them.</span>
+            </div>
+            <div id="file-pill" class="file-pill hidden"></div>
+            <div id="file-list" class="file-list hidden"></div>
+          </div>
+        </label>
+
+        <label class="field">
+          <span class="field-label">Accident Date</span>
+          <input id="accident-date" name="accident_date" type="date" required>
+        </label>
+
+        <label class="field">
+          <span class="field-label">Model Preset</span>
+          <select id="provider-preset" name="provider_preset"></select>
+        </label>
+
+        <label class="field">
+          <span class="field-label">OCR Mode</span>
+          <select id="ocr-mode" name="ocr_mode">
+            <option value="auto" selected>Auto</option>
+            <option value="off">Off</option>
+            <option value="force">Force OCR</option>
+          </select>
+        </label>
+
+        <label class="field">
+          <span class="field-label">Case Label (Optional)</span>
+          <input id="case-label" name="case_label" type="text" placeholder="Smith cervical MRI review">
+        </label>
+
+        <label class="field">
+          <span class="field-label">Client Name (Optional)</span>
+          <input id="client-name" name="client_name" type="text" placeholder="Client name">
+        </label>
+
+        <label class="field">
+          <span class="field-label">Model Override (Optional)</span>
+          <input id="model-override" name="model_override" type="text" placeholder="Leave blank to use the preset default">
+        </label>
+
+        <label class="field field-wide">
+          <span class="field-label">Environment Details</span>
+          <div class="preset-card">
+            <div class="preset-head">
+              <strong id="preset-model">Loading presets...</strong>
+              <span id="preset-kind" class="badge"></span>
+            </div>
+            <p id="preset-note" class="preset-note"></p>
+            <p id="preset-api" class="preset-api hidden"></p>
+            <p id="preset-aliases" class="preset-aliases hidden"></p>
+            <p id="ocr-card" class="ocr-card"></p>
+          </div>
+        </label>
+
+        <label class="field field-wide">
+          <span class="field-label">Saved Reviews</span>
+          <div class="saved-review-card">
+            <div class="saved-review-controls">
+              <select id="saved-review-select" name="saved_review"></select>
+              <button id="refresh-reviews-button" class="secondary-button compact-button" type="button">Refresh List</button>
+              <button id="load-review-button" class="secondary-button compact-button" type="button">Open Saved Review</button>
+            </div>
+            <p id="saved-review-note" class="saved-review-note">You can reopen any saved chronology or imaging review from the outputs folder and ask follow-up questions about it.</p>
+          </div>
+        </label>
+      </div>
+
+      <div class="actions">
+        <button id="healthcheck-button" class="secondary-button" type="button">Check Model</button>
+        <button id="run-button" class="primary-button" type="button">Run Imaging Review</button>
+      </div>
+
+      <div id="job-panel" class="job-panel hidden">
+        <div class="job-spinner" aria-hidden="true"></div>
+        <div class="job-copy">
+          <div id="job-message" class="job-message">Preparing review...</div>
+          <div class="job-meta-row">
+            <span id="job-stage" class="job-meta">Stage: queued</span>
+            <span id="job-elapsed" class="job-meta">Elapsed: 0s</span>
+            <span id="job-eta" class="job-meta">ETA: unavailable</span>
+          </div>
+          <div id="job-progress-track" class="job-progress-track indeterminate">
+            <div id="job-progress-fill" class="job-progress-fill"></div>
+          </div>
+        </div>
+      </div>
+
+      <div id="status-banner" class="status-banner hidden"></div>
+    </section>
+
+    <section class="panel results-panel">
+      <div class="results-head">
+        <div>
+          <p class="eyebrow">Run Output</p>
+          <h2 id="results-title">Imaging Review Results</h2>
+        </div>
+        <div id="run-meta" class="run-meta hidden"></div>
+      </div>
+
+      <div id="summary-grid" class="summary-grid hidden"></div>
+
+      <div id="comparison-block" class="result-block hidden">
+        <h3>Pre/Post Comparison</h3>
+        <div id="comparison-list" class="comparison-list empty-state">Chronology comparisons will appear here after a run.</div>
+      </div>
+
+      <div class="results-columns">
+        <div class="result-block notes-block">
+          <h3>Notes</h3>
+          <div id="notes-list" class="notes-list empty-state">Run a review to see pipeline notes here.</div>
+        </div>
+        <div class="result-block details-block">
+          <h3 id="details-title">Studies</h3>
+          <div id="details-list" class="studies-list empty-state">Structured review items will appear here.</div>
+        </div>
+      </div>
+
+      <div class="result-block">
+        <h3>Markdown Report</h3>
+        <pre id="markdown-report" class="markdown-report">The saved report will appear here after a run.</pre>
+      </div>
+
+      <div class="result-block qa-block">
+        <div class="qa-head">
+          <div>
+            <h3>Ask About This Review</h3>
+            <p id="qa-report-label" class="qa-subtitle">Run or open a saved review to ask follow-up questions.</p>
+          </div>
+          <p id="qa-log-path" class="qa-log-path"></p>
+        </div>
+        <textarea id="qa-question" class="qa-question" rows="4" placeholder="Ask a follow-up question about the currently loaded review."></textarea>
+        <div class="qa-actions">
+          <button id="ask-review-button" class="primary-button" type="button">Ask Question</button>
+        </div>
+        <div id="qa-history" class="qa-history empty-state">Open a saved review or finish a new one to start a grounded Q&amp;A thread.</div>
+      </div>
+    </section>
+  </main>
+
+  <script src="/app.js" defer></script>
+</body>
+</html>
+
+
+
+

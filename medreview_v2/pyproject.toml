@@ -1,0 +1,17 @@
+﻿[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "medreview-v2"
+version = "0.1.0"
+description = "Local-first medical record review scaffold for personal injury workflows."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["pypdf>=4.0"]
+
+[project.scripts]
+medreview-v2 = "medreview_v2.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
